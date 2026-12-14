@@ -300,3 +300,5 @@ if __name__ == "__main__":
     elif cmd == "images": images()
     elif cmd == "imagesx": images("q1/items-extra.json", "srcx", "q1/image_fails_x.json")
     elif cmd == "build": build(int(sys.argv[2]), int(sys.argv[3]))
+    elif cmd == "check321":
+        import check321; check321.main()

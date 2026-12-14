@@ -6,7 +6,7 @@ on:
       mode:
         description: "pool = measure clean recordings; images = fetch q1/items.json images; build = render q1/queue.json Reels"
         type: choice
-        options: [pool, images, imagesx, build]
+        options: [pool, images, imagesx, build, check321]
         default: pool
 
 permissions:
@@ -26,6 +26,12 @@ jobs:
           python-version: "3.12"
       - run: pip install requests==2.32.3 && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick
       - run: python tools/queue_tools.py ${{ inputs.mode }}
+      - name: Upload check results
+        if: always() && inputs.mode == 'check321'
+        uses: actions/upload-artifact@v4
+        with:
+          name: check321
+          path: /tmp/out
       - name: Upload images
         if: inputs.mode == 'images' || inputs.mode == 'imagesx'
         run: |
