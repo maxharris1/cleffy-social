@@ -138,9 +138,9 @@ def audio(budget):
     json.dump({t: v for t, v in meas.items() if t not in pool}, open(f"{OUT}/pool_new.json", "w"), indent=0, ensure_ascii=False)
 
 
-def main():
-    t0 = time.time()
+def main(part="pics"):
+    if part == "audio":
+        audio(budget=4.4 * 3600); return
     for step in (images, search):
         try: step()
         except Exception as ex: print("STEP FAILED", step.__name__, ex)
-    audio(budget=4.3 * 3600 - (time.time() - t0))
