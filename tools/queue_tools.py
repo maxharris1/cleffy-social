@@ -302,5 +302,7 @@ if __name__ == "__main__":
     elif cmd == "build": build(int(sys.argv[2]), int(sys.argv[3]))
     elif cmd == "check321":
         import check321; check321.main()
+    elif cmd == "fetch321":
+        import check321; check321.sheets()
     elif cmd == "check321a":
         import check321; check321.main("audio")

@@ -144,3 +144,24 @@ def main(part="pics"):
     for step in (images, search):
         try: step()
         except Exception as ex: print("STEP FAILED", step.__name__, ex)
+
+
+def sheets(src="/tmp/out", dst="q1/321/out"):
+    """Contact sheets of the thumbnails (labelled), plus the JSON results, committed to the branch for review."""
+    import glob, shutil, subprocess
+    os.makedirs(f"{dst}/sheets", exist_ok=True)
+    for f in glob.glob(f"{src}/*.json"): shutil.copy(f, dst)
+    def sheet(files, labels, out):
+        args = ["montage"]
+        for f, l in zip(files, labels): args += ["-label", l[:40], f]
+        args += ["-tile", "4x", "-geometry", "300x300+6+6", "-pointsize", "13", "-background", "#808080", "-quality", "72", out]
+        subprocess.run(args, check=False)
+    th = sorted(glob.glob(f"{src}/thumbs/*.jpg"))
+    for i in range(0, len(th), 16):
+        part = th[i:i + 16]
+        sheet(part, [os.path.basename(p)[:-4] for p in part], f"{dst}/sheets/items-{i // 16:02d}.jpg")
+    if os.path.exists(f"{src}/search.json"):
+        res = json.load(open(f"{src}/search.json"))
+        for qi, (q, v) in enumerate(res.items()):
+            files = [f"{src}/{h['thumbfile']}" for h in v["hits"] if os.path.exists(f"{src}/{h['thumbfile']}")]
+            if files: sheet(files, [f"{i}" for i in range(len(files))], f"{dst}/sheets/q{qi:03d}-{slug(q)}.jpg")

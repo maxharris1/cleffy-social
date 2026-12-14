@@ -6,8 +6,11 @@ on:
       mode:
         description: "pool = measure clean recordings; images = fetch q1/items.json images; build = render q1/queue.json Reels"
         type: choice
-        options: [pool, images, imagesx, build, check321, check321a]
+        options: [pool, images, imagesx, build, check321, check321a, fetch321]
         default: pool
+      run_id:
+        description: "fetch321: the run whose check results to fetch"
+        required: false
 
 permissions:
   contents: write
@@ -25,6 +28,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests==2.32.3 && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick
+      - name: Fetch check results
+        if: inputs.mode == 'fetch321'
+        run: gh run download ${{ inputs.run_id }} -D /tmp/dl && mkdir -p /tmp/out && cp -r /tmp/dl/*/. /tmp/out/
       - run: python tools/queue_tools.py ${{ inputs.mode }}
       - name: Upload check results
         if: always() && (inputs.mode == 'check321' || inputs.mode == 'check321a')
