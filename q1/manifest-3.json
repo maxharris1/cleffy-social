@@ -140,14 +140,14 @@
   "hf_db": -49.1
  },
  "98": {
-  "file": "File:Maurice Ravel - Miroirs - 3. Une barque sur l'océan.flac",
-  "license": "CC BY-SA 3.0",
-  "artist": "",
-  "mean_db": -18.5,
-  "title": "Ravel, Miroirs: Une barque sur l'océan",
-  "performer": "Ravel, Une barque sur l'océan from Miroirs",
-  "flatness": 0.0199,
-  "hf_db": -55.1
+  "file": "File:Maurice Ravel - Le Tombeau de Couperin - VI. Toccata (Robert Casadesus, 1951).flac",
+  "license": "Public domain",
+  "artist": "Maurice Ravel",
+  "mean_db": -17.4,
+  "title": "Ravel, Le Tombeau de Couperin: Toccata",
+  "performer": "Ravel, Toccata from Le Tombeau de Couperin, played by Robert Casadesus",
+  "flatness": 0.0258,
+  "hf_db": -53.0
  },
  "102": {
   "file": "File:Haydn - String Quartet, Op. 64 No. 5 in D major 'The Lark' - I. Allegro moderato (Musopen String Quartet).flac",
