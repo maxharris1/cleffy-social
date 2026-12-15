@@ -300,14 +300,14 @@
   "hf_db": -47.5
  },
  "174": {
-  "file": "File:Jean-Philippe Rameau - Les Tourbillons (Marcelle Meyer, 1953).flac",
-  "license": "Public domain",
-  "artist": "Jean-Philippe Rameau",
-  "mean_db": -17.2,
-  "title": "Rameau, Les tourbillons",
-  "performer": "Rameau, Les tourbillons, played by Marcelle Meyer",
-  "flatness": 0.0189,
-  "hf_db": -54.0
+  "file": "File:Purcell TheFairyQueen ActI Overture Z629 Esmuc.flac",
+  "license": "CC BY-SA 4.0",
+  "artist": "",
+  "mean_db": -18.2,
+  "title": "Purcell, The Fairy Queen, Overture",
+  "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)",
+  "flatness": 0.0389,
+  "hf_db": -44.9
  },
  "178": {
   "file": "File:Chopin - Grande valse brillante in E flat major, Op. 18.ogg",
@@ -490,14 +490,14 @@
   "hf_db": -48.9
  },
  "142": {
-  "file": "File:Satie Gymnopedie No 2 performed by Michael Laucke.flac",
+  "file": "File:Bach Brandenburg 4 coda to the 3rd movement.wav",
   "license": "Public domain",
-  "artist": "Mlaucke",
-  "mean_db": -18.6,
-  "title": "Satie, Gymnopédie No. 2",
-  "performer": "Satie, Gymnopédie No. 2, played by Michael Laucke",
-  "flatness": 0.051,
-  "hf_db": -53.5
+  "artist": "J.S.Bach",
+  "mean_db": -19.5,
+  "title": "Bach, Brandenburg Concerto No. 4",
+  "performer": "Bach, Brandenburg Concerto No. 4, coda of the finale",
+  "flatness": 0.0442,
+  "hf_db": -44.2
  },
  "154": {
   "file": "File:Landini - Ecco la primavera.ogg",
@@ -520,14 +520,14 @@
   "hf_db": -58.0
  },
  "222": {
-  "file": "File:Satie Gymnopedie No 2 performed by Michael Laucke.flac",
-  "license": "Public domain",
-  "artist": "Mlaucke",
-  "mean_db": -18.6,
-  "title": "Satie, Gymnopédie No. 2",
-  "performer": "Satie, Gymnopédie No. 2, played by Michael Laucke",
-  "flatness": 0.051,
-  "hf_db": -53.5
+  "file": "File:Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - Philip Milman - Lud and Schlatts Musical Emporium.wav",
+  "license": "CC BY 3.0",
+  "artist": "Music by Antonio Vivaldi published in 1725; Recording conducted by Philip Milman; Funded by Ludwig Ahgren and Jschlatt",
+  "mean_db": -15.9,
+  "title": "Vivaldi, Winter",
+  "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)",
+  "flatness": 0.0329,
+  "hf_db": -42.8
  },
  "230": {
   "file": "File:\"Black Canary Rag\" (1911), by Harry Austin Tierney.mp3",
@@ -550,14 +550,14 @@
   "hf_db": -60.2
  },
  "238": {
-  "file": "File:Missa Papae Marcelli - V. Agnus Dei I.flac",
-  "license": "CC0",
-  "artist": "European Archive Music / Giovanni Pierluigi da Palestrina",
-  "mean_db": -17.9,
-  "title": "Palestrina, Missa Papae Marcelli: Agnus Dei I",
-  "performer": "Palestrina, Missa Papae Marcelli: Agnus Dei I, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
-  "flatness": 0.0422,
-  "hf_db": -51.4
+  "file": "File:Wagner, Tristan, Liebestod closing bars 01.wav",
+  "license": "Public domain",
+  "artist": "Wagner",
+  "mean_db": -20.1,
+  "title": "Wagner, Tristan und Isolde, Liebestod",
+  "performer": "Wagner, Tristan und Isolde, closing bars of the Liebestod",
+  "flatness": 0.0447,
+  "hf_db": -43.5
  },
  "114": {
   "file": "File:The Jogo Blues by W.C. Handy (1913).mp3",
