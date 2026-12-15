@@ -70,54 +70,54 @@
   "hf_db": -48.2
  },
  "61": {
-  "file": "File:Бетховен Людвиг Ван - Соната 8 для ф-но Патетическая в до миноре, Op. 13 - 2. Adagio cantabile.wav",
-  "license": "CC0",
-  "artist": "Ludwig van Beethoven",
-  "mean_db": -17.1,
-  "title": "Beethoven, 'Pathétique' Sonata, Adagio cantabile",
-  "performer": "Beethoven, 'Pathétique' Sonata, Adagio cantabile, recording by Ludwig van Beethoven",
-  "flatness": 0.0125,
-  "hf_db": -60.2
+  "file": "File:Bach, JS - Prelude (WTC Bk-1 No-5 (Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Bach, JS.",
+  "mean_db": -19.7,
+  "title": "J. S. Bach, Prelude No. 5, Well-Tempered Clavier Book 1",
+  "performer": "J. S. Bach, Prelude No. 5, Well-Tempered Clavier Book 1, played by eldüendesüarez",
+  "flatness": 0.01,
+  "hf_db": -53.6
  },
  "65": {
-  "file": "File:Der Erlkönig.wav",
+  "file": "File:Haydn from C minor Sonata finale 01.wav",
   "license": "Public domain",
-  "artist": "Vertonung: Suno AI, Text: Goethe",
-  "mean_db": -15.9,
-  "title": "Schubert, Erlkönig",
-  "performer": "Schubert, Erlkönig, recording by Vertonung: Suno AI, Text: Goethe",
-  "flatness": 0.0479,
-  "hf_db": -47.2
+  "artist": "Joseph Haydn",
+  "mean_db": -19.4,
+  "title": "Haydn, Sonata in C minor, finale",
+  "performer": "Haydn, Sonata in C minor, finale, recording by Joseph Haydn",
+  "flatness": 0.0084,
+  "hf_db": -54.3
  },
  "69": {
-  "file": "File:Bach, JS - Fugue (WTC Bk-1 No-7) (Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Bach, JS",
-  "mean_db": -18.3,
-  "title": "J. S. Bach, Fugue No. 7, Well-Tempered Clavier Book 1",
-  "performer": "J. S. Bach, Fugue No. 7, Well-Tempered Clavier Book 1, played by eldüendesüarez",
-  "flatness": 0.0124,
-  "hf_db": -51.2
+  "file": "File:Puer natus est nobis - Concert Band - United States Air Force Band.mp3",
+  "license": "Public domain",
+  "artist": "Composition: traditional; Performance: United States Air Force Band, Concert Band; Recording: United States Air Force Ba",
+  "mean_db": -18.6,
+  "title": "Puer natus est nobis (Gregorian chant)",
+  "performer": "Puer natus est nobis (Gregorian chant), performed by the U.S. Air Force Band",
+  "flatness": 0.0318,
+  "hf_db": -52.9
  },
  "73": {
-  "file": "File:Robert Schumann - Concerto for Piano and Orchestra in A minor, op. 54 - 1. Allegro affettuoso (Sviatoslav Richter, Witold Rowicki, Warsaw National Philharmonic Orchestra, 1959).flac",
-  "license": "Public domain",
-  "artist": "Sviatoslav Richter, Witold Rowicki, Warsaw National Philharmonic Orchestra",
-  "mean_db": -21.5,
-  "title": "Schumann, Piano Concerto, first movement",
-  "performer": "Schumann, Piano Concerto, first movement, recording via Wikimedia Commons",
-  "flatness": 0.0412,
-  "hf_db": -52.3
+  "file": "File:Sweet Pipa Of Mine (Antti Luode).mp3",
+  "license": "CC BY 3.0",
+  "artist": "Antti Luode",
+  "mean_db": -18.8,
+  "title": "Antti Luode, Sweet Pipa Of Mine",
+  "performer": "Antti Luode, Sweet Pipa Of Mine, played on pipa",
+  "flatness": 0.0243,
+  "hf_db": -51.2
  },
  "77": {
-  "file": "File:AnandaBhairavi.wav",
+  "file": "File:G Major Sonata of Domenico Scarlatti (Allegro K146) played and learned by piano student Zichen,Tao.wav",
   "license": "CC BY-SA 4.0",
-  "artist": "Arunasank",
-  "mean_db": -19.5,
-  "title": "Raga Anandabhairavi (Carnatic tradition)",
-  "performer": "Raga Anandabhairavi (Carnatic tradition), recording by Arunasank",
-  "flatness": 0.0358,
-  "hf_db": -49.7
+  "artist": "Jason M. C., Han",
+  "mean_db": -18.1,
+  "title": "Scarlatti, Sonata in G major, K. 146",
+  "performer": "Scarlatti, Sonata in G major, K. 146, recording by Jason M. C., Han",
+  "flatness": 0.0493,
+  "hf_db": -52.9
  },
  "81": {
   "file": "File:Freie Kirchenmusik - Es ist ein Ros entsprungen zum Mitsingen (EG 30).mp3",
