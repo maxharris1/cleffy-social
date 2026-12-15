@@ -360,14 +360,14 @@
   "hf_db": -53.7
  },
  "199": {
-  "file": "File:Schubert - Piano Sonata No. 8 in E flat major, D568 - III. Menuetto (Allegretto) (Paul Pitman).flac",
+  "file": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
   "license": "Public domain",
-  "artist": "Franz Schubert",
-  "mean_db": -19.8,
-  "title": "Schubert, Sonata in E-flat, D. 568, Menuetto",
-  "performer": "Schubert, Sonata in E-flat, D. 568, Menuetto, played by Paul Pitman",
-  "flatness": 0.0215,
-  "hf_db": -54.5
+  "artist": "Mlaucke",
+  "mean_db": -18.0,
+  "title": "Satie, Gymnopédie No. 1, on guitar",
+  "performer": "Michael Laucke (public domain)",
+  "flatness": 0.0364,
+  "hf_db": -46.2
  },
  "203": {
   "file": "File:Volte - Stellar Brass - United States Air Force Band of the Rockies.mp3",
@@ -410,14 +410,14 @@
   "hf_db": -42.4
  },
  "223": {
-  "file": "File:\"Leola (Two-Step)\" (1905), by Scott Joplin.mp3",
-  "license": "Public domain",
-  "artist": "",
-  "mean_db": -18.9,
-  "title": "Scott Joplin, Leola (1905)",
-  "performer": "Scott Joplin, Leola (1905), recording via Wikimedia Commons",
-  "flatness": 0.0084,
-  "hf_db": -51.0
+  "file": "File:伊丹の秋洗い唄.wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Unknown authorUnknown author;",
+  "mean_db": -18.5,
+  "title": "Itami Aki Arai Uta, a traditional sake brewers' song",
+  "performer": "Hiroshi Minato, Mahito Yabuta, shakuhachi Inoue Yuizan (CC BY-SA 4.0)",
+  "flatness": 0.0373,
+  "hf_db": -41.1
  },
  "227": {
   "file": "File:Missa Papae Marcelli - III. Credo.flac",
@@ -550,14 +550,14 @@
   "hf_db": -49.4
  },
  "235": {
-  "file": "File:Beethoven - String Quartet No. 6 in B flat major, Op. 18 No. 6 - III. Scherzo (Musopen String Quartet).flac",
-  "license": "Public domain",
-  "artist": "Ludwig van Beethoven",
-  "mean_db": -19.5,
-  "title": "Beethoven, String Quartet Op. 18 No. 6, Scherzo",
-  "performer": "Beethoven, String Quartet Op. 18 No. 6, Scherzo, performed by the Musopen String Quartet",
-  "flatness": 0.0193,
-  "hf_db": -45.1
+  "file": "File:Música de organillero de la Ciudad de México, noviembre 2020.mp3",
+  "license": "CC BY-SA 4.0",
+  "artist": "Juan Carlos Fonseca Mata",
+  "mean_db": -19.7,
+  "title": "Barrel organ in Mexico City, 2020",
+  "performer": "Recorded by Juan Carlos Fonseca Mata (CC BY-SA 4.0)",
+  "flatness": 0.0283,
+  "hf_db": -47.8
  },
  "239": {
   "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - III. Allegro (Paul Pitman).flac",
