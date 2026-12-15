@@ -120,54 +120,54 @@
   "hf_db": -52.9
  },
  "81": {
-  "file": "File:Freie Kirchenmusik - Es ist ein Ros entsprungen zum Mitsingen (EG 30).mp3",
+  "file": "File:Boccherini - Minuet (Piano Performance by eldüendesüarez).wav",
   "license": "CC BY-SA 4.0",
-  "artist": "Aurel von Bismarck",
-  "mean_db": -18.5,
-  "title": "Praetorius, Es ist ein Ros entsprungen",
-  "performer": "Praetorius, Es ist ein Ros entsprungen, recording by Aurel von Bismarck",
-  "flatness": 0.0081,
-  "hf_db": -66.2
+  "artist": "Boccherini",
+  "mean_db": -19.2,
+  "title": "Boccherini, Minuet",
+  "performer": "Boccherini, Minuet, played by eldüendesüarez",
+  "flatness": 0.0125,
+  "hf_db": -53.9
  },
  "85": {
-  "file": "File:Chopin - Nocturne No. 2 in E-flat major, Op. 9 No. 2 (Frank Levy).flac",
-  "license": "Public domain",
-  "artist": "Frédéric Chopin / Frank Lévy",
+  "file": "File:Brahms - Intermezzo in A Op-118 No-2 (Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Brahms",
   "mean_db": -18.6,
-  "title": "Chopin, Nocturne Op. 9 No. 2",
-  "performer": "Chopin, Nocturne Op. 9 No. 2, played by Frank Lévy",
-  "flatness": 0.0101,
-  "hf_db": -55.4
+  "title": "Brahms, Intermezzo in A major, Op. 118 No. 2",
+  "performer": "Brahms, Intermezzo in A major, Op. 118 No. 2, played by eldüendesüarez",
+  "flatness": 0.0079,
+  "hf_db": -51.5
  },
  "89": {
-  "file": "File:Jean-Philippe Rameau - Les Niais de Sologne (Marcelle Meyer, 1953).flac",
+  "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
   "license": "Public domain",
-  "artist": "Jean-Philippe Rameau",
-  "mean_db": -17.4,
-  "title": "Rameau, Les niais de Sologne",
-  "performer": "Rameau, Les niais de Sologne, played by Marcelle Meyer",
-  "flatness": 0.0263,
-  "hf_db": -52.5
+  "artist": "François Couperin, Marcelle Meyer (Paris, Salle Adyar, late 1953 or January 1954)",
+  "mean_db": -17.8,
+  "title": "Couperin, Les barricades mystérieuses",
+  "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer",
+  "flatness": 0.0412,
+  "hf_db": -55.3
  },
  "93": {
-  "file": "File:Hark the Herald Angels Sing - Concert Band - United States Air Force Heritage of America Band.mp3",
+  "file": "File:\"The Nonpareil\" (1907), by Scott Joplin.mp3",
   "license": "Public domain",
-  "artist": "Composition: Felix Mendelssohn, Aldo Forte; Performance: United States Air Force Heritage of America Band, Concert Band;",
-  "mean_db": -19.1,
-  "title": "Mendelssohn, Hark! The Herald Angels Sing",
-  "performer": "Mendelssohn, Hark! The Herald Angels Sing, performed by the U.S. Air Force Heritage of America Band",
-  "flatness": 0.0184,
-  "hf_db": -45.0
+  "artist": "",
+  "mean_db": -18.8,
+  "title": "Joplin, The Nonpareil",
+  "performer": "Scott Joplin, The Nonpareil (1907)",
+  "flatness": 0.0102,
+  "hf_db": -49.3
  },
  "97": {
-  "file": "File:Missa Papae Marcelli - I. Kyrie.flac",
-  "license": "CC0",
-  "artist": "European Archive Music / Giovanni Pierluigi da Palestrina",
-  "mean_db": -18.2,
-  "title": "Palestrina, Missa Papae Marcelli: Kyrie",
-  "performer": "Palestrina, Missa Papae Marcelli: Kyrie, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
-  "flatness": 0.036,
-  "hf_db": -48.4
+  "file": "File:Chopin - Waltz No. 5 in A-flat major, Op. 42 (Olga Gurevich).flac",
+  "license": "Public domain",
+  "artist": "Frédéric Chopin",
+  "mean_db": -18.4,
+  "title": "Chopin, Waltz in A-flat major, Op. 42",
+  "performer": "Chopin, Waltz in A-flat major, Op. 42, played by Olga Gurevich",
+  "flatness": 0.01,
+  "hf_db": -53.9
  },
  "101": {
   "file": "File:Paganini - Caprice in A minor, Op. 1, No. 24 (Menuhin, Baller).flac",
