@@ -55,9 +55,7 @@
   "beale-harp-piano-1843",
   "bartsch-ophicleide",
   "ruckers-double-virginal-1581",
-  "mahler-beethoven-lyre-guitar",
   "goermans-chinoiserie-harpsichord",
-  "beckerath-brahms-piano",
   "barak-norman-division-viol"
  ],
  "as_score": [
@@ -1486,6 +1484,18 @@
    "title": "Scarlatti, Sonata in D major, K. 119",
    "performer": "Scarlatti, Sonata in D major, K. 119, played by Ralph Kirkpatrick on harpsichord",
    "max_hf": -43
+  },
+  "schleip-lyraflugel": {
+   "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - II. Andante (Paul Pitman).flac",
+   "start": 0,
+   "title": "Schubert, Piano Sonata in A major, D. 664, Andante",
+   "performer": "Schubert, Piano Sonata in A major, D. 664, Andante, played by Paul Pitman"
+  },
+  "appleton-pipe-organ-1830": {
+   "file": "File:Mendelssohn Vater-unser-Sonate op. 65,6｜Matthias Privler｜Späth-Orgel Allerheiligenkirche München-Schwabing｜2002｜live.mp3",
+   "start": 0,
+   "title": "Mendelssohn, Organ Sonata No. 6, Op. 65",
+   "performer": "Mendelssohn, Organ Sonata No. 6 in D minor, Op. 65, played by Matthias Privler"
   }
  },
  "date_hint": {
@@ -1527,9 +1537,35 @@
   "rossetti-a-christmas-carol",
   "chopin-ballade-4-autograph",
   "ruckers-muselar-1622",
-  "debussy-la-mer-hokusai-cover"
+  "debussy-la-mer-hokusai-cover",
+  "schleip-lyraflugel",
+  "dvorak-new-world-title-page",
+  "eakins-home-scene",
+  "beethoven-ninth-autograph",
+  "ruckers-double-virginal-1581",
+  "schubert-unfinished-scherzo",
+  "appleton-pipe-organ-1830",
+  "viardot-brahms-les-bohemiennes",
+  "de-hooch-family-playing-music",
+  "bach-musical-offering-ricercar",
+  "goermans-chinoiserie-harpsichord",
+  "satie-preludes-flasques-autograph",
+  "barak-norman-division-viol",
+  "holst-planets-1921-score",
+  "tanner-banjo-lesson",
+  "hartker-antiphoner-gregory",
+  "antonius-stradivari-1711",
+  "montpellier-codex",
+  "erard-witley-court-grand",
+  "ravel-barque-sur-locean",
+  "van-mieris-lady-harpsichord"
  ],
  "n0": 58,
  "d0": "2026-12-15",
- "ndays": 68
+ "ndays": 68,
+ "fix": {
+  "dvorak-new-world-title-page": {
+   "head": "The New World Symphony gets its name."
+  }
+ }
 }
