@@ -1463,10 +1463,10 @@
    "performer": "Chopin, Waltz in A-flat major, Op. 42, played by Olga Gurevich"
   },
   "ravel-barque-sur-locean": {
-   "file": "File:Maurice Ravel - Miroirs - 3. Une barque sur l'océan.flac",
+   "file": "File:Maurice Ravel - Le Tombeau de Couperin - VI. Toccata (Robert Casadesus, 1951).flac",
    "start": 0,
-   "title": "Ravel, Miroirs: Une barque sur l'océan",
-   "performer": "Ravel, Une barque sur l'océan from Miroirs"
+   "title": "Ravel, Le Tombeau de Couperin: Toccata",
+   "performer": "Ravel, Toccata from Le Tombeau de Couperin, played by Robert Casadesus"
   },
   "schubert-unfinished-scherzo": {
    "file": "File:Schubert - Piano Sonata No. 14 in A minor, D784 - I. Allegro giusto (Paul Pitman).flac",
@@ -1484,7 +1484,8 @@
    "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
    "start": 0,
    "title": "Scarlatti, Sonata in D major, K. 119",
-   "performer": "Scarlatti, Sonata in D major, K. 119, played by Ralph Kirkpatrick on harpsichord"
+   "performer": "Scarlatti, Sonata in D major, K. 119, played by Ralph Kirkpatrick on harpsichord",
+   "max_hf": -43
   }
  },
  "date_hint": {

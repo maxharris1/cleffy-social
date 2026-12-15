@@ -1689,10 +1689,10 @@
   "video": "reels/c98-ravel-barque-sur-locean.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Maurice Ravel - Miroirs - 3. Une barque sur l'océan.flac",
+   "file": "File:Maurice Ravel - Le Tombeau de Couperin - VI. Toccata (Robert Casadesus, 1951).flac",
    "start": 0,
-   "title": "Ravel, Miroirs: Une barque sur l'océan",
-   "performer": "Ravel, Une barque sur l'océan from Miroirs"
+   "title": "Ravel, Le Tombeau de Couperin: Toccata",
+   "performer": "Ravel, Toccata from Le Tombeau de Couperin, played by Robert Casadesus"
   },
   "head": "Ravel's ocean piece, corrected in his own ink.",
   "sub": "A page from an ink copy of Une barque sur l'océan, the third piece of Miroirs (1904 to 1905), which Ravel corrected by hand. The title is in his writing.",
@@ -1718,7 +1718,8 @@
    "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
    "start": 0,
    "title": "Scarlatti, Sonata in D major, K. 119",
-   "performer": "Scarlatti, Sonata in D major, K. 119, played by Ralph Kirkpatrick on harpsichord"
+   "performer": "Scarlatti, Sonata in D major, K. 119, played by Ralph Kirkpatrick on harpsichord",
+   "max_hf": -43
   },
   "head": "A tiny painting that a German prince called his crown.",
   "sub": "Frans van Mieris painted this lady at the harpsichord in 1658, on a wooden panel about 32 centimeters tall.",
