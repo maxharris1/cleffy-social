@@ -50,84 +50,84 @@
   "hf_db": -49.1
  },
  "60": {
-  "file": "File:Missa Papae Marcelli - V. Agnus Dei I.flac",
+  "file": "File:Missa Papae Marcelli - VI. Agnus Dei II.flac",
   "license": "CC0",
   "artist": "European Archive Music / Giovanni Pierluigi da Palestrina",
-  "mean_db": -17.9,
-  "title": "Palestrina, Missa Papae Marcelli: Agnus Dei I",
-  "performer": "Palestrina, Missa Papae Marcelli: Agnus Dei I, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
-  "flatness": 0.0422,
-  "hf_db": -51.4
+  "mean_db": -17.7,
+  "title": "Palestrina, Missa Papae Marcelli: Agnus Dei II",
+  "performer": "Palestrina, Missa Papae Marcelli: Agnus Dei II, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+  "flatness": 0.033,
+  "hf_db": -51.6
  },
  "64": {
-  "file": "File:François Couperin - Le tic toc choc ou les maillotins (Marcelle Meyer, 1954).flac",
+  "file": "File:Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
   "license": "Public domain",
-  "artist": "François Couperin, Marcelle Meyer (Paris, Salle Adyar, late 1953 or January 1954)",
-  "mean_db": -17.5,
-  "title": "Couperin, Le tic-toc-choc",
-  "performer": "Couperin, Le tic-toc-choc, played by Marcelle Meyer",
-  "flatness": 0.0354,
-  "hf_db": -50.4
+  "artist": "Composition: SSgt Tim Davis and SrA David Duneman, James Pierpont; Mixing and Mastering: SSgt Tim Davis; Performance: Un",
+  "mean_db": -19.4,
+  "title": "Pierpont, Jingle Bells",
+  "performer": "Pierpont, Jingle Bells, performed by Starlifter and Roots in Blue, U.S. Air Force Band of Mid-America",
+  "flatness": 0.053,
+  "hf_db": -41.5
  },
  "68": {
-  "file": "File:Hungarian Dance No. 1 - Strolling Strings - United States Air Force Band.mp3",
+  "file": "File:Silent Night - Singing Sergeants - United States Air Force Band.mp3",
   "license": "Public domain",
-  "artist": "Johannes Brahms",
-  "mean_db": -18.7,
-  "title": "Brahms, Hungarian Dance No. 1",
-  "performer": "Brahms, Hungarian Dance No. 1, performed by the U.S. Air Force Strolling Strings",
-  "flatness": 0.0364,
-  "hf_db": -45.3
+  "artist": "Composition: Franz Xaver Gruber; Lyrics: John F. Young; Performance: United States Air Force Band; Recording: United Sta",
+  "mean_db": -19.4,
+  "title": "Gruber, Silent Night",
+  "performer": "Gruber, Silent Night, performed by the U.S. Air Force Singing Sergeants",
+  "flatness": 0.0267,
+  "hf_db": -60.4
  },
  "72": {
-  "file": "File:Debussy - Arabesque No-1 in E (Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Debussy",
-  "mean_db": -18.1,
-  "title": "Debussy, Arabesque No. 1",
-  "performer": "Debussy, Arabesque No. 1, played by eldüendesüarez",
-  "flatness": 0.0088,
-  "hf_db": -53.0
+  "file": "File:Paganini - Caprice in A minor, Op. 1, No. 24 (Menuhin, Baller).flac",
+  "license": "Public domain",
+  "artist": "Concert Films Corporation/Paul Gordon",
+  "mean_db": -19.6,
+  "title": "Paganini, Caprice No. 24",
+  "performer": "Paganini, Caprice No. 24, played by Yehudi Menuhin",
+  "flatness": 0.0477,
+  "hf_db": -47.0
  },
  "76": {
-  "file": "File:François Couperin - Le tic toc choc ou les maillotins (Marcelle Meyer, 1954).flac",
+  "file": "File:Chopin - Ballade No. 4 in F minor, Op. 52 (Frank Levy).flac",
   "license": "Public domain",
-  "artist": "François Couperin, Marcelle Meyer (Paris, Salle Adyar, late 1953 or January 1954)",
-  "mean_db": -17.5,
-  "title": "Couperin, Le tic-toc-choc",
-  "performer": "Couperin, Le tic-toc-choc, played by Marcelle Meyer",
-  "flatness": 0.0354,
-  "hf_db": -50.4
+  "artist": "Frédéric Chopin / Frank Lévy",
+  "mean_db": -17.0,
+  "title": "Chopin, Ballade No. 4 in F minor, Op. 52",
+  "performer": "Chopin, Ballade No. 4 in F minor, Op. 52, played by Frank Lévy",
+  "flatness": 0.0101,
+  "hf_db": -54.1
  },
  "80": {
-  "file": "File:\"Black Canary Rag\" (1911), by Harry Austin Tierney.mp3",
+  "file": "File:Chopin - Polonaise No. 6 in A-flat major, Op. 53 'Héroïque' (Luke Faulkner).flac",
   "license": "Public domain",
-  "artist": "Harry Austin Tierney",
+  "artist": "Frédéric Chopin / Luke Faulkner",
   "mean_db": -19.1,
-  "title": "Harry Austin Tierney, Black Canary Rag (1911)",
-  "performer": "Harry Austin Tierney, Black Canary Rag (1911), recording by Harry Austin Tierney",
-  "flatness": 0.0085,
-  "hf_db": -51.5
+  "title": "Chopin, Polonaise in A-flat, Op. 53 'Heroic'",
+  "performer": "Chopin, Polonaise in A-flat, Op. 53 'Heroic', played by Luke Faulkner",
+  "flatness": 0.0202,
+  "hf_db": -57.4
  },
  "84": {
-  "file": "File:Boccherini - Minuet (Piano Performance by eldüendesüarez).wav",
+  "file": "File:Beethoven - Moonlight Sonata Op-27 No-2 Mvt-1. (Piano Performance by eldüendesüarez)wav.wav",
   "license": "CC BY-SA 4.0",
-  "artist": "Boccherini",
-  "mean_db": -19.2,
-  "title": "Boccherini, Minuet",
-  "performer": "Boccherini, Minuet, played by eldüendesüarez",
-  "flatness": 0.0125,
-  "hf_db": -53.9
+  "artist": "Beethoven",
+  "mean_db": -17.4,
+  "title": "Beethoven, Moonlight Sonata, Op. 27 No. 2, first movement",
+  "performer": "Beethoven, Moonlight Sonata, Op. 27 No. 2, first movement, played by eldüendesüarez",
+  "flatness": 0.0071,
+  "hf_db": -61.2
  },
  "96": {
-  "file": "File:Rameau- Nouvelles Suites de pièces de clavecin- Suite en la mineur - Gavotte et six doubles.flac",
+  "file": "File:La mer - I. De l'aube à midi sur la mer - Concert Band - United States Air Force Band.mp3",
   "license": "Public domain",
-  "artist": "Jean-Philippe Rameau",
-  "mean_db": -19.4,
-  "title": "Rameau, Gavotte with six doubles",
-  "performer": "Rameau, Gavotte with six doubles, recording by Jean-Philippe Rameau",
-  "flatness": 0.0262,
-  "hf_db": -54.4
+  "artist": "Claude Debussy",
+  "mean_db": -20.3,
+  "title": "Debussy, La mer: From Dawn to Noon on the Sea",
+  "performer": "Debussy, La mer: From Dawn to Noon on the Sea, performed by the U.S. Air Force Band",
+  "flatness": 0.0226,
+  "hf_db": -49.8
  },
  "100": {
   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 04 Fugue No. 2 in C minor, BWV 847.flac",
@@ -520,14 +520,14 @@
   "hf_db": -52.9
  },
  "92": {
-  "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 04 Fugue No. 2 in C minor, BWV 847.flac",
+  "file": "File:Flight of the Bumblebee - Concert Band - United States Air Force Band of the Rockies.mp3",
   "license": "Public domain",
-  "artist": "Johann Sebastian Bach",
-  "mean_db": -17.5,
-  "title": "J. S. Bach, Fugue No. 2 in C minor, BWV 847",
-  "performer": "J. S. Bach, Fugue No. 2 in C minor, BWV 847, played by Kimiko Ishizaka",
-  "flatness": 0.0158,
-  "hf_db": -55.6
+  "artist": "Nikolai Rimsky-Korsakov",
+  "mean_db": -20.0,
+  "title": "Rimsky-Korsakov, Flight of the Bumblebee",
+  "performer": "Rimsky-Korsakov, Flight of the Bumblebee, performed by the U.S. Air Force Band of the Rockies",
+  "flatness": 0.0178,
+  "hf_db": -47.8
  },
  "136": {
   "file": "File:Satie Gymnopedie No 3 performed by Michael Laucke.flac",

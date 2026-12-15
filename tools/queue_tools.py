@@ -237,6 +237,9 @@ def images(path="q1/items.json", tag="src", failf="q1/image_fails.json"):
 def build(shard, nshards):
     q = json.load(open("q1/queue.json"))
     mine = [e for i, e in enumerate(q) if i % nshards == shard]
+    if os.environ.get("ONLY"):                      # e.g. "76-96": build just one review batch
+        lo, hi = map(int, os.environ["ONLY"].split("-"))
+        mine = [e for e in mine if lo <= e["n"] <= hi]
     MAN = f"q1/manifest-{shard}.json"
     man = json.load(open(MAN)) if os.path.exists(MAN) else {}
     have = set(sh("gh", "release", "view", "q1-reels", "--json", "assets", "--jq", ".assets[].name").stdout.split())
@@ -300,3 +303,9 @@ if __name__ == "__main__":
     elif cmd == "images": images()
     elif cmd == "imagesx": images("q1/items-extra.json", "srcx", "q1/image_fails_x.json")
     elif cmd == "build": build(int(sys.argv[2]), int(sys.argv[3]))
+    elif cmd == "check321":
+        import check321; check321.main()
+    elif cmd == "fetch321":
+        import check321; check321.sheets()
+    elif cmd == "check321a":
+        import check321; check321.main("audio")

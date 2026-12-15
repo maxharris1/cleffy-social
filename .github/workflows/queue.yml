@@ -6,8 +6,15 @@ on:
       mode:
         description: "pool = measure clean recordings; images = fetch q1/items.json images; build = render q1/queue.json Reels"
         type: choice
-        options: [pool, images, imagesx, build]
+        options: [pool, images, imagesx, build, check321, check321a, fetch321]
         default: pool
+      only:
+        description: "build: only these queue numbers, e.g. 76-96 (empty = all)"
+        required: false
+        default: ""
+      run_id:
+        description: "fetch321: the run whose check results to fetch"
+        required: false
 
 permissions:
   contents: write
@@ -25,7 +32,16 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests==2.32.3 && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick
+      - name: Fetch check results
+        if: inputs.mode == 'fetch321'
+        run: gh run download ${{ inputs.run_id }} -D /tmp/dl && mkdir -p /tmp/out && cp -r /tmp/dl/*/. /tmp/out/
       - run: python tools/queue_tools.py ${{ inputs.mode }}
+      - name: Upload check results
+        if: always() && (inputs.mode == 'check321' || inputs.mode == 'check321a')
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.mode }}
+          path: /tmp/out
       - name: Upload images
         if: inputs.mode == 'images' || inputs.mode == 'imagesx'
         run: |
@@ -50,6 +66,7 @@ jobs:
         shard: [0, 1, 2, 3]
     env:
       GH_TOKEN: ${{ github.token }}
+      ONLY: ${{ inputs.only }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -61,8 +78,13 @@ jobs:
           mkdir -p /tmp/src && gh release download q1-src -p 'src-*.zip' -D /tmp/src && (cd /tmp/src && for z in src-*.zip; do unzip -oq "$z"; done)
       - name: Render frames and covers
         run: |
-          NS=$(python -c "import json; q=json.load(open('q1/queue.json')); print(' '.join(str(e['n']) for i, e in enumerate(q) if i % 4 == ${{ matrix.shard }}))")
+          NS=$(python -c "import json; q=json.load(open('q1/queue.json')); import os; lo, hi = map(int, (os.environ.get('ONLY') or '0-99999').split('-')); print(' '.join(str(e['n']) for i, e in enumerate(q) if i % 4 == ${{ matrix.shard }} and lo <= e['n'] <= hi))")
           python q1/render/render_q1.py q1/queue.json /tmp/src /tmp/frames $NS
+      - name: Keep review copies of the frames
+        if: inputs.only != ''
+        run: |
+          mkdir -p "q1/321/review/$ONLY"
+          python -c "import glob, os; from PIL import Image; [Image.open(f).convert('RGB').resize((540, 960)).save('q1/321/review/' + os.environ['ONLY'] + '/' + os.path.basename(f), quality=85) for f in glob.glob('/tmp/frames/frames/*.jpg')]"
       - run: python tools/queue_tools.py build ${{ matrix.shard }} 4
       - name: Commit manifest
         if: always()
