@@ -1574,6 +1574,372 @@
    "start": 0,
    "title": "Haydn, String Quartet in D major, Op. 64 No. 5, Adagio",
    "performer": "Haydn, String Quartet in D major, Op. 64 No. 5, Adagio, played by the Musopen String Quartet"
+  },
+  "debussy-estampes-bnf": {
+   "file": "File:Claude Debussy, Images - 01 Reflets dans l'eau (Marcelle Meyer, 1957).flac",
+   "start": 0,
+   "title": "Debussy, Reflets dans l'eau",
+   "performer": "Debussy, Reflets dans l'eau, played by Marcelle Meyer, 1957"
+  },
+  "ruckers-1640-harpsichord-midas": {
+   "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
+   "start": 0,
+   "title": "Couperin, Les Barricades mystérieuses",
+   "performer": "Couperin, Les Barricades mystérieuses, played by Marcelle Meyer, 1954"
+  },
+  "neapolitan-harpsichord-c1690": {
+   "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
+   "start": 0,
+   "title": "Scarlatti, Sonatas K. 119 and 120",
+   "performer": "Scarlatti, Sonatas K. 119 and 120, played on harpsichord by Ralph Kirkpatrick, 1954"
+  },
+  "grabner-school-clavichord": {
+   "file": "File:Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 01 Aria.mp3",
+   "start": 0,
+   "title": "Bach, Goldberg Variations, Aria",
+   "performer": "Bach, Goldberg Variations, Aria, played by Kimiko Ishizaka"
+  },
+  "clavicytherium-upright-harpsichord": {
+   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 18 Fugue No. 9 in E major, BWV 854.flac",
+   "start": 0,
+   "title": "Bach, Fugue No. 9 in E major, BWV 854",
+   "performer": "Bach, Well-Tempered Clavier, Fugue No. 9 in E major, played by Kimiko Ishizaka"
+  },
+  "francesca-stradivari-1694": {
+   "file": "File:Vivaldi - Four Seasons 4 Winter Air Force Strings - United States Air Force Band.mp3",
+   "start": 30,
+   "title": "Vivaldi, Winter",
+   "performer": "Vivaldi, The Four Seasons, Winter, played by the Air Force Strings, U.S. Air Force Band"
+  },
+  "botnen-hardanger-fiddle-1756": {
+   "file": "File:Mozart - String Quartet No. 15 in D minor, K421 - I. Allegro moderato (Musopen String Quartet).flac",
+   "start": 0,
+   "title": "Mozart, String Quartet in D minor, K. 421",
+   "performer": "Mozart, String Quartet in D minor, K. 421, Allegro moderato, played by the Musopen String Quartet"
+  },
+  "sumer-is-icumen-in-harley-978": {
+   "file": "File:Sumer Is Icumen In (13th century English round).ogg",
+   "start": 0,
+   "title": "Sumer is icumen in",
+   "performer": "Sumer is icumen in, 13th-century English round, recording by Brandtnight2000 (CC BY-SA 4.0)"
+  },
+  "bach-ornament-table": {
+   "file": "File:Bach, JS - Prelude in C (WTC) Bk.1) (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "Bach, Prelude in C major, BWV 846",
+   "performer": "Bach, Prelude in C major, BWV 846, played by eldüendesüarez (CC BY-SA 4.0)"
+  },
+  "purcell-chacony-autograph": {
+   "file": "File:Purcell TheFairyQueen ActI Overture Z629 Esmuc.flac",
+   "start": 0,
+   "title": "Purcell, The Fairy Queen, Overture",
+   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)"
+  },
+  "clementi-keyed-bugle": {
+   "file": "File:Mozart's Serenade No. 10 \"Grand Partita\" - II. Menuetto - United States Marine Band.mp3",
+   "start": 0,
+   "title": "Mozart, Serenade No. 10, Gran Partita, Menuetto",
+   "performer": "Mozart, Serenade No. 10, Gran Partita, Menuetto, played by the United States Marine Band"
+  },
+  "ravel-sonatine-manuscript-1905": {
+   "file": "File:Maurice Ravel, Sonatine - I. Modéré (Marcelle Meyer, 1954).flac",
+   "start": 0,
+   "title": "Ravel, Sonatine, Modéré",
+   "performer": "Ravel, Sonatine, Modéré, played by Marcelle Meyer, 1954"
+  },
+  "chopin-grande-valse-brillante-op18-ms": {
+   "file": "File:Chopin - Grande valse brillante in E flat major, Op. 18.ogg",
+   "start": 0,
+   "title": "Chopin, Grande valse brillante, Op. 18",
+   "performer": "Chopin, Grande valse brillante in E-flat major, Op. 18"
+  },
+  "narwhal-walking-stick-flute-oboe": {
+   "file": "File:Chopin - Variations for Flute and Piano in E major, B. 9 (Diana Hughes).flac",
+   "start": 0,
+   "title": "Chopin, Variations for flute and piano",
+   "performer": "Chopin, Variations for flute and piano in E major, played by Diana Hughes"
+  },
+  "debussy-deux-arabesques-bnf": {
+   "file": "File:Debussy - Arabesque No-1 in E (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "Debussy, Arabesque No. 1",
+   "performer": "Debussy, Arabesque No. 1, played by eldüendesüarez (CC BY-SA 4.0)"
+  },
+  "schubert-impromptus-op142-autograph": {
+   "file": "File:Schubert's Impromptu no. 2 in A-flat major, D.935 - Chiara Bertoglio.ogg",
+   "start": 0,
+   "title": "Schubert, Impromptu in A-flat major, D. 935 No. 2",
+   "performer": "Schubert, Impromptu in A-flat major, D. 935 No. 2, played by Chiara Bertoglio (CC BY 3.0)"
+  },
+  "mozart-k283-autograph": {
+   "file": "File:Mozart, Wolfgang Amadeus — Piano Sonata No. 10 in C major, K. 330 — 1st movement — Bui-Nguyen Trieu-Tuong — MusOpen Project.mp3",
+   "start": 0,
+   "title": "Mozart, Piano Sonata in C major, K. 330",
+   "performer": "Mozart, Piano Sonata in C major, K. 330, first movement, played by Bui-Nguyen Trieu-Tuong (Musopen) (CC BY-SA 3.0)"
+  },
+  "alletsee-english-violet-1726": {
+   "file": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - III. Allegretto (Musopen String Quartet).flac",
+   "start": 0,
+   "title": "Mozart, String Quartet in C major, K. 465",
+   "performer": "Mozart, String Quartet in C major, K. 465, Allegretto, played by the Musopen String Quartet"
+  },
+  "bach-inventions-autograph-1723": {
+   "file": "File:Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 09 Variatio 8 a 2 Clav.mp3",
+   "start": 0,
+   "title": "Bach, Goldberg Variations, Variation 8",
+   "performer": "Bach, Goldberg Variations, Variation 8, played by Kimiko Ishizaka"
+  },
+  "grancino-viola-d-amore-1701": {
+   "file": "File:Purcell TheFairyQueen ActI Overture Z629 Esmuc.flac",
+   "start": 0,
+   "title": "Purcell, The Fairy Queen, Overture",
+   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)"
+  },
+  "debussy-canope-prelude": {
+   "file": "File:Claude Debussy - Préludes (Livre II) - III. La Puerta del vino (Marcelle Meyer, 1956).flac",
+   "start": 0,
+   "title": "Debussy, La Puerta del vino",
+   "performer": "Debussy, Préludes Book II, La Puerta del vino, played by Marcelle Meyer, 1956"
+  },
+  "schubert-impromptus-op90-autograph": {
+   "file": "File:Schubert's Impromptu no. 1 in C minor, D.899 - Chiara Bertoglio.ogg",
+   "start": 0,
+   "title": "Schubert, Impromptu in C minor, D. 899 No. 1",
+   "performer": "Schubert, Impromptu in C minor, D. 899 No. 1, played by Chiara Bertoglio (CC BY 3.0)"
+  },
+  "prince-lu-qin-1634": {
+   "file": "File:Pingsha Luoyan.ogg",
+   "start": 0,
+   "title": "Pingsha Luoyan (Wild Geese on the Sandbank)",
+   "performer": "Pingsha Luoyan, a classic guqin piece, recording by CharlieHuang (CC BY 2.5)"
+  },
+  "beethoven-rage-over-lost-penny": {
+   "file": "File:Beethoven - Bagatelle Op-33 No-1 (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "Beethoven, Bagatelle Op. 33 No. 1",
+   "performer": "Beethoven, Bagatelle Op. 33 No. 1, played by eldüendesüarez (CC BY-SA 4.0)"
+  },
+  "haas-natural-trumpet": {
+   "file": "File:Volte - Stellar Brass - United States Air Force Band of the Rockies.mp3",
+   "start": 0,
+   "title": "Praetorius, Volte from Terpsichore",
+   "performer": "Praetorius, Volte from Terpsichore, played by the Stellar Brass, U.S. Air Force Band of the Rockies"
+  },
+  "brahms-an-ein-veilchen": {
+   "file": "File:Brahms - Intermezzo in C-sharp Op-117 No-3 (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "Brahms, Intermezzo Op. 117 No. 3",
+   "performer": "Brahms, Intermezzo Op. 117 No. 3, played by eldüendesüarez (CC BY-SA 4.0)"
+  },
+  "alphonse-sax-cornet-trompe": {
+   "file": "File:Paul Dukas - Villanelle for horn & piano (Dennis Brain, Gerald Moore, 1952).flac",
+   "start": 0,
+   "title": "Dukas, Villanelle for horn and piano",
+   "performer": "Dukas, Villanelle, played by Dennis Brain and Gerald Moore, 1952"
+  },
+  "satie-premiere-sarabande": {
+   "file": "File:Satie Gymnopedie No. 3 for piano solo 01.wav",
+   "start": 0,
+   "title": "Satie, Gymnopédie No. 3",
+   "performer": "Satie, Gymnopédie No. 3"
+  },
+  "mendelssohn-rondo-capriccioso": {
+   "file": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
+   "start": 0,
+   "title": "Mendelssohn, The Hebrides",
+   "performer": "Mendelssohn, The Hebrides overture, played by the Musopen Symphony"
+  },
+  "pace-english-bass-horn": {
+   "file": "File:Dance to the Spirits of Fire - Stellar Brass - United States Air Force Academy Band.mp3",
+   "start": 0,
+   "title": "Dance to the Spirits of Fire",
+   "performer": "Dance to the Spirits of Fire, played by the Stellar Brass, U.S. Air Force Academy Band"
+  },
+  "debussy-plus-que-lente": {
+   "file": "File:Claude Debussy - Préludes (Livre II) - V. Bruyères (Marcelle Meyer, 1956).flac",
+   "start": 30,
+   "title": "Debussy, Bruyères",
+   "performer": "Debussy, Préludes Book II, Bruyères, played by Marcelle Meyer, 1956"
+  },
+  "haydn-bear-symphony-82": {
+   "file": "File:Haydn Symphony 22 opening.wav",
+   "start": 0,
+   "title": "Haydn, Symphony No. 22",
+   "performer": "Haydn, Symphony No. 22, opening"
+  },
+  "chopin-sonata-op4-autograph": {
+   "file": "File:Chopin - Cello Sonata in G minor, Op. 65 - III. Largo (Christopher Harding, Yeonjin Kim).flac",
+   "start": 0,
+   "title": "Chopin, Cello Sonata, Op. 65, Largo",
+   "performer": "Chopin, Cello Sonata in G minor, Op. 65, Largo, played by Christopher Harding and Yeonjin Kim"
+  },
+  "mozart-k537-autograph": {
+   "file": "File:Mozart; Piano Concerto No. 26 in D Major, KV 537 \"Coronation\", 2. Larghetto.flac",
+   "start": 0,
+   "title": "Mozart, Piano Concerto No. 26, K. 537, Larghetto",
+   "performer": "Mozart, Piano Concerto No. 26 in D major, K. 537, Larghetto"
+  },
+  "brahms-wechsellied": {
+   "file": "File:Brahms - Waltz in A-flat Op-39 No-15 (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "Brahms, Waltz Op. 39 No. 15",
+   "performer": "Brahms, Waltz in A-flat, Op. 39 No. 15, played by eldüendesüarez (CC BY-SA 4.0)"
+  },
+  "met-pochette": {
+   "file": "File:Hungarian Dance No. 4 - Strolling Strings - United States Air Force Band.mp3",
+   "start": 0,
+   "title": "Brahms, Hungarian Dance No. 4",
+   "performer": "Brahms, Hungarian Dance No. 4, played by the Strolling Strings, U.S. Air Force Band"
+  },
+  "vivaldi-credo-rv591": {
+   "file": "File:Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - Philip Milman - Lud and Schlatts Musical Emporium.wav",
+   "start": 0,
+   "title": "Vivaldi, Winter",
+   "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)"
+  },
+  "debussy-feux-dartifice": {
+   "file": "File:Claude Debussy - Préludes (Livre II) - XI. Les Tierces alternées (Marcelle Meyer, 1956).flac",
+   "start": 30,
+   "title": "Debussy, Les Tierces alternées",
+   "performer": "Debussy, Préludes Book II, Les Tierces alternées, played by Marcelle Meyer, 1956"
+  },
+  "steinway-1868-grand": {
+   "file": "File:Franz Liszt - Hungarian Rhapsody in D-flat major, S. 244 no. 6 (Martha Argerich, 1962).flac",
+   "start": 0,
+   "title": "Liszt, Hungarian Rhapsody No. 6",
+   "performer": "Liszt, Hungarian Rhapsody No. 6, played by Martha Argerich, 1962"
+  },
+  "met-viola-da-gamba": {
+   "file": "File:Purcell Fantazia upon One Note.wav",
+   "start": 0,
+   "title": "Purcell, Fantazia upon One Note",
+   "performer": "Purcell, Fantazia upon One Note, for viols"
+  },
+  "chappuy-pardessus-de-viole": {
+   "file": "File:Harmonica artificiosa II - SMV - MMG7 0030.wav",
+   "start": 30,
+   "title": "Marais, Suite No. 4 in D major for viola da gamba",
+   "performer": "Marais, Pièces de viole, Book 3, Suite No. 4, from Harmonia artificiosa II (Statens musikverk, public domain)"
+  },
+  "sellas-venetian-guitar": {
+   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+   "start": 30,
+   "title": "Mudarra, Si me llaman a mí",
+   "performer": "Mudarra, Si me llaman a mí (1546), Studio der frühen Musik (Statens musikverk, public domain)"
+  },
+  "orazio-gentileschi-lute-player": {
+   "file": "File:Dikt och ton i drottning Elisabeths England I - SMV - MMG7 0049.wav",
+   "start": 30,
+   "title": "Ferrabosco, Fantasia",
+   "performer": "Alfonso Ferrabosco the younger, Fantasia, from Dikt och ton i drottning Elisabeths England (Statens musikverk, public domain)"
+  },
+  "egyptian-shoulder-harp-1350bce": {
+   "file": "File:Chopin - 12 Études, Op. 25 - No. 1 in A-Flat major 'Harp Study' (Edward Neeman).flac",
+   "start": 0,
+   "title": "Chopin, Étude Op. 25 No. 1, Harp Study",
+   "performer": "Chopin, Étude Op. 25 No. 1, the Harp Study, played by Edward Neeman"
+  },
+  "lyon-healy-style-23-harp": {
+   "file": "File:Evening Fall (Harp) (ISRC USUAN1100236).mp3",
+   "start": 30,
+   "title": "Kevin MacLeod, Evening Fall (Harp)",
+   "performer": "Kevin MacLeod, Evening Fall (Harp) (incompetech.com, CC BY 3.0)"
+  },
+  "boucher-gourd-banjo": {
+   "file": "File:Tom Turpin - Vess L. Ossman - The Buffalo Rag.ogg",
+   "start": 0,
+   "title": "Turpin, The Buffalo Rag",
+   "performer": "Tom Turpin, The Buffalo Rag, played on banjo by Vess L. Ossman, 1906"
+  },
+  "leclerc-melophone": {
+   "file": "File:136,2 Postludium spillet på harmonium.flac",
+   "start": 0,
+   "title": "Postlude on harmonium",
+   "performer": "Postlude played on harmonium, Ruben Collection (CC0)"
+  },
+  "wheatstone-symphonium": {
+   "file": "File:\"Jail Harmonica Blues\" from the America's Army 3 soundtrack.mp3",
+   "start": 0,
+   "title": "Jail Harmonica Blues",
+   "performer": "Jail Harmonica Blues, from the America's Army 3 soundtrack (U.S. Army, public domain)"
+  },
+  "kim-hongdo-dancing-boy": {
+   "file": "File:Dongdaemun nori.wav",
+   "start": 0,
+   "title": "Dongdaemun nori",
+   "performer": "Dongdaemun nori, Korean traditional music (Korea Copyright Commission, CC BY 4.0)"
+  },
+  "bartsch-ophicleide": {
+   "file": "File:Mendelssohn Wedding March 01.wav",
+   "start": 0,
+   "title": "Mendelssohn, Wedding March",
+   "performer": "Mendelssohn, Wedding March from A Midsummer Night's Dream"
+  },
+  "bach-brandenburg-dedication": {
+   "file": "File:Bach Brandenburg 4 coda to the 3rd movement.wav",
+   "start": 0,
+   "title": "Bach, Brandenburg Concerto No. 4",
+   "performer": "Bach, Brandenburg Concerto No. 4, coda of the finale"
+  },
+  "squarcialupi-codex-landini": {
+   "file": "File:Landini - Ecco la primavera.ogg",
+   "start": 0,
+   "title": "Landini, Ecco la primavera",
+   "performer": "Landini, Ecco la primavera, from the Squarcialupi Codex"
+  },
+  "kroyer-grieg-and-nina": {
+   "file": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (Musopen Symphony).flac",
+   "start": 0,
+   "title": "Grieg, Morning Mood",
+   "performer": "Grieg, Peer Gynt Suite No. 1, Morning Mood, played by the Musopen Symphony"
+  },
+  "grieg-wedding-day-troldhaugen-autograph": {
+   "file": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac",
+   "start": 30,
+   "title": "Grieg, In the Hall of the Mountain King",
+   "performer": "Grieg, Peer Gynt Suite No. 1, In the Hall of the Mountain King, played by the Musopen Symphony"
+  },
+  "guardi-venetian-gala-concert": {
+   "file": "File:Vivaldi The Four Seasons, Op. 8 - The Modena Chamber Orchestra - Violin Concerto in F major RV 293 Autumn.mp3",
+   "start": 30,
+   "title": "Vivaldi, Autumn",
+   "performer": "Vivaldi, The Four Seasons, Autumn, played by the Modena Chamber Orchestra"
+  },
+  "bach-mass-b-minor-kyrie": {
+   "file": "File:Bach Quoniam from Mass in B minor - instrumental introduction.wav",
+   "start": 0,
+   "title": "Bach, Mass in B minor, Quoniam",
+   "performer": "Bach, Mass in B minor, Quoniam, instrumental introduction"
+  },
+  "wagner-tristan-final-bars": {
+   "file": "File:Wagner, Tristan, Liebestod closing bars 01.wav",
+   "start": 0,
+   "title": "Wagner, Tristan und Isolde, Liebestod",
+   "performer": "Wagner, Tristan und Isolde, closing bars of the Liebestod"
+  },
+  "handel-king-shall-rejoice": {
+   "file": "File:Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir, Giromella).oga",
+   "start": 0,
+   "title": "Handel, Zadok the Priest",
+   "performer": "Handel, Zadok the Priest, coronation anthem, St Matthew's Concert Choir, dir. Damien Giromella"
+  },
+  "mussorgsky-pictures-bessel-title": {
+   "file": "File:Coronation scene from Boris Godunov.wav",
+   "start": 0,
+   "title": "Mussorgsky, Boris Godunov, Coronation Scene",
+   "performer": "Mussorgsky, Boris Godunov, Coronation Scene"
+  },
+  "huizong-listening-to-the-qin": {
+   "file": "File:Pingsha Luoyan.ogg",
+   "start": 0,
+   "title": "Pingsha Luoyan (Wild Geese on the Sandbank)",
+   "performer": "Pingsha Luoyan, a classic guqin piece, recording by CharlieHuang (CC BY 2.5)"
+  },
+  "mozart-jupiter-first-page": {
+   "file": "File:Mozart Piano Concerto 22 first movement opening.wav",
+   "start": 0,
+   "title": "Mozart, Piano Concerto No. 22",
+   "performer": "Mozart, Piano Concerto No. 22, opening"
   }
  },
  "date_hint": {
