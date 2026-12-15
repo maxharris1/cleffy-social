@@ -110,14 +110,14 @@
   "hf_db": -45.0
  },
  "79": {
-  "file": "File:Бетховен Людвиг Ван - Соната 8 для ф-но Патетическая в до миноре, Op. 13 - 2. Adagio cantabile.wav",
-  "license": "CC0",
-  "artist": "Ludwig van Beethoven",
-  "mean_db": -17.1,
-  "title": "Beethoven, 'Pathétique' Sonata, Adagio cantabile",
-  "performer": "Beethoven, 'Pathétique' Sonata, Adagio cantabile, recording by Ludwig van Beethoven",
-  "flatness": 0.0125,
-  "hf_db": -60.2
+  "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - II. Andante (Paul Pitman).flac",
+  "license": "Public domain",
+  "artist": "Franz Schubert",
+  "mean_db": -18.3,
+  "title": "Schubert, Piano Sonata in A major, D. 664, Andante",
+  "performer": "Schubert, Piano Sonata in A major, D. 664, Andante, played by Paul Pitman",
+  "flatness": 0.0109,
+  "hf_db": -60.3
  },
  "83": {
   "file": "File:François Couperin - Le tic toc choc ou les maillotins (Marcelle Meyer, 1954).flac",
