@@ -1,71 +1,192 @@
 {
- "tibetan-rnga-temple-drum": [
-  "Tibetan monastery music",
-  "Tibetan ritual music",
-  "cham dance Tibet",
-  "dungchen",
-  "Tibetan monks"
+ "cristofori-piano-1720": [
+  "Giustini sonata",
+  "Giustini Sonate da cimbalo di piano e forte",
+  "Scarlatti sonata fortepiano"
  ],
- "burmese-saung-gauk-ramayana": [
-  "Burmese harp",
-  "saung gauk",
-  "Myanmar traditional music",
-  "hsaing waing",
-  "Burmese music"
+ "schmidt-salzburg-pedal-piano": [
+  "Mozart Piano Concerto 20",
+  "Mozart K. 466",
+  "Mozart fortepiano"
  ],
- "met-serpent": [
-  "serpent (instrument)",
-  "west gallery music",
-  "Mozart serpent",
-  "ophicleide",
-  "church band hymn 1800"
+ "voll-folding-regal-1575": [
+  "Monteverdi Orfeo toccata",
+  "regal organ",
+  "Orfeo Monteverdi"
  ],
- "baudouin-painted-serpent": [
-  "serpent horn",
-  "bass horn music",
-  "Haydn military band",
-  "Harmoniemusik",
-  "Beethoven march wind band"
+ "augsburg-musical-clock-spinet-organ": [
+  "Hassler",
+  "Hans Leo Hassler",
+  "Hassler organ"
  ],
- "untermyer-rebecchino-1420": [
-  "rebec",
-  "vielle medieval",
-  "estampie",
-  "saltarello",
-  "Trecento"
+ "stadlmann-baryton-1779": [
+  "Haydn baryton trio",
+  "baryton",
+  "Haydn divertimento trio"
  ],
- "urbino-virginal-1540": [
-  "Renaissance keyboard",
-  "Cabezón",
-  "Frescobaldi toccata",
-  "Andrea Gabrieli",
-  "Italian harpsichord 16th century"
+ "chinese-sheng-mouth-organ": [
+  "sheng",
+  "Chinese mouth organ sheng",
+  "sheng solo"
  ],
- "leyster-serenade-star": [
-  "Dutch Renaissance lute",
-  "Valerius Nederlandtsche Gedenck-clanck",
-  "Sweelinck",
-  "Constantijn Huygens",
-  "lute 17th century"
+ "south-italian-oliphant-12c": [
+  "oliphant horn",
+  "Song of Roland",
+  "medieval horn"
  ],
- "la-tour-hurdy-gurdy-fly": [
-  "vielle à roue",
-  "hurdy-gurdy music",
-  "Chédeville",
-  "musette baroque",
-  "Boismortier"
+ "augsburg-octave-virginal-sewing-box": [
+  "virginal",
+  "Byrd virginal",
+  "Sweelinck harpsichord"
  ],
- "strozzi-diporti-di-euterpe": [
-  "Barbara Strozzi",
-  "Monteverdi Lamento",
-  "Caccini Amarilli",
-  "Italian baroque song",
-  "Cavalli"
+ "shang-upright-bell-nao": [
+  "Chinese bronze bells bianzhong",
+  "bianzhong",
+  "chime bells"
  ],
- "purcell-orpheus-britannicus": [
-  "Music for a While",
-  "Purcell Music for a While",
-  "Dido's Lament",
-  "Purcell When I am laid"
+ "japanese-gong-held-by-oni": [
+  "dora gong",
+  "Japanese gong",
+  "gong"
+ ],
+ "bechstein-royal-grand-1893": [
+  "Bechstein",
+  "Brahms Intermezzo piano",
+  "Debussy Arabesque piano"
+ ],
+ "debain-physharmonica-reed-organ": [
+  "harmonium",
+  "reed organ",
+  "Franck harmonium"
+ ],
+ "algerian-rebab-dolphin-back": [
+  "rebab",
+  "Andalusian music",
+  "Arabic rebab"
+ ],
+ "bradbury-alto-recorder-1700": [
+  "recorder sonata Handel",
+  "alto recorder",
+  "Telemann recorder"
+ ],
+ "theban-oblique-lyre-new-kingdom": [
+  "lyre",
+  "ancient Egyptian music",
+  "harp Egyptian"
+ ],
+ "kyoto-lacquer-shamisen-1891": [
+  "shamisen",
+  "Japanese shamisen",
+  "nagauta"
+ ],
+ "handel-messiah-hallelujah-autograph": [
+  "Hallelujah Chorus",
+  "Messiah Hallelujah",
+  "Handel Messiah"
+ ],
+ "vivaldi-cimento-op8-title": [
+  "Vivaldi Spring",
+  "Vivaldi Four Seasons",
+  "La primavera Vivaldi"
+ ],
+ "pachelbel-canon-berlin-ms": [
+  "Pachelbel Canon",
+  "Canon in D Pachelbel",
+  "Pachelbel"
+ ],
+ "verdi-traviata-ricordi-title": [
+  "La traviata prelude",
+  "Traviata",
+  "Libiamo"
+ ],
+ "berlioz-troyens-carthage-cover": [
+  "Royal Hunt and Storm",
+  "Les Troyens",
+  "Berlioz Troyens"
+ ],
+ "codex-buranus-wheel-of-fortune": [
+  "Carmina Burana medieval",
+  "Codex Buranus",
+  "Carmina Burana Fortuna"
+ ],
+ "monteverdi-vespers-1610-bassus": [
+  "Monteverdi Vespers",
+  "Vespro della Beata Vergine",
+  "Deus in adiutorium"
+ ],
+ "bizet-carmen-autograph-score": [
+  "Carmen Toreador",
+  "Carmen Habanera",
+  "Carmen prelude Bizet"
+ ],
+ "florence-gradual-funeral-procession": [
+  "Gregorian chant Kyrie",
+  "Requiem chant",
+  "plainchant"
+ ],
+ "florence-bound-gradual-1310": [
+  "Gregorian chant gradual",
+  "Gregorian chant",
+  "Alleluia chant"
+ ],
+ "parthenia-virginal-title-page": [
+  "Gibbons",
+  "Orlando Gibbons",
+  "Byrd pavan"
+ ],
+ "rossini-william-tell-autograph-act3": [
+  "William Tell Overture",
+  "Guillaume Tell",
+  "Rossini William Tell"
+ ],
+ "verdi-rigoletto-ricordi-1852-title": [
+  "Rigoletto",
+  "Bella figlia dell'amore",
+  "La donna è mobile"
+ ],
+ "liszt-rhapsody-16-munkacsy-title": [
+  "Hungarian Rhapsody",
+  "Liszt Hungarian Rhapsody",
+  "Liszt rhapsody"
+ ],
+ "boccherini-sextets-1776-autograph": [
+  "Boccherini",
+  "Boccherini minuet",
+  "Boccherini quintet"
+ ],
+ "lully-armide-1686-ballard-title": [
+  "Lully Armide",
+  "Lully",
+  "Armide"
+ ],
+ "granados-goyescas-1911-title": [
+  "Goyescas",
+  "Granados",
+  "Quejas o la maja"
+ ],
+ "belbello-benedictine-antiphonary-venice": [
+  "Gregorian chant antiphon",
+  "Salve Regina chant",
+  "antiphon"
+ ],
+ "glinka-jota-aragonesa-autograph-title": [
+  "Jota aragonesa",
+  "Glinka",
+  "Glinka Spanish overture"
+ ],
+ "charpentier-circe-overture-autograph": [
+  "Charpentier Te Deum",
+  "Marc-Antoine Charpentier",
+  "Charpentier prelude"
+ ],
+ "massenet-portrait-de-manon-autograph-p1": [
+  "Manon Massenet",
+  "Massenet Manon",
+  "Massenet"
+ ],
+ "gounod-premiere-messe-solennelle-1839-title": [
+  "Gounod",
+  "Gounod Ave Maria",
+  "Gounod mass"
  ]
 }
