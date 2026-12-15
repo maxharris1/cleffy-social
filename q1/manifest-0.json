@@ -160,14 +160,14 @@
   "hf_db": -44.5
  },
  "103": {
-  "file": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
+  "file": "File:Chopin - Nocturne No. 16 in E-flat major, Op. 55 No. 2 (Xuan He).flac",
   "license": "Public domain",
-  "artist": "Felix Mendelssohn",
-  "mean_db": -17.3,
-  "title": "Mendelssohn, The Hebrides Overture",
-  "performer": "Mendelssohn, The Hebrides Overture, performed by the Musopen Symphony",
-  "flatness": 0.0125,
-  "hf_db": -48.3
+  "artist": "Frédéric Chopin",
+  "mean_db": -20.0,
+  "title": "Chopin, Nocturne in E-flat, Op. 55 No. 2",
+  "performer": "Chopin, Nocturne in E-flat, Op. 55 No. 2, played by Xuan He",
+  "flatness": 0.0184,
+  "hf_db": -51.5
  },
  "107": {
   "file": "File:Ludwig van Beethoven - Concerto for Piano and Orchestra no. 4 in G major - 1. Allegro moderato (Wilhelm Kempff, Ferdinand Leitner, Berliner Philharmoniker, 1962).flac",
@@ -190,14 +190,14 @@
   "hf_db": -51.2
  },
  "119": {
-  "file": "File:Bach; Chaconne d-moll Heifetz.flac",
+  "file": "File:Schubert - Piano Sonata No. 16 in A minor, D845 - II. Andante, poco mosso (Paul Pitman).flac",
   "license": "Public domain",
-  "artist": "Jascha Heifetz",
-  "mean_db": -20.4,
-  "title": "J. S. Bach, Chaconne from Partita No. 2 in D minor, BWV 1004",
-  "performer": "J. S. Bach, Chaconne from Partita No. 2 in D minor, BWV 1004, played by Jascha Heifetz",
-  "flatness": 0.0424,
-  "hf_db": -46.6
+  "artist": "Franz Schubert",
+  "mean_db": -18.8,
+  "title": "Schubert, Piano Sonata in A minor, D. 845, Andante",
+  "performer": "Schubert, Piano Sonata in A minor, D. 845, Andante, played by Paul Pitman",
+  "flatness": 0.0138,
+  "hf_db": -56.3
  },
  "123": {
   "file": "File:Bach, JS - Italian Concerto Mvt-3 (Piano Performance by eldüendesüarez).wav",
@@ -500,14 +500,14 @@
   "hf_db": -54.4
  },
  "115": {
-  "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
+  "file": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
   "license": "Public domain",
-  "artist": "François Couperin, Marcelle Meyer (Paris, Salle Adyar, late 1953 or January 1954)",
-  "mean_db": -17.8,
-  "title": "Couperin, Les barricades mystérieuses",
-  "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer",
-  "flatness": 0.0412,
-  "hf_db": -55.3
+  "artist": "Mlaucke",
+  "mean_db": -18.0,
+  "title": "Satie, Gymnopédie No. 1",
+  "performer": "Satie, Gymnopédie No. 1, played on guitar by Michael Laucke",
+  "flatness": 0.0364,
+  "hf_db": -46.2
  },
  "143": {
   "file": "File:Mozart - String Quartet No. 15 in D minor, K421 - II. Andante (Musopen String Quartet).flac",
