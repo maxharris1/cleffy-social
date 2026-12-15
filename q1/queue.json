@@ -1345,11 +1345,10 @@
   "video": "reels/c84-schubert-unfinished-scherzo.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Der Erlkönig.wav",
+   "file": "File:Schubert - Piano Sonata No. 14 in A minor, D784 - I. Allegro giusto (Paul Pitman).flac",
    "start": 0,
-   "title": "Schubert, Erlkönig",
-   "performer": "Schubert, Erlkönig, recording by Vertonung: Suno AI, Text: Goethe",
-   "max_hf": -45
+   "title": "Schubert, Piano Sonata in A minor, D. 784, first movement",
+   "performer": "Schubert, Piano Sonata in A minor, D. 784, first movement, played by Paul Pitman"
   },
   "head": "Where Schubert's 'Unfinished' Symphony stops.",
   "sub": "Schubert began Symphony No. 8 in B minor, D. 759, in 1822. He completed two movements and only the opening of a third, a scherzo.",
@@ -1470,11 +1469,10 @@
   "video": "reels/c89-goermans-chinoiserie-harpsichord.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Bach, JS - Fugue (WTC Bk-1 No-7) (Piano Performance by eldüendesüarez).wav",
+   "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
    "start": 0,
-   "title": "J. S. Bach, Fugue No. 7, Well-Tempered Clavier Book 1",
-   "performer": "J. S. Bach, Fugue No. 7, Well-Tempered Clavier Book 1, played by eldüendesüarez",
-   "max_hf": -45
+   "title": "Couperin, Les barricades mystérieuses",
+   "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer"
   },
   "head": "Asian musicians with European instruments, Paris, 1754.",
   "sub": "Jean Goermans' harpsichord has a red chinoiserie interior. The lid shows Asian musicians playing European instruments.",
@@ -1495,11 +1493,10 @@
   "video": "reels/c90-satie-preludes-flasques-autograph.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Debussy Gymnopedie 1, arrangement of Satie’s Gymnopedie 3.wav",
+   "file": "File:Satie Gymnopedie No 3 performed by Michael Laucke.flac",
    "start": 0,
-   "title": "Satie, Gymnopédie (orchestrated by Debussy)",
-   "performer": "Satie, Gymnopédie (orchestrated by Debussy), recording by Satie arr Debussy",
-   "max_hf": -45
+   "title": "Satie, Gymnopédie No. 3",
+   "performer": "Satie, Gymnopédie No. 3, played by Michael Laucke"
   },
   "head": "Satie's Flabby Preludes (for a Dog), in his own neat hand.",
   "sub": "Erik Satie wrote his Préludes flasques (pour un chien) in 1912, near the start of his run of comic piano suites.",
@@ -1536,24 +1533,24 @@
   "dark": true,
   "date": "2026-12-26",
   "time": "12:30",
-  "key": "grieg-wedding-day-troldhaugen-autograph",
+  "key": "holst-planets-1921-score",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c92-grieg-wedding-day-troldhaugen-autograph",
-  "video": "reels/c92-grieg-wedding-day-troldhaugen-autograph.mp4",
+  "key_file": "c92-holst-planets-1921-score",
+  "video": "reels/c92-holst-planets-1921-score.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Brahms - Intermezzo in E-flat Op-118 No-6 (Piano Performance by eldüendesüarez).wav",
+   "file": "File:Mercury, the Winged Messenger - Concert Band - United States Air Force Band.mp3",
    "start": 0,
-   "title": "Brahms, Intermezzo in E-flat minor, Op. 118 No. 6",
-   "performer": "Brahms, Intermezzo in E-flat minor, Op. 118 No. 6, played by eldüendesüarez",
+   "title": "Holst, The Planets: Mercury",
+   "performer": "Holst, The Planets: Mercury, performed by the U.S. Air Force Band",
    "max_hf": -45
   },
-  "head": "Grieg's first title for Wedding Day at Troldhaugen.",
-  "sub": "Grieg's famous piano piece is literally 'Wedding Anniversary at Troldhaugen'. It is No. 6 of the eighth book of his Lyric Pieces, Op. 65.",
-  "credit": "Edvard Grieg, Wedding Day at Troldhaugen, Op. 65 No. 6 (autograph, first page), 1896 · Bergen Public Library, Grieg Archives · Public domain"
+  "head": "Holst's Planets, in its first printed full score.",
+  "sub": "Holst wrote The Planets, Op. 32 between 1914 and 1917. Adrian Boult conducted the premiere for about 250 invited guests in 1918.",
+  "credit": "Gustav Holst, The Planets, Op. 32 (full score cover), 1921 · Imogen Holst collection · Public domain"
  },
  {
   "n": 93,
@@ -1570,11 +1567,10 @@
   "video": "reels/c93-tanner-banjo-lesson.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Brahms - Intermezzo in B-flat Op-117 No-2 (Piano Performance by eldüendesüarez).wav",
+   "file": "File:\"The Nonpareil\" (1907), by Scott Joplin.mp3",
    "start": 0,
-   "title": "Brahms, Intermezzo in B-flat, Op. 117 No. 2",
-   "performer": "Brahms, Intermezzo in B-flat, Op. 117 No. 2, played by eldüendesüarez",
-   "max_hf": -45
+   "title": "Joplin, The Nonpareil",
+   "performer": "Scott Joplin, The Nonpareil (1907)"
   },
   "head": "Henry Ossawa Tanner's Banjo Lesson.",
   "sub": "An older man teaches a boy on his lap. It was Tanner's first painting accepted at the Paris Salon.",
@@ -1586,24 +1582,24 @@
   "dark": true,
   "date": "2026-12-27",
   "time": "08:00",
-  "key": "holst-planets-1921-score",
+  "key": "hartker-antiphoner-gregory",
   "kind": "score",
-  "group": "S2",
+  "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c94-holst-planets-1921-score",
-  "video": "reels/c94-holst-planets-1921-score.mp4",
+  "key_file": "c94-hartker-antiphoner-gregory",
+  "video": "reels/c94-hartker-antiphoner-gregory.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Mercury, the Winged Messenger - Concert Band - United States Air Force Band.mp3",
+   "file": "File:Missa Papae Marcelli - III. Credo.flac",
    "start": 0,
-   "title": "Holst, The Planets: Mercury",
-   "performer": "Holst, The Planets: Mercury, performed by the U.S. Air Force Band",
+   "title": "Palestrina, Missa Papae Marcelli: Credo",
+   "performer": "Palestrina, Missa Papae Marcelli: Credo, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
    "max_hf": -45
   },
-  "head": "Holst's Planets, in its first printed full score.",
-  "sub": "Holst wrote The Planets, Op. 32 between 1914 and 1917. Adrian Boult conducted the premiere for about 250 invited guests in 1918.",
-  "credit": "Gustav Holst, The Planets, Op. 32 (full score cover), 1921 · Imogen Holst collection · Public domain"
+  "head": "Pope Gregory, pictured dictating the chants.",
+  "sub": "The monk Hartker made this book of chants at St. Gallen around 990 to 1000, with neumes and four colored pen drawings.",
+  "credit": "Hartker, Gregory the Great dictating, Hartker Antiphoner (Cod. Sang. 390, p. 13), c. 990-1000 · Abbey Library of St. Gallen · Public domain"
  },
  {
   "n": 95,
@@ -1620,11 +1616,10 @@
   "video": "reels/c95-antonius-stradivari-1711.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 18 Fugue No. 9 in E major, BWV 854.flac",
+   "file": "File:Beethoven Violin Sonata Op 96, first movement, bars 1-22.wav",
    "start": 0,
-   "title": "J. S. Bach, Fugue No. 9 in E major, BWV 854",
-   "performer": "J. S. Bach, Fugue No. 9 in E major, BWV 854, played by Kimiko Ishizaka",
-   "max_hf": -45
+   "title": "Beethoven, Violin Sonata in G major, Op. 96, first movement",
+   "performer": "Beethoven, Violin Sonata in G major, Op. 96, first movement, opening bars (Wikimedia Commons, public domain)"
   },
   "head": "'The Antonius' Stradivari, made in 1711.",
   "sub": "Antonio Stradivari's flatter arching gave his violins more power. More than 600 of his instruments survive.",
@@ -1636,24 +1631,24 @@
   "dark": true,
   "date": "2026-12-27",
   "time": "19:00",
-  "key": "hartker-antiphoner-gregory",
+  "key": "montpellier-codex",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c96-hartker-antiphoner-gregory",
-  "video": "reels/c96-hartker-antiphoner-gregory.mp4",
+  "key_file": "c96-montpellier-codex",
+  "video": "reels/c96-montpellier-codex.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa Papae Marcelli - III. Credo.flac",
+   "file": "File:Missa Papae Marcelli - IV. Sanctus.flac",
    "start": 0,
-   "title": "Palestrina, Missa Papae Marcelli: Credo",
-   "performer": "Palestrina, Missa Papae Marcelli: Credo, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+   "title": "Palestrina, Missa Papae Marcelli: Sanctus",
+   "performer": "Palestrina, Missa Papae Marcelli: Sanctus, recording by European Archive / Giovanni Pierluigi da Palestrina",
    "max_hf": -45
   },
-  "head": "Pope Gregory, pictured dictating the chants.",
-  "sub": "The monk Hartker made this book of chants at St. Gallen around 990 to 1000, with neumes and four colored pen drawings.",
-  "credit": "Hartker, Gregory the Great dictating, Hartker Antiphoner (Cod. Sang. 390, p. 13), c. 990-1000 · Abbey Library of St. Gallen · Public domain"
+  "head": "336 pieces of 13th-century polyphony in one book.",
+  "sub": "The Montpellier Codex, compiled around 1300 and probably from Paris, is a key source of French polyphony from about 1250 to 1300.",
+  "credit": "Anonymous, Montpellier Codex (H196), fol. 23v-24r, c. 1300 · Bibliothèque Inter-Universitaire de Montpellier · Public domain"
  },
  {
   "n": 97,
@@ -1670,11 +1665,10 @@
   "video": "reels/c97-erard-witley-court-grand.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Бетховен Людвиг Ван - Соната 8 для ф-но Патетическая в до миноре, Op. 13 - 2. Adagio cantabile.wav",
+   "file": "File:Chopin - Waltz No. 5 in A-flat major, Op. 42 (Olga Gurevich).flac",
    "start": 0,
-   "title": "Beethoven, 'Pathétique' Sonata, Adagio cantabile",
-   "performer": "Beethoven, 'Pathétique' Sonata, Adagio cantabile, recording by Ludwig van Beethoven",
-   "max_hf": -45
+   "title": "Chopin, Waltz in A-flat major, Op. 42",
+   "performer": "Chopin, Waltz in A-flat major, Op. 42, played by Olga Gurevich"
   },
   "head": "A volume of Beethoven inlaid in a piano lid.",
   "sub": "Érard made this London grand around 1840 for Witley Court. The lid's marquetry includes a volume of Beethoven's symphonies.",
@@ -1694,10 +1688,17 @@
   "key_file": "c98-ravel-barque-sur-locean",
   "video": "reels/c98-ravel-barque-sur-locean.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Maurice Ravel - Miroirs - 3. Une barque sur l'océan.flac",
+   "start": 0,
+   "title": "Ravel, Miroirs: Une barque sur l'océan",
+   "performer": "Ravel, Une barque sur l'océan from Miroirs"
+  },
   "head": "Ravel's ocean piece, corrected in his own ink.",
   "sub": "A page from an ink copy of Une barque sur l'océan, the third piece of Miroirs (1904 to 1905), which Ravel corrected by hand. The title is in his writing.",
-  "credit": "Maurice Ravel, Une barque sur l'océan (Miroirs No. 3), M. 43, partly autograph manuscript (ink copy with Ravel's autograph corrections), Gallica image 20 of 24, c. 1905 · Bibliothèque nationale de France, Paris · Public domain"
+  "credit": "Maurice Ravel, Une barque sur l'océan (Miroirs No. 3), M. 43, partly autograph manuscript (ink copy with Ravel's autograph corrections), Gallica image 20 of 24, c. 1905 · Bibliothèque nationale de France, Paris · Public domain",
+  "caption": "Ravel wrote this piece for the painter Paul Sordes, a friend from Les Apaches, the young artists' circle that met in Paris around 1900. Sweeping arpeggios and long melodies imitate the roll of ocean currents, and it is the longest piece in Miroirs. Ravel later gave it an orchestral version. Look closely at the ink: the library records scraped-out passages, corrections and pencil remarks across this manuscript.\n\nImage: Maurice Ravel, Une barque sur l'océan (Miroirs No. 3), M. 43, partly autograph manuscript (ink copy with Ravel's autograph corrections), Gallica image 20 of 24, c. 1905. Bibliothèque nationale de France, Paris. Public domain.\n\n#ravel #miroirs #manuscript #musichistory #piano",
+  "title": "Ravel's ocean piece, corrected in his own ink"
  },
  {
   "n": 99,
@@ -1714,11 +1715,10 @@
   "video": "reels/c99-van-mieris-lady-harpsichord.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Rameau- Nouvelles Suites de pièces de clavecin- Suite en la mineur - Gavotte et six doubles.flac",
+   "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
    "start": 0,
-   "title": "Rameau, Gavotte with six doubles",
-   "performer": "Rameau, Gavotte with six doubles, recording by Jean-Philippe Rameau",
-   "max_hf": -45
+   "title": "Scarlatti, Sonata in D major, K. 119",
+   "performer": "Scarlatti, Sonata in D major, K. 119, played by Ralph Kirkpatrick on harpsichord"
   },
   "head": "A tiny painting that a German prince called his crown.",
   "sub": "Frans van Mieris painted this lady at the harpsichord in 1658, on a wooden panel about 32 centimeters tall.",
@@ -1741,7 +1741,9 @@
   "music": null,
   "head": "The quartet Smetana wrote after he lost his hearing.",
   "sub": "Smetana finished String Quartet No. 1, \"From My Life,\" on December 29, 1876. This is the last page of his autograph score.",
-  "credit": "Bedřich Smetana, String Quartet No. 1 in E minor \"From My Life\", autograph score, last page, 1876 · Holding library to confirm · Public domain"
+  "credit": "Bedřich Smetana, String Quartet No. 1 in E minor \"From My Life\", autograph score, last page, 1876 · Holding library to confirm · Public domain",
+  "caption": "Smetana's hearing failed in 1874, and by October of that year, at age 50, he was completely deaf. Two years later he told his own story in this E minor quartet. Near the end of the finale the first violin sustains a high harmonic E: the ringing in his ears that came before the silence.\n\nImage: Bedřich Smetana, String Quartet No. 1 in E minor \"From My Life\", autograph score, last page, 1876. Holding library to confirm. Public domain.\n\n#smetana #stringquartet #manuscript #musichistory #chambermusic",
+  "title": "The quartet Smetana wrote after he lost his hearing"
  },
  {
   "n": 101,
@@ -1774,24 +1776,24 @@
   "dark": true,
   "date": "2026-12-29",
   "time": "19:00",
-  "key": "mussorgsky-pictures-bessel-title",
+  "key": "offenbach-orphee-1878-poster",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c102-mussorgsky-pictures-bessel-title",
-  "video": "reels/c102-mussorgsky-pictures-bessel-title.mp4",
+  "key_file": "c102-offenbach-orphee-1878-poster",
+  "video": "reels/c102-offenbach-orphee-1878-poster.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Brahms - Intermezzo in E-flat Op-117 No-1 (Piano Performance by eldüendesüarez).wav",
+   "file": "File:Brahms - Waltz in A-flat Op-39 No-15 (Piano Performance by eldüendesüarez).wav",
    "start": 0,
-   "title": "Brahms, Intermezzo in E-flat, Op. 117 No. 1",
-   "performer": "Brahms, Intermezzo in E-flat, Op. 117 No. 1, played by eldüendesüarez",
+   "title": "Brahms, Waltz in A-flat, Op. 39 No. 15",
+   "performer": "Brahms, Waltz in A-flat, Op. 39 No. 15, played by eldüendesüarez",
    "max_hf": -45
   },
-  "head": "Mussorgsky's Pictures at an Exhibition, dedicated to Stasov.",
-  "sub": "Mussorgsky wrote the suite in 1874 after an exhibition of works by his friend Viktor Hartmann, who had died the year before.",
-  "credit": "Modest Mussorgsky, Tableaux d'une exposition (title page, W. Bessel edition), 1925 · Bibliothèque nationale de France · Public domain"
+  "head": "Orpheus in the Underworld, the show that gave us the can-can.",
+  "sub": "Offenbach's comic opera opened in Paris in 1858, then came back in 1874 as a four-act spectacle. This poster is from 1878.",
+  "credit": "Jules Chéret, poster for Jacques Offenbach's Orphée aux enfers at the Théâtre de la Gaîté, 1878 · Bibliothèque nationale de France · Public domain"
  },
  {
   "n": 103,
@@ -1924,24 +1926,24 @@
   "dark": true,
   "date": "2026-12-31",
   "time": "19:00",
-  "key": "montpellier-codex",
+  "key": "mozart-adagio-glass-harmonica",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c108-montpellier-codex",
-  "video": "reels/c108-montpellier-codex.mp4",
+  "key_file": "c108-mozart-adagio-glass-harmonica",
+  "video": "reels/c108-mozart-adagio-glass-harmonica.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa Papae Marcelli - IV. Sanctus.flac",
+   "file": "File:Mozart - String Quartet No. 15 in D minor, K421 - II. Andante (Musopen String Quartet).flac",
    "start": 0,
-   "title": "Palestrina, Missa Papae Marcelli: Sanctus",
-   "performer": "Palestrina, Missa Papae Marcelli: Sanctus, recording by European Archive / Giovanni Pierluigi da Palestrina",
+   "title": "Mozart, String Quartet in D minor, K. 421, Andante",
+   "performer": "Mozart, String Quartet in D minor, K. 421, Andante, performed by the Musopen String Quartet",
    "max_hf": -45
   },
-  "head": "336 pieces of 13th-century polyphony in one book.",
-  "sub": "The Montpellier Codex, compiled around 1300 and probably from Paris, is a key source of French polyphony from about 1250 to 1300.",
-  "credit": "Anonymous, Montpellier Codex (H196), fol. 23v-24r, c. 1300 · Bibliothèque Inter-Universitaire de Montpellier · Public domain"
+  "head": "Mozart writes for the glass harmonica.",
+  "sub": "In the last year of his life Mozart wrote this Adagio in C, K. 356 (617a), for Marianne Kirchgessner, a blind virtuoso of the glass harmonica.",
+  "credit": "Wolfgang Amadeus Mozart, Adagio in C major for glass harmonica, K. 356 (617a), autograph, 1791 · Bibliothèque nationale de France (MS-220) · Public domain"
  },
  {
   "n": 109,
@@ -2024,24 +2026,24 @@
   "dark": true,
   "date": "2027-01-02",
   "time": "08:00",
-  "key": "offenbach-orphee-1878-poster",
+  "key": "tchaikovsky-swan-lake-jurgenson-cover",
   "kind": "score",
   "group": "S2",
-  "date_hint": null,
+  "date_hint": "2027-03-04",
   "off": null,
-  "key_file": "c112-offenbach-orphee-1878-poster",
-  "video": "reels/c112-offenbach-orphee-1878-poster.mp4",
+  "key_file": "c112-tchaikovsky-swan-lake-jurgenson-cover",
+  "video": "reels/c112-tchaikovsky-swan-lake-jurgenson-cover.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Brahms - Waltz in A-flat Op-39 No-15 (Piano Performance by eldüendesüarez).wav",
+   "file": "File:Pyotr Ilyich Tchaikovsky- Swan Lake- Extract from Act 4.flac",
    "start": 0,
-   "title": "Brahms, Waltz in A-flat, Op. 39 No. 15",
-   "performer": "Brahms, Waltz in A-flat, Op. 39 No. 15, played by eldüendesüarez",
+   "title": "Tchaikovsky, Swan Lake, Act 4",
+   "performer": "Tchaikovsky, Swan Lake, Act 4, recording via Wikimedia Commons",
    "max_hf": -45
   },
-  "head": "Orpheus in the Underworld, the show that gave us the can-can.",
-  "sub": "Offenbach's comic opera opened in Paris in 1858, then came back in 1874 as a four-act spectacle. This poster is from 1878.",
-  "credit": "Jules Chéret, poster for Jacques Offenbach's Orphée aux enfers at the Théâtre de la Gaîté, 1878 · Bibliothèque nationale de France · Public domain"
+  "head": "Swans on the cover of Tchaikovsky's Swan Lake, Moscow edition.",
+  "sub": "Swan Lake premiered at the Bolshoi in Moscow on March 4, 1877. It started as a failure and became one of the most popular ballets of all time.",
+  "credit": "P. Jurgenson, Swan Lake by Pyotr Ilyich Tchaikovsky, piano arrangement by Nikolai Kashkin (cover), c. 1877-95 · Bibliothèque nationale de France · Public domain"
  },
  {
   "n": 113,
@@ -2074,24 +2076,24 @@
   "dark": true,
   "date": "2027-01-02",
   "time": "19:00",
-  "key": "mozart-adagio-glass-harmonica",
+  "key": "strozzi-diporti-di-euterpe",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c114-mozart-adagio-glass-harmonica",
-  "video": "reels/c114-mozart-adagio-glass-harmonica.mp4",
+  "key_file": "c114-strozzi-diporti-di-euterpe",
+  "video": "reels/c114-strozzi-diporti-di-euterpe.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Mozart - String Quartet No. 15 in D minor, K421 - II. Andante (Musopen String Quartet).flac",
+   "file": "File:Jean-Philippe Rameau - La Poule (Marcelle Meyer, 1953).flac",
    "start": 0,
-   "title": "Mozart, String Quartet in D minor, K. 421, Andante",
-   "performer": "Mozart, String Quartet in D minor, K. 421, Andante, performed by the Musopen String Quartet",
+   "title": "Rameau, La poule",
+   "performer": "Rameau, La poule, played by Marcelle Meyer",
    "max_hf": -45
   },
-  "head": "Mozart writes for the glass harmonica.",
-  "sub": "In the last year of his life Mozart wrote this Adagio in C, K. 356 (617a), for Marianne Kirchgessner, a blind virtuoso of the glass harmonica.",
-  "credit": "Wolfgang Amadeus Mozart, Adagio in C major for glass harmonica, K. 356 (617a), autograph, 1791 · Bibliothèque nationale de France (MS-220) · Public domain"
+  "head": "Barbara Strozzi, Venice, 1659: Opus 7.",
+  "sub": "Strozzi published eight volumes of her own music and was called the most prolific composer, man or woman, of printed secular vocal music in mid-1600s Venice.",
+  "credit": "Barbara Strozzi, Diporti di Euterpe, Op. 7, title page, 1659 · Library of Congress · Public domain"
  },
  {
   "n": 115,
@@ -2124,24 +2126,24 @@
   "dark": true,
   "date": "2027-01-03",
   "time": "12:30",
-  "key": "tchaikovsky-swan-lake-jurgenson-cover",
+  "key": "handy-memphis-blues-1912",
   "kind": "score",
   "group": "S2",
-  "date_hint": "2027-03-04",
+  "date_hint": null,
   "off": null,
-  "key_file": "c116-tchaikovsky-swan-lake-jurgenson-cover",
-  "video": "reels/c116-tchaikovsky-swan-lake-jurgenson-cover.mp4",
+  "key_file": "c116-handy-memphis-blues-1912",
+  "video": "reels/c116-handy-memphis-blues-1912.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Pyotr Ilyich Tchaikovsky- Swan Lake- Extract from Act 4.flac",
-   "start": 0,
-   "title": "Tchaikovsky, Swan Lake, Act 4",
-   "performer": "Tchaikovsky, Swan Lake, Act 4, recording via Wikimedia Commons",
+   "file": "File:St Louis Blues - Handy's Memphis Blues Band (1922 sound recording).mp3",
+   "start": 30,
+   "title": "W. C. Handy, St. Louis Blues (1922 recording)",
+   "performer": "W. C. Handy, St. Louis Blues (1922 recording), performed by Handy's Memphis Blues Band",
    "max_hf": -45
   },
-  "head": "Swans on the cover of Tchaikovsky's Swan Lake, Moscow edition.",
-  "sub": "Swan Lake premiered at the Bolshoi in Moscow on March 4, 1877. It started as a failure and became one of the most popular ballets of all time.",
-  "credit": "P. Jurgenson, Swan Lake by Pyotr Ilyich Tchaikovsky, piano arrangement by Nikolai Kashkin (cover), c. 1877-95 · Bibliothèque nationale de France · Public domain"
+  "head": "Handy sold The Memphis Blues. This 1913 edition added words.",
+  "sub": "Handy self-published The Memphis Blues in 1912, then sold it. The buyer had George A. Norton write lyrics and reissued it in New York in 1913.",
+  "credit": "W. C. Handy (music), George A. Norton (words), The Memphis Blues, Theron C. Bennett, 1913 · Public domain"
  },
  {
   "n": 117,
@@ -2174,24 +2176,24 @@
   "dark": true,
   "date": "2027-01-04",
   "time": "08:00",
-  "key": "strozzi-diporti-di-euterpe",
+  "key": "bach-prelude-lute-bwv998",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c118-strozzi-diporti-di-euterpe",
-  "video": "reels/c118-strozzi-diporti-di-euterpe.mp4",
+  "key_file": "c118-bach-prelude-lute-bwv998",
+  "video": "reels/c118-bach-prelude-lute-bwv998.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Jean-Philippe Rameau - La Poule (Marcelle Meyer, 1953).flac",
+   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 29 Prelude No. 15 in G major, BWV 860.flac",
    "start": 0,
-   "title": "Rameau, La poule",
-   "performer": "Rameau, La poule, played by Marcelle Meyer",
+   "title": "J. S. Bach, Prelude No. 15 in G major, BWV 860",
+   "performer": "J. S. Bach, Prelude No. 15 in G major, BWV 860, played by Kimiko Ishizaka",
    "max_hf": -45
   },
-  "head": "Barbara Strozzi, Venice, 1659: Opus 7.",
-  "sub": "Strozzi published eight volumes of her own music and was called the most prolific composer, man or woman, of printed secular vocal music in mid-1600s Venice.",
-  "credit": "Barbara Strozzi, Diporti di Euterpe, Op. 7, title page, 1659 · Library of Congress · Public domain"
+  "head": "Bach's Prelude 'for lute or harpsichord'.",
+  "sub": "Bach headed this autograph 'Prelude pour la Luth. ò Cembal.' It dates from around 1735 and sold at Christie's in 2016 for about 2.5 million pounds.",
+  "credit": "Johann Sebastian Bach, Prelude, Fugue and Allegro in E-flat major, BWV 998, autograph, c. 1735 · Sold at Christie's, London, 2016 · Public domain"
  },
  {
   "n": 119,
@@ -2224,24 +2226,24 @@
   "dark": true,
   "date": "2027-01-04",
   "time": "19:00",
-  "key": "handy-memphis-blues-1912",
+  "key": "faure-dolly-hamelle",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c120-handy-memphis-blues-1912",
-  "video": "reels/c120-handy-memphis-blues-1912.mp4",
+  "key_file": "c120-faure-dolly-hamelle",
+  "video": "reels/c120-faure-dolly-hamelle.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:St Louis Blues - Handy's Memphis Blues Band (1922 sound recording).mp3",
-   "start": 30,
-   "title": "W. C. Handy, St. Louis Blues (1922 recording)",
-   "performer": "W. C. Handy, St. Louis Blues (1922 recording), performed by Handy's Memphis Blues Band",
+   "file": "File:Cantique de Jean Racine (Op. 11).webm",
+   "start": 0,
+   "title": "Fauré, Cantique de Jean Racine, Op. 11",
+   "performer": "Fauré, Cantique de Jean Racine, Op. 11, recording by Mentxuwiki",
    "max_hf": -45
   },
-  "head": "Handy sold The Memphis Blues. This 1913 edition added words.",
-  "sub": "Handy self-published The Memphis Blues in 1912, then sold it. The buyer had George A. Norton write lyrics and reissued it in New York in 1913.",
-  "credit": "W. C. Handy (music), George A. Norton (words), The Memphis Blues, Theron C. Bennett, 1913 · Public domain"
+  "head": "Fauré's Dolly Suite, written for a little girl's birthdays.",
+  "sub": "Fauré wrote the six pieces of Dolly, Op. 56, for piano duet between 1893 and 1896, to mark events in the life of Emma Bardac's daughter.",
+  "credit": "Gabriel Fauré, Dolly, Op. 56 (J. Hamelle edition, title page), 1894 · Bibliothèque nationale de France · Public domain"
  },
  {
   "n": 121,
@@ -2274,24 +2276,24 @@
   "dark": true,
   "date": "2027-01-05",
   "time": "12:30",
-  "key": "bach-prelude-lute-bwv998",
+  "key": "haydn-symphony-95",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c122-bach-prelude-lute-bwv998",
-  "video": "reels/c122-bach-prelude-lute-bwv998.mp4",
+  "key_file": "c122-haydn-symphony-95",
+  "video": "reels/c122-haydn-symphony-95.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 29 Prelude No. 15 in G major, BWV 860.flac",
+   "file": "File:Haydn Symphony 22 opening.wav",
    "start": 0,
-   "title": "J. S. Bach, Prelude No. 15 in G major, BWV 860",
-   "performer": "J. S. Bach, Prelude No. 15 in G major, BWV 860, played by Kimiko Ishizaka",
+   "title": "Haydn, Symphony No. 22, opening",
+   "performer": "Haydn, Symphony No. 22, opening, recording by Haydn",
    "max_hf": -45
   },
-  "head": "Bach's Prelude 'for lute or harpsichord'.",
-  "sub": "Bach headed this autograph 'Prelude pour la Luth. ò Cembal.' It dates from around 1735 and sold at Christie's in 2016 for about 2.5 million pounds.",
-  "credit": "Johann Sebastian Bach, Prelude, Fugue and Allegro in E-flat major, BWV 998, autograph, c. 1735 · Sold at Christie's, London, 2016 · Public domain"
+  "head": "Haydn's only London symphony in a minor key.",
+  "sub": "Symphony No. 95 in C minor, finished in 1791 for Haydn's first London visit, is the only one of his twelve London symphonies in a minor key.",
+  "credit": "Joseph Haydn, Symphony No. 95 in C minor, Hob. I:95, autograph, f. 1v, 1791 · British Library (Add MS 64935) · Public domain"
  },
  {
   "n": 123,
@@ -2374,24 +2376,24 @@
   "dark": true,
   "date": "2027-01-06",
   "time": "19:00",
-  "key": "faure-dolly-hamelle",
+  "key": "mozart-corrects-attwood",
   "kind": "score",
-  "group": "S2",
+  "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c126-faure-dolly-hamelle",
-  "video": "reels/c126-faure-dolly-hamelle.mp4",
+  "key_file": "c126-mozart-corrects-attwood",
+  "video": "reels/c126-mozart-corrects-attwood.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Cantique de Jean Racine (Op. 11).webm",
+   "file": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - II. Andante cantabile (Musopen String Quartet).flac",
    "start": 0,
-   "title": "Fauré, Cantique de Jean Racine, Op. 11",
-   "performer": "Fauré, Cantique de Jean Racine, Op. 11, recording by Mentxuwiki",
+   "title": "Mozart, 'Dissonance' Quartet, K. 465, Andante cantabile",
+   "performer": "Mozart, 'Dissonance' Quartet, K. 465, Andante cantabile, performed by the Musopen String Quartet",
    "max_hf": -45
   },
-  "head": "Fauré's Dolly Suite, written for a little girl's birthdays.",
-  "sub": "Fauré wrote the six pieces of Dolly, Op. 56, for piano duet between 1893 and 1896, to mark events in the life of Emma Bardac's daughter.",
-  "credit": "Gabriel Fauré, Dolly, Op. 56 (J. Hamelle edition, title page), 1894 · Bibliothèque nationale de France · Public domain"
+  "head": "Mozart corrects his English pupil's homework.",
+  "sub": "Thomas Attwood, sent abroad at the Prince of Wales's expense, became a favourite pupil of Mozart in Vienna. Here Mozart corrects his figured bass.",
+  "credit": "Thomas Attwood and Wolfgang Amadeus Mozart, figured bass exercise with Mozart's corrections, c. 1785 · Attwood Papers, as reproduced in The Musical Times, 1900 · Public domain"
  },
  {
   "n": 127,
@@ -2410,7 +2412,9 @@
   "music": null,
   "head": "A harp from Egypt, more than 3,300 years old.",
   "sub": "This boat-shaped shoulder harp was made around 1386 to 1300 BCE, late in Egypt's 18th Dynasty. It is about 82 cm long, measured corner to corner.",
-  "credit": "Arched Harp (shoulder harp), Egypt, New Kingdom, Dynasty 18, c. 1386 to 1300 BCE · The Metropolitan Museum of Art · CC0"
+  "credit": "Arched Harp (shoulder harp), Egypt, New Kingdom, Dynasty 18, c. 1386 to 1300 BCE · The Metropolitan Museum of Art · CC0",
+  "caption": "Portable arched harps like this were common in New Kingdom Egypt. Paintings show them carried by women musicians in processions, alone or with singers, wind players, sistrums and rattles. Look at the end of the curved neck: it is carved as a human head.\n\nImage: Arched Harp (shoulder harp), Egypt, New Kingdom, Dynasty 18, c. 1386 to 1300 BCE. The Metropolitan Museum of Art. CC0.\n\n#harp #ancientegypt #musichistory #arthistory #instruments",
+  "title": "A harp from Egypt, more than 3,300 years old"
  },
  {
   "n": 128,
@@ -2418,24 +2422,24 @@
   "dark": true,
   "date": "2027-01-07",
   "time": "12:30",
-  "key": "haydn-symphony-95",
+  "key": "satie-martin-sports-golf",
   "kind": "score",
-  "group": "S1",
+  "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c128-haydn-symphony-95",
-  "video": "reels/c128-haydn-symphony-95.mp4",
+  "key_file": "c128-satie-martin-sports-golf",
+  "video": "reels/c128-satie-martin-sports-golf.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Haydn Symphony 22 opening.wav",
+   "file": "File:Erik Satie, Désespoir agréable, 1908.wav",
    "start": 0,
-   "title": "Haydn, Symphony No. 22, opening",
-   "performer": "Haydn, Symphony No. 22, opening, recording by Haydn",
+   "title": "Satie, Désespoir agréable",
+   "performer": "Satie, Désespoir agréable, recording by AugusteBlanqui",
    "max_hf": -45
   },
-  "head": "Haydn's only London symphony in a minor key.",
-  "sub": "Symphony No. 95 in C minor, finished in 1791 for Haydn's first London visit, is the only one of his twelve London symphonies in a minor key.",
-  "credit": "Joseph Haydn, Symphony No. 95 in C minor, Hob. I:95, autograph, f. 1v, 1791 · British Library (Add MS 64935) · Public domain"
+  "head": "Satie's golf piece: no bar lines, and a colonel in loud tweed.",
+  "sub": "Satie wrote the 21 tiny pieces of Sports et divertissements in 1914, in his own calligraphy, for an album illustrated by Charles Martin.",
+  "credit": "Erik Satie, Sports et divertissements: Le golf (music page), composed 1914, published 1923 · Houghton Library, Harvard University · Public domain"
  },
  {
   "n": 129,
@@ -2474,24 +2478,24 @@
   "dark": true,
   "date": "2027-01-08",
   "time": "08:00",
-  "key": "mozart-corrects-attwood",
+  "key": "purcell-orpheus-britannicus",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c130-mozart-corrects-attwood",
-  "video": "reels/c130-mozart-corrects-attwood.mp4",
+  "key_file": "c130-purcell-orpheus-britannicus",
+  "video": "reels/c130-purcell-orpheus-britannicus.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - II. Andante cantabile (Musopen String Quartet).flac",
+   "file": "File:Jean-Philippe Rameau - Les Tourbillons (Marcelle Meyer, 1953).flac",
    "start": 0,
-   "title": "Mozart, 'Dissonance' Quartet, K. 465, Andante cantabile",
-   "performer": "Mozart, 'Dissonance' Quartet, K. 465, Andante cantabile, performed by the Musopen String Quartet",
+   "title": "Rameau, Les tourbillons",
+   "performer": "Rameau, Les tourbillons, played by Marcelle Meyer",
    "max_hf": -45
   },
-  "head": "Mozart corrects his English pupil's homework.",
-  "sub": "Thomas Attwood, sent abroad at the Prince of Wales's expense, became a favourite pupil of Mozart in Vienna. Here Mozart corrects his figured bass.",
-  "credit": "Thomas Attwood and Wolfgang Amadeus Mozart, figured bass exercise with Mozart's corrections, c. 1785 · Attwood Papers, as reproduced in The Musical Times, 1900 · Public domain"
+  "head": "Orpheus Britannicus: Purcell's songs, printed after his death.",
+  "sub": "Henry Playford published this collection of Henry Purcell's songs in London in 1698; a second volume followed in 1702.",
+  "credit": "Henry Purcell, Orpheus Britannicus, title page, London: Henry Playford, 1698 · Internet Archive copy · Public domain"
  },
  {
   "n": 131,
@@ -2510,7 +2514,9 @@
   "music": null,
   "head": "Harp No. 115 from a Chicago music publisher.",
   "sub": "Lyon & Healy began as a music publisher in 1864 and started building harps in 1889. This Style 23 pedal harp, made 1891 to 1895, was the firm's 115th.",
-  "credit": "Lyon & Healy, Pedal Harp (Style 23), 1891-95 · The Metropolitan Museum of Art · CC0"
+  "credit": "Lyon & Healy, Pedal Harp (Style 23), 1891-95 · The Metropolitan Museum of Art · CC0",
+  "caption": "It is a double-action harp: each of its seven pedals has three positions, raising a set of strings by a half step at a time. An eighth pedal opens a swell shutter behind the soundboard to change the volume. The Style 23 design was made until about 1913.\n\nImage: Lyon & Healy, Pedal Harp (Style 23), 1891-95. The Metropolitan Museum of Art. CC0.\n\n#harp #pedalharp #chicago #musichistory #instruments",
+  "title": "Harp No. 115 from a Chicago music publisher"
  },
  {
   "n": 132,
@@ -2518,24 +2524,30 @@
   "dark": true,
   "date": "2027-01-08",
   "time": "19:00",
-  "key": "satie-martin-sports-golf",
+  "key": "saint-saens-carnival-autograph",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c132-satie-martin-sports-golf",
-  "video": "reels/c132-satie-martin-sports-golf.mp4",
+  "key_file": "c132-saint-saens-carnival-autograph",
+  "video": "reels/c132-saint-saens-carnival-autograph.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Erik Satie, Désespoir agréable, 1908.wav",
-   "start": 0,
-   "title": "Satie, Désespoir agréable",
-   "performer": "Satie, Désespoir agréable, recording by AugusteBlanqui",
+   "file": "File:Caprice on Danish and Russian Airs, Op.79 (Saint-Saëns, Camille).mp3",
+   "start": 30,
+   "title": "Saint-Saëns, Caprice on Danish and Russian Airs, Op. 79",
+   "performer": "Saint-Saëns, Caprice on Danish and Russian Airs, Op. 79, recording via Wikimedia Commons",
    "max_hf": -45
   },
-  "head": "Satie's golf piece: no bar lines, and a colonel in loud tweed.",
-  "sub": "Satie wrote the 21 tiny pieces of Sports et divertissements in 1914, in his own calligraphy, for an album illustrated by Charles Martin.",
-  "credit": "Erik Satie, Sports et divertissements: Le golf (music page), composed 1914, published 1923 · Houghton Library, Harvard University · Public domain"
+  "head": "The suite Saint-Saëns wouldn't let anyone publish.",
+  "sub": "Saint-Saëns banned public performances of The Carnival of the Animals in his lifetime, worried it would hurt his serious reputation.",
+  "credit": "Camille Saint-Saëns, Le carnaval des animaux (autograph title page), 1886 · Bibliothèque nationale de France · Public domain",
+  "crop": [
+   60,
+   180,
+   1000,
+   900
+  ]
  },
  {
   "n": 133,
@@ -2579,7 +2591,9 @@
   "music": null,
   "head": "Estampes: Debussy remembers a gamelan in Paris.",
   "sub": "Debussy first heard Indonesian gamelan music at the 1889 Paris exhibition. Estampes, finished in 1903, opens with Pagodes.",
-  "credit": "Claude Debussy, Estampes, 1903 · Bibliothèque nationale de France (to confirm) · Public domain"
+  "credit": "Claude Debussy, Estampes, 1903 · Bibliothèque nationale de France (to confirm) · Public domain",
+  "caption": "The three Estampes are Pagodes, La soirée dans Grenade and Jardins sous la pluie. Ricardo Viñes gave the first performance at the Salle Érard in Paris on January 9, 1904, at a concert of the Société nationale de musique.\n\nImage: Claude Debussy, Estampes, 1903. Bibliothèque nationale de France (to confirm). Public domain.\n\n#debussy #estampes #manuscript #pianomusic #frenchmusic",
+  "title": "Estampes: Debussy remembers a gamelan in Paris"
  },
  {
   "n": 135,
@@ -2612,24 +2626,24 @@
   "dark": true,
   "date": "2027-01-10",
   "time": "08:00",
-  "key": "purcell-orpheus-britannicus",
+  "key": "machaut-remede-de-fortune",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c136-purcell-orpheus-britannicus",
-  "video": "reels/c136-purcell-orpheus-britannicus.mp4",
+  "key_file": "c136-machaut-remede-de-fortune",
+  "video": "reels/c136-machaut-remede-de-fortune.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Jean-Philippe Rameau - Les Tourbillons (Marcelle Meyer, 1953).flac",
+   "file": "File:Missa Papae Marcelli - VI. Agnus Dei II.flac",
    "start": 0,
-   "title": "Rameau, Les tourbillons",
-   "performer": "Rameau, Les tourbillons, played by Marcelle Meyer",
+   "title": "Palestrina, Missa Papae Marcelli: Agnus Dei II",
+   "performer": "Palestrina, Missa Papae Marcelli: Agnus Dei II, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
    "max_hf": -45
   },
-  "head": "Orpheus Britannicus: Purcell's songs, printed after his death.",
-  "sub": "Henry Playford published this collection of Henry Purcell's songs in London in 1698; a second volume followed in 1702.",
-  "credit": "Henry Purcell, Orpheus Britannicus, title page, London: Henry Playford, 1698 · Internet Archive copy · Public domain"
+  "head": "A dance in paint, and the dance song below it.",
+  "sub": "Machaut's Remède de Fortune includes one piece in each lyric genre. On this page a round dance is painted above the song 'Dame, a vous sans retollir'.",
+  "credit": "Guillaume de Machaut, Remède de Fortune, 'Dame, a vous sans retollir', fol. 51r, c. 1350s · Bibliothèque nationale de France (Ms. fr. 1586) · CC0"
  },
  {
   "n": 137,
@@ -2648,7 +2662,9 @@
   "music": null,
   "head": "Myanmar's national harp, painted with the Ramayana.",
   "sub": "The saung gauk is an arched harp. This 19th-century one has 13 twisted silk strings, tied to the neck with red cords that end in gold tassels.",
-  "credit": "Saùng-Gauk (arched harp), Burma, 19th century · The Metropolitan Museum of Art · CC0"
+  "credit": "Saùng-Gauk (arched harp), Burma, 19th century · The Metropolitan Museum of Art · CC0",
+  "caption": "Look along the boat-shaped body: scenes from the Ramayana are painted in gold on black. The strings rise from a gold-lacquered deerskin soundboard to the curved neck. The saung often accompanied singing, and the Met calls it one of the oldest surviving harp traditions.\n\nImage: Saùng-Gauk (arched harp), Burma, 19th century. The Metropolitan Museum of Art. CC0.\n\n#harp #myanmar #saung #musichistory #instruments",
+  "title": "Myanmar's national harp, painted with the Ramayana"
  },
  {
   "n": 138,
@@ -2656,30 +2672,24 @@
   "dark": true,
   "date": "2027-01-10",
   "time": "19:00",
-  "key": "saint-saens-carnival-autograph",
+  "key": "chopin-mazurka-op56-1-autograph",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c138-saint-saens-carnival-autograph",
-  "video": "reels/c138-saint-saens-carnival-autograph.mp4",
+  "key_file": "c138-chopin-mazurka-op56-1-autograph",
+  "video": "reels/c138-chopin-mazurka-op56-1-autograph.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Caprice on Danish and Russian Airs, Op.79 (Saint-Saëns, Camille).mp3",
-   "start": 30,
-   "title": "Saint-Saëns, Caprice on Danish and Russian Airs, Op. 79",
-   "performer": "Saint-Saëns, Caprice on Danish and Russian Airs, Op. 79, recording via Wikimedia Commons",
+   "file": "File:Chopin - Mazurka No. 33 in B major, Op. 56 No. 1 (Xuan He).flac",
+   "start": 0,
+   "title": "Chopin, Mazurka in B major, Op. 56 No. 1",
+   "performer": "Chopin, Mazurka in B major, Op. 56 No. 1, played by Xuan He",
    "max_hf": -45
   },
-  "head": "The suite Saint-Saëns wouldn't let anyone publish.",
-  "sub": "Saint-Saëns banned public performances of The Carnival of the Animals in his lifetime, worried it would hurt his serious reputation.",
-  "credit": "Camille Saint-Saëns, Le carnaval des animaux (autograph title page), 1886 · Bibliothèque nationale de France · Public domain",
-  "crop": [
-   60,
-   180,
-   1000,
-   900
-  ]
+  "head": "Chopin's autograph of his Mazurka in B major, Op. 56 No. 1.",
+  "sub": "Chopin wrote the three Mazurkas, Op. 56 around 1843-44 and dedicated them to a Mlle Maberly. This is his manuscript of the opening bars of No. 1.",
+  "credit": "Frédéric Chopin, Mazurka in B major, Op. 56 No. 1 (autograph manuscript), 1843 · Polona, National Library of Poland · Public domain"
  },
  {
   "n": 139,
@@ -2698,7 +2708,9 @@
   "music": null,
   "head": "Apollo vs. Pan, painted inside a harpsichord lid.",
   "sub": "Johannes Ruckers built this two-manual harpsichord in Antwerp in 1640. The lid paintings follow Hendrick Goltzius's Judgment of Midas of 1590.",
-  "credit": "Johannes Ruckers, Harpsichord, 1640 · Rijksmuseum, Amsterdam · Public domain"
+  "credit": "Johannes Ruckers, Harpsichord, 1640 · Rijksmuseum, Amsterdam · Public domain",
+  "caption": "Inside the lid, Apollo and Pan hold their musical contest. Midas sided with Pan and was given donkey's ears for it. The front flap shows Apollo and the Muses on Mount Helicon, and in the 18th century the outside was repainted in red chinoiserie.\n\nImage: Johannes Ruckers, Harpsichord, 1640. Rijksmuseum, Amsterdam. Public domain.\n\n#harpsichord #ruckers #antwerp #baroque #musichistory",
+  "title": "Apollo vs. Pan, painted inside a harpsichord lid"
  },
  {
   "n": 140,
@@ -2706,24 +2718,24 @@
   "dark": true,
   "date": "2027-01-11",
   "time": "12:30",
-  "key": "machaut-remede-de-fortune",
+  "key": "lambeth-choirbook-fayrfax",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c140-machaut-remede-de-fortune",
-  "video": "reels/c140-machaut-remede-de-fortune.mp4",
+  "key_file": "c140-lambeth-choirbook-fayrfax",
+  "video": "reels/c140-lambeth-choirbook-fayrfax.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa Papae Marcelli - VI. Agnus Dei II.flac",
+   "file": "File:Missa pange lingua josquin.wav",
    "start": 0,
-   "title": "Palestrina, Missa Papae Marcelli: Agnus Dei II",
-   "performer": "Palestrina, Missa Papae Marcelli: Agnus Dei II, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+   "title": "Josquin des Prez, Missa Pange lingua",
+   "performer": "Josquin des Prez, Missa Pange lingua, recording by Денислав Банев",
    "max_hf": -45
   },
-  "head": "A dance in paint, and the dance song below it.",
-  "sub": "Machaut's Remède de Fortune includes one piece in each lyric genre. On this page a round dance is painted above the song 'Dame, a vous sans retollir'.",
-  "credit": "Guillaume de Machaut, Remède de Fortune, 'Dame, a vous sans retollir', fol. 51r, c. 1350s · Bibliothèque nationale de France (Ms. fr. 1586) · CC0"
+  "head": "A queen's name hidden in the words: ELISABETH REGINA.",
+  "sub": "Robert Fayrfax's Eterne laudis lilium spells ELISABETH REGINA ANGLIE in its text. Elizabeth of York most likely paid him 20 shillings for it in 1502.",
+  "credit": "Robert Fayrfax, Eterne laudis lilium, Lambeth Choirbook, fol. 56v, c. 1525 · Lambeth Palace Library (MS 1) · Public domain"
  },
  {
   "n": 141,
@@ -2756,24 +2768,24 @@
   "dark": true,
   "date": "2027-01-12",
   "time": "08:00",
-  "key": "chopin-mazurka-op56-1-autograph",
+  "key": "satie-gnossienne-5-autograph",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c142-chopin-mazurka-op56-1-autograph",
-  "video": "reels/c142-chopin-mazurka-op56-1-autograph.mp4",
+  "key_file": "c142-satie-gnossienne-5-autograph",
+  "video": "reels/c142-satie-gnossienne-5-autograph.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Chopin - Mazurka No. 33 in B major, Op. 56 No. 1 (Xuan He).flac",
+   "file": "File:Debussy Gymnopedie 1, arrangement of Satie’s Gymnopedie 3.wav",
    "start": 0,
-   "title": "Chopin, Mazurka in B major, Op. 56 No. 1",
-   "performer": "Chopin, Mazurka in B major, Op. 56 No. 1, played by Xuan He",
+   "title": "Satie, Gymnopédie (orchestrated by Debussy)",
+   "performer": "Satie, Gymnopédie (orchestrated by Debussy), recording by Satie arr Debussy",
    "max_hf": -45
   },
-  "head": "Chopin's autograph of his Mazurka in B major, Op. 56 No. 1.",
-  "sub": "Chopin wrote the three Mazurkas, Op. 56 around 1843-44 and dedicated them to a Mlle Maberly. This is his manuscript of the opening bars of No. 1.",
-  "credit": "Frédéric Chopin, Mazurka in B major, Op. 56 No. 1 (autograph manuscript), 1843 · Polona, National Library of Poland · Public domain"
+  "head": "Satie's Gnossienne No. 5, in his hand, 1889.",
+  "sub": "The Gnossiennes are Satie's strange, free-floating piano pieces. This autograph of No. 5 dates from 1889.",
+  "credit": "Erik Satie, Gnossienne No. 5 (autograph, first page), 1889 · Bibliothèque nationale de France · Public domain"
  },
  {
   "n": 143,
@@ -2792,7 +2804,9 @@
   "music": null,
   "head": "A harpsichord from Naples, made around the time Scarlatti was born.",
   "sub": "It was made around 1690 in the circle of Onofrio Antonio Guarracino, in Naples. Domenico Scarlatti was born in that city in 1685.",
-  "credit": "Circle of Onofrio Antonio Guarracino, Harpsichord, Naples, c. 1690 · Rijksmuseum, Amsterdam (on loan from the Gemeentemuseum Den Haag) · Public domain"
+  "credit": "Circle of Onofrio Antonio Guarracino, Harpsichord, Naples, c. 1690 · Rijksmuseum, Amsterdam (on loan from the Gemeentemuseum Den Haag) · Public domain",
+  "caption": "Scarlatti went on to write 555 keyboard sonatas, most of them far from home in Spain and Portugal. This instrument is a little over 2.4 meters long, built of cypress, poplar, spruce or fir and boxwood, with parchment and metal.\n\nImage: Circle of Onofrio Antonio Guarracino, Harpsichord, Naples, c. 1690. Rijksmuseum, Amsterdam (on loan from the Gemeentemuseum Den Haag). Public domain.\n\n#harpsichord #scarlatti #naples #baroque #musichistory",
+  "title": "A harpsichord from Naples, made around the time Scarlatti was born"
  },
  {
   "n": 144,
@@ -2800,24 +2814,24 @@
   "dark": true,
   "date": "2027-01-12",
   "time": "19:00",
-  "key": "lambeth-choirbook-fayrfax",
+  "key": "bach-brandenburg-dedication",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c144-lambeth-choirbook-fayrfax",
-  "video": "reels/c144-lambeth-choirbook-fayrfax.mp4",
+  "key_file": "c144-bach-brandenburg-dedication",
+  "video": "reels/c144-bach-brandenburg-dedication.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa pange lingua josquin.wav",
+   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 30 Fugue No. 15 in G major, BWV 860.flac",
    "start": 0,
-   "title": "Josquin des Prez, Missa Pange lingua",
-   "performer": "Josquin des Prez, Missa Pange lingua, recording by Денислав Банев",
+   "title": "J. S. Bach, Fugue No. 15 in G major, BWV 860",
+   "performer": "J. S. Bach, Fugue No. 15 in G major, BWV 860, played by Kimiko Ishizaka",
    "max_hf": -45
   },
-  "head": "A queen's name hidden in the words: ELISABETH REGINA.",
-  "sub": "Robert Fayrfax's Eterne laudis lilium spells ELISABETH REGINA ANGLIE in its text. Elizabeth of York most likely paid him 20 shillings for it in 1502.",
-  "credit": "Robert Fayrfax, Eterne laudis lilium, Lambeth Choirbook, fol. 56v, c. 1525 · Lambeth Palace Library (MS 1) · Public domain"
+  "head": "Six concertos for a margrave, dated March 24, 1721.",
+  "sub": "Bach dedicated these 'Six Concerts avec plusieurs instruments' to Christian Ludwig, Margrave of Brandenburg. We know them as the Brandenburg Concertos.",
+  "credit": "Johann Sebastian Bach, Six Concerts avec plusieurs instruments (Brandenburg Concertos), dedication title page, 1721 · Berlin State Library · Public domain"
  },
  {
   "n": 145,
@@ -2836,7 +2850,9 @@
   "music": null,
   "head": "Called the quietest of all European keyboards.",
   "sub": "Press a key and a small brass tangent strikes the string. The sound is soft, but a player can shade the volume and even add a vibrato called bebung.",
-  "credit": "School of Johann Heinrich Gräbner, Clavichord, Germany, 18th century · The Metropolitan Museum of Art · CC0"
+  "credit": "School of Johann Heinrich Gräbner, Clavichord, Germany, 18th century · The Metropolitan Museum of Art · CC0",
+  "caption": "For about 400 years the clavichord was the instrument for teaching, practice and composing. This fretted one, from the circle of the Gräbner family of Dresden, has a walnut case with a drawer, a lidded compartment and a music rack. Look at the keys: ebony naturals, and sharps of pear topped with ivory.\n\nImage: School of Johann Heinrich Gräbner, Clavichord, Germany, 18th century. The Metropolitan Museum of Art. CC0.\n\n#clavichord #bach #baroque #musichistory #instruments",
+  "title": "Called the quietest of all European keyboards"
  },
  {
   "n": 146,
@@ -2844,24 +2860,24 @@
   "dark": true,
   "date": "2027-01-13",
   "time": "12:30",
-  "key": "satie-gnossienne-5-autograph",
+  "key": "chaminade-suedoise-1911",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c146-satie-gnossienne-5-autograph",
-  "video": "reels/c146-satie-gnossienne-5-autograph.mp4",
+  "key_file": "c146-chaminade-suedoise-1911",
+  "video": "reels/c146-chaminade-suedoise-1911.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Debussy Gymnopedie 1, arrangement of Satie’s Gymnopedie 3.wav",
+   "file": "File:Chaminade - Automne (Etude de Concert) Op-35 No-2 (Piano Performance by eldüendesüarez).wav",
    "start": 0,
-   "title": "Satie, Gymnopédie (orchestrated by Debussy)",
-   "performer": "Satie, Gymnopédie (orchestrated by Debussy), recording by Satie arr Debussy",
+   "title": "Chaminade, Automne, Op. 35 No. 2",
+   "performer": "Chaminade, Automne, Op. 35 No. 2, played by eldüendesüarez",
    "max_hf": -45
   },
-  "head": "Satie's Gnossienne No. 5, in his hand, 1889.",
-  "sub": "The Gnossiennes are Satie's strange, free-floating piano pieces. This autograph of No. 5 dates from 1889.",
-  "credit": "Erik Satie, Gnossienne No. 5 (autograph, first page), 1889 · Bibliothèque nationale de France · Public domain"
+  "head": "Cécile Chaminade, on the sheet music for Suédoise, 1911.",
+  "sub": "By 1911 Chaminade was famous enough that her portrait sold her music. Two years later she received the Légion d'honneur.",
+  "credit": "Cécile Chaminade, from the sheet music for Suédoise, c. 1911 · Internet Archive · Public domain"
  },
  {
   "n": 147,
@@ -2894,24 +2910,24 @@
   "dark": true,
   "date": "2027-01-14",
   "time": "08:00",
-  "key": "bach-brandenburg-dedication",
+  "key": "jacquet-de-la-guerre-dedication",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c148-bach-brandenburg-dedication",
-  "video": "reels/c148-bach-brandenburg-dedication.mp4",
+  "key_file": "c148-jacquet-de-la-guerre-dedication",
+  "video": "reels/c148-jacquet-de-la-guerre-dedication.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 30 Fugue No. 15 in G major, BWV 860.flac",
+   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 39 Prelude No. 20 in A minor, BWV 865.flac",
    "start": 0,
-   "title": "J. S. Bach, Fugue No. 15 in G major, BWV 860",
-   "performer": "J. S. Bach, Fugue No. 15 in G major, BWV 860, played by Kimiko Ishizaka",
+   "title": "J. S. Bach, Prelude No. 20 in A minor, BWV 865",
+   "performer": "J. S. Bach, Prelude No. 20 in A minor, BWV 865, played by Kimiko Ishizaka",
    "max_hf": -45
   },
-  "head": "Six concertos for a margrave, dated March 24, 1721.",
-  "sub": "Bach dedicated these 'Six Concerts avec plusieurs instruments' to Christian Ludwig, Margrave of Brandenburg. We know them as the Brandenburg Concertos.",
-  "credit": "Johann Sebastian Bach, Six Concerts avec plusieurs instruments (Brandenburg Concertos), dedication title page, 1721 · Berlin State Library · Public domain"
+  "head": "Signed 'Elizabeth Jacquet', to Louis XIV.",
+  "sub": "In this 1707 dedication, Élisabeth Jacquet de La Guerre thanks the king, who first noticed her when she played at Versailles at age five.",
+  "credit": "Élisabeth Jacquet de La Guerre, Pièces de clavecin qui peuvent se jouer sur le viollon, dedication, 1707 · Bibliothèque nationale de France · Public domain"
  },
  {
   "n": 149,
@@ -2930,7 +2946,9 @@
   "music": null,
   "head": "A mother and child virginal, Middelburg, 1600.",
   "sub": "The big virginal holds a smaller octave virginal that can be taken out, the child. Lodewijck Grouwels made the pair in the Dutch town of Middelburg.",
-  "credit": "Lodewijck Grouwels, Double Virginal, 1600 · The Metropolitan Museum of Art · CC0"
+  "credit": "Lodewijck Grouwels, Double Virginal, 1600 · The Metropolitan Museum of Art · CC0",
+  "caption": "The lid shows David and Goliath, which may stand for Protestant Middelburg. The front board carries a Latin motto, SCIENCIA NON HABET INIMICUM NISI IGNORANTEM: knowledge has no enemy but the ignorant. The child's keyboard is a replacement, made by Arnold Dolmetsch in 1896.\n\nImage: Lodewijck Grouwels, Double Virginal, 1600. The Metropolitan Museum of Art. CC0.\n\n#virginal #harpsichord #renaissance #musichistory #instruments",
+  "title": "A mother and child virginal, Middelburg, 1600"
  },
  {
   "n": 150,
@@ -2938,24 +2956,24 @@
   "dark": true,
   "date": "2027-01-14",
   "time": "19:00",
-  "key": "chaminade-suedoise-1911",
+  "key": "liszt-liebestraum-2-copy",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c150-chaminade-suedoise-1911",
-  "video": "reels/c150-chaminade-suedoise-1911.mp4",
+  "key_file": "c150-liszt-liebestraum-2-copy",
+  "video": "reels/c150-liszt-liebestraum-2-copy.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Chaminade - Automne (Etude de Concert) Op-35 No-2 (Piano Performance by eldüendesüarez).wav",
+   "file": "File:Chopin - 12 Études, Op. 10 - No. 2 in A minor 'Chromatique' (Edward Neeman).flac",
    "start": 0,
-   "title": "Chaminade, Automne, Op. 35 No. 2",
-   "performer": "Chaminade, Automne, Op. 35 No. 2, played by eldüendesüarez",
+   "title": "Chopin, Étude Op. 10 No. 2",
+   "performer": "Chopin, Étude Op. 10 No. 2, played by Edward Neeman",
    "max_hf": -45
   },
-  "head": "Cécile Chaminade, on the sheet music for Suédoise, 1911.",
-  "sub": "By 1911 Chaminade was famous enough that her portrait sold her music. Two years later she received the Légion d'honneur.",
-  "credit": "Cécile Chaminade, from the sheet music for Suédoise, c. 1911 · Internet Archive · Public domain"
+  "head": "Before it was a Liebestraum, it was a song.",
+  "sub": "Liszt's second Liebestraum began as a song to Ludwig Uhland's poem Gestorben war ich. This is the engraver's copy, with Liszt's corrections.",
+  "credit": "Franz Liszt, Gestorben war ich (copyist's manuscript with Liszt's autograph additions), c. 1845-50 · Bibliothèque nationale de France · Public domain"
  },
  {
   "n": 151,
@@ -2974,7 +2992,9 @@
   "music": null,
   "head": "Ordered for the Duchess of Urbino in 1540.",
   "sub": "An inscription inside says this Venetian virginal cost 250 Roman scudi. Nearly five centuries on, it can still be played.",
-  "credit": "Virginal, Venice, 1540 · The Metropolitan Museum of Art · CC0"
+  "credit": "Virginal, Venice, 1540 · The Metropolitan Museum of Art · CC0",
+  "caption": "The line above the keys warns, roughly: I'm rich in gold and rich in tone; if you lack virtue, leave me alone. It was made for Eleonora Gonzaga, Duchess of Urbino and daughter of Isabella d'Este. Look for the dolphins inlaid beside the keyboard and the pierced parchment rose in the soundboard.\n\nImage: Virginal, Venice, 1540. The Metropolitan Museum of Art. CC0.\n\n#virginal #renaissance #venice #musichistory #instruments",
+  "title": "Ordered for the Duchess of Urbino in 1540"
  },
  {
   "n": 152,
@@ -2982,24 +3002,24 @@
   "dark": true,
   "date": "2027-01-15",
   "time": "12:30",
-  "key": "jacquet-de-la-guerre-dedication",
+  "key": "couperin-second-livre",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c152-jacquet-de-la-guerre-dedication",
-  "video": "reels/c152-jacquet-de-la-guerre-dedication.mp4",
+  "key_file": "c152-couperin-second-livre",
+  "video": "reels/c152-couperin-second-livre.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 39 Prelude No. 20 in A minor, BWV 865.flac",
+   "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
    "start": 0,
-   "title": "J. S. Bach, Prelude No. 20 in A minor, BWV 865",
-   "performer": "J. S. Bach, Prelude No. 20 in A minor, BWV 865, played by Kimiko Ishizaka",
+   "title": "Couperin, Les barricades mystérieuses",
+   "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer",
    "max_hf": -45
   },
-  "head": "Signed 'Elizabeth Jacquet', to Louis XIV.",
-  "sub": "In this 1707 dedication, Élisabeth Jacquet de La Guerre thanks the king, who first noticed her when she played at Versailles at age five.",
-  "credit": "Élisabeth Jacquet de La Guerre, Pièces de clavecin qui peuvent se jouer sur le viollon, dedication, 1707 · Bibliothèque nationale de France · Public domain"
+  "head": "Couperin's second harpsichord book, Paris, 1717.",
+  "sub": "François Couperin's Second Livre de pièces de clavecin came out in 1717. Its sixth ordre includes Les Barricades Mystérieuses.",
+  "credit": "François Couperin, Second Livre de pièces de clavecin, title page, Paris, 1717 · IMSLP scan · Public domain"
  },
  {
   "n": 153,
@@ -3032,24 +3052,24 @@
   "dark": true,
   "date": "2027-01-16",
   "time": "08:00",
-  "key": "liszt-liebestraum-2-copy",
+  "key": "schumann-waldszenen-einsame-blumen",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c154-liszt-liebestraum-2-copy",
-  "video": "reels/c154-liszt-liebestraum-2-copy.mp4",
+  "key_file": "c154-schumann-waldszenen-einsame-blumen",
+  "video": "reels/c154-schumann-waldszenen-einsame-blumen.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Chopin - 12 Études, Op. 10 - No. 2 in A minor 'Chromatique' (Edward Neeman).flac",
-   "start": 0,
-   "title": "Chopin, Étude Op. 10 No. 2",
-   "performer": "Chopin, Étude Op. 10 No. 2, played by Edward Neeman",
+   "file": "File:Robert Schumann - Concerto for Piano and Orchestra in A minor, op. 54 - 2. Intermezzo. Andantino grazioso – attacca (Sviatoslav Richter, Witold Rowicki, Warsaw National Philharmonic Orchestra, 1959).flac",
+   "start": 30,
+   "title": "Schumann, Piano Concerto: Intermezzo",
+   "performer": "Schumann, Piano Concerto: Intermezzo, recording via Wikimedia Commons",
    "max_hf": -45
   },
-  "head": "Before it was a Liebestraum, it was a song.",
-  "sub": "Liszt's second Liebestraum began as a song to Ludwig Uhland's poem Gestorben war ich. This is the engraver's copy, with Liszt's corrections.",
-  "credit": "Franz Liszt, Gestorben war ich (copyist's manuscript with Liszt's autograph additions), c. 1845-50 · Bibliothèque nationale de France · Public domain"
+  "head": "Schumann's sketch for Einsame Blumen, from Forest Scenes.",
+  "sub": "Schumann wrote his nine Waldszenen, Op. 82 in 1848-49. This is his draft of No. 3, 'Lonely Flowers'.",
+  "credit": "Robert Schumann, Waldszenen, Op. 82 No. 3 'Einsame Blumen' (autograph draft), 1848-49 · Austrian National Library · CC0"
  },
  {
   "n": 155,
@@ -3068,7 +3088,9 @@
   "music": null,
   "head": "A harpsichord that stands up.",
   "sub": "Upright harpsichords were made as early as the 1400s. This tall one, probably German and from the mid-1700s, reaches about 2.7 meters on its stand.",
-  "credit": "Clavicytherium (upright harpsichord), probably Germany, mid-18th century · The Metropolitan Museum of Art · CC0"
+  "credit": "Clavicytherium (upright harpsichord), probably Germany, mid-18th century · The Metropolitan Museum of Art · CC0",
+  "caption": "Carved, gilt wings fill the curves at the top, and two pairs of doors open to show painted flowers. The carved stand's legs end in hooves. The museum itself calls the workmanship casual, which somehow makes it more charming.\n\nImage: Clavicytherium (upright harpsichord), probably Germany, mid-18th century. The Metropolitan Museum of Art. CC0.\n\n#harpsichord #clavicytherium #baroque #musichistory #instruments",
+  "title": "A harpsichord that stands up"
  },
  {
   "n": 156,
@@ -3076,24 +3098,24 @@
   "dark": true,
   "date": "2027-01-16",
   "time": "19:00",
-  "key": "couperin-second-livre",
+  "key": "squarcialupi-codex-landini",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c156-couperin-second-livre",
-  "video": "reels/c156-couperin-second-livre.mp4",
+  "key_file": "c156-squarcialupi-codex-landini",
+  "video": "reels/c156-squarcialupi-codex-landini.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
-   "start": 0,
-   "title": "Couperin, Les barricades mystérieuses",
-   "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer",
+   "file": "File:Missa Papae Marcelli - I. Kyrie.flac",
+   "start": 30,
+   "title": "Palestrina, Missa Papae Marcelli: Kyrie",
+   "performer": "Palestrina, Missa Papae Marcelli: Kyrie, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
    "max_hf": -45
   },
-  "head": "Couperin's second harpsichord book, Paris, 1717.",
-  "sub": "François Couperin's Second Livre de pièces de clavecin came out in 1717. Its sixth ordre includes Les Barricades Mystérieuses.",
-  "credit": "François Couperin, Second Livre de pièces de clavecin, title page, Paris, 1717 · IMSLP scan · Public domain"
+  "head": "The blind organist of Florence, in a golden initial.",
+  "sub": "This page of the Squarcialupi Codex has an initial believed to portray Francesco Landini, blind from childhood after smallpox.",
+  "credit": "Anonymous, Squarcialupi Codex, page 246, c. 1410-1415 · Biblioteca Medicea Laurenziana, Florence · Public domain"
  },
  {
   "n": 157,
@@ -3126,24 +3148,24 @@
   "dark": true,
   "date": "2027-01-17",
   "time": "12:30",
-  "key": "schumann-waldszenen-einsame-blumen",
+  "key": "chaminade-l-ideal-1888",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c158-schumann-waldszenen-einsame-blumen",
-  "video": "reels/c158-schumann-waldszenen-einsame-blumen.mp4",
+  "key_file": "c158-chaminade-l-ideal-1888",
+  "video": "reels/c158-chaminade-l-ideal-1888.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Robert Schumann - Concerto for Piano and Orchestra in A minor, op. 54 - 2. Intermezzo. Andantino grazioso – attacca (Sviatoslav Richter, Witold Rowicki, Warsaw National Philharmonic Orchestra, 1959).flac",
-   "start": 30,
-   "title": "Schumann, Piano Concerto: Intermezzo",
-   "performer": "Schumann, Piano Concerto: Intermezzo, recording via Wikimedia Commons",
+   "file": "File:Flute Concertino in D major - United States Marine Band.mp3",
+   "start": 0,
+   "title": "Chaminade, Flute Concertino, Op. 107",
+   "performer": "Chaminade, Flute Concertino, Op. 107, performed by the U.S. Marine Band",
    "max_hf": -45
   },
-  "head": "Schumann's sketch for Einsame Blumen, from Forest Scenes.",
-  "sub": "Schumann wrote his nine Waldszenen, Op. 82 in 1848-49. This is his draft of No. 3, 'Lonely Flowers'.",
-  "credit": "Robert Schumann, Waldszenen, Op. 82 No. 3 'Einsame Blumen' (autograph draft), 1848-49 · Austrian National Library · CC0"
+  "head": "A Chaminade song to words by the first Nobel laureate in literature.",
+  "sub": "Cécile Chaminade set L'idéal, a poem by Sully Prudhomme, in 1888. In 1901 Sully Prudhomme won the first Nobel Prize in Literature.",
+  "credit": "P. Borie (cover), Cécile Chaminade, L'idéal, Enoch Frères & Costallat, 1888 · HathiTrust · Public domain"
  },
  {
   "n": 159,
@@ -3176,24 +3198,24 @@
   "dark": true,
   "date": "2027-01-18",
   "time": "08:00",
-  "key": "squarcialupi-codex-landini",
+  "key": "perotin-alleluia-nativitas",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c160-squarcialupi-codex-landini",
-  "video": "reels/c160-squarcialupi-codex-landini.mp4",
+  "key_file": "c160-perotin-alleluia-nativitas",
+  "video": "reels/c160-perotin-alleluia-nativitas.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa Papae Marcelli - I. Kyrie.flac",
-   "start": 30,
-   "title": "Palestrina, Missa Papae Marcelli: Kyrie",
-   "performer": "Palestrina, Missa Papae Marcelli: Kyrie, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+   "file": "File:Missa Papae Marcelli - III. Credo.flac",
+   "start": 0,
+   "title": "Palestrina, Missa Papae Marcelli: Credo",
+   "performer": "Palestrina, Missa Papae Marcelli: Credo, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
    "max_hf": -45
   },
-  "head": "The blind organist of Florence, in a golden initial.",
-  "sub": "This page of the Squarcialupi Codex has an initial believed to portray Francesco Landini, blind from childhood after smallpox.",
-  "credit": "Anonymous, Squarcialupi Codex, page 246, c. 1410-1415 · Biblioteca Medicea Laurenziana, Florence · Public domain"
+  "head": "Paris, around 1200: Pérotin's Alleluia Nativitas.",
+  "sub": "A student known as Anonymous IV listed this three-voice piece among the works of 'Magister Perotinus' of the Notre Dame school.",
+  "credit": "Pérotin, Alleluia Nativitas, Codex Guelf. 1099, manuscript copy · Herzog August Bibliothek, Wolfenbüttel · Public domain"
  },
  {
   "n": 161,
@@ -3212,7 +3234,9 @@
   "music": null,
   "head": "A piano shaped like a lyre, made in Berlin.",
   "sub": "Johann Christian Schleip claimed he invented the Lyraflügel in 1820. It became a favorite of Biedermeier parlors in northern Germany.",
-  "credit": "Johann Christian Schleip, Lyraflügel, c. 1820-44 · The Metropolitan Museum of Art · CC0"
+  "credit": "Johann Christian Schleip, Lyraflügel, c. 1820-44 · The Metropolitan Museum of Art · CC0",
+  "caption": "During the Napoleonic occupation the lyre became a symbol of liberation, helped by songs set to Theodor Körner's patriotic poems. Inside, the strings, the grain of the soundboard and the braces all run at the same angle. Look for the three pedals: una corda, bassoon and damper.\n\nImage: Johann Christian Schleip, Lyraflügel, c. 1820-44. The Metropolitan Museum of Art. CC0.\n\n#piano #lyraflugel #berlin #biedermeier #musichistory",
+  "title": "A piano shaped like a lyre, made in Berlin"
  },
  {
   "n": 162,
@@ -3220,24 +3244,24 @@
   "dark": true,
   "date": "2027-01-18",
   "time": "19:00",
-  "key": "chaminade-l-ideal-1888",
+  "key": "joplin-hayden-kismet-rag",
   "kind": "score",
   "group": "S2",
   "date_hint": null,
   "off": null,
-  "key_file": "c162-chaminade-l-ideal-1888",
-  "video": "reels/c162-chaminade-l-ideal-1888.mp4",
+  "key_file": "c162-joplin-hayden-kismet-rag",
+  "video": "reels/c162-joplin-hayden-kismet-rag.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Flute Concertino in D major - United States Marine Band.mp3",
+   "file": "File:\"Original Rags\", by Scott Joplin (1899).mp3",
    "start": 0,
-   "title": "Chaminade, Flute Concertino, Op. 107",
-   "performer": "Chaminade, Flute Concertino, Op. 107, performed by the U.S. Marine Band",
+   "title": "Scott Joplin, Original Rags (1899)",
+   "performer": "Scott Joplin, Original Rags (1899), recording by Scott Joplin.",
    "max_hf": -45
   },
-  "head": "A Chaminade song to words by the first Nobel laureate in literature.",
-  "sub": "Cécile Chaminade set L'idéal, a poem by Sully Prudhomme, in 1888. In 1901 Sully Prudhomme won the first Nobel Prize in Literature.",
-  "credit": "P. Borie (cover), Cécile Chaminade, L'idéal, Enoch Frères & Costallat, 1888 · HathiTrust · Public domain"
+  "head": "Kismet Rag, 1913: the Sphinx, two snakes and a magic lamp.",
+  "sub": "John Stark's company in St. Louis published Kismet Rag in 1913, with a cover full of Egyptian fantasy by the illustrator H. Reichard.",
+  "credit": "H. Reichard (cover), Kismet Rag by Scott Joplin and Scott Hayden, Stark Music Co., 1913 · Library of Congress · Public domain"
  },
  {
   "n": 163,
@@ -3256,7 +3280,9 @@
   "music": null,
   "head": "836 pipes, and the wind still comes from hand-pumped bellows.",
   "sub": "Thomas Appleton built this organ in Boston in 1830. Over 15 feet tall, it is his oldest and finest surviving organ.",
-  "credit": "Thomas Appleton, Pipe Organ, 1830 · The Metropolitan Museum of Art · CC0"
+  "credit": "Thomas Appleton, Pipe Organ, 1830 · The Metropolitan Museum of Art · CC0",
+  "caption": "It probably first played at South Church in Hartford, Connecticut, and moved to Sacred Heart Church in Plains, Pennsylvania, in 1883, when a pedalboard was added. By 1980 it sat there unused and neglected. The mahogany Greek Revival case holds 16 ranks of pipes and two keyboards.\n\nImage: Thomas Appleton, Pipe Organ, 1830. The Metropolitan Museum of Art. CC0.\n\n#organ #pipeorgan #boston #americanhistory #musichistory",
+  "title": "836 pipes, and the wind still comes from hand-pumped bellows"
  },
  {
   "n": 164,
@@ -3264,24 +3290,24 @@
   "dark": true,
   "date": "2027-01-19",
   "time": "12:30",
-  "key": "perotin-alleluia-nativitas",
+  "key": "rameau-traite-de-lharmonie",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c164-perotin-alleluia-nativitas",
-  "video": "reels/c164-perotin-alleluia-nativitas.mp4",
+  "key_file": "c164-rameau-traite-de-lharmonie",
+  "video": "reels/c164-rameau-traite-de-lharmonie.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa Papae Marcelli - III. Credo.flac",
+   "file": "File:Jean-Philippe Rameau - La Poule (Marcelle Meyer, 1953).flac",
    "start": 0,
-   "title": "Palestrina, Missa Papae Marcelli: Credo",
-   "performer": "Palestrina, Missa Papae Marcelli: Credo, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+   "title": "Rameau, La poule",
+   "performer": "Rameau, La poule, played by Marcelle Meyer",
    "max_hf": -45
   },
-  "head": "Paris, around 1200: Pérotin's Alleluia Nativitas.",
-  "sub": "A student known as Anonymous IV listed this three-voice piece among the works of 'Magister Perotinus' of the Notre Dame school.",
-  "credit": "Pérotin, Alleluia Nativitas, Codex Guelf. 1099, manuscript copy · Herzog August Bibliothek, Wolfenbüttel · Public domain"
+  "head": "The book that taught harmony to think in chords, 1722.",
+  "sub": "Rameau's Traité de l'harmonie introduced the 'fundamental bass', a hidden bass line used to explain how chords move.",
+  "credit": "Jean-Philippe Rameau, Traité de l'harmonie, title page, Paris: Ballard, 1722 · Copy not named on Commons · Public domain"
  },
  {
   "n": 165,
@@ -3314,24 +3340,24 @@
   "dark": true,
   "date": "2027-01-20",
   "time": "08:00",
-  "key": "joplin-hayden-kismet-rag",
+  "key": "mozart-dice-game-k516f",
   "kind": "score",
-  "group": "S2",
+  "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c166-joplin-hayden-kismet-rag",
-  "video": "reels/c166-joplin-hayden-kismet-rag.mp4",
+  "key_file": "c166-mozart-dice-game-k516f",
+  "video": "reels/c166-mozart-dice-game-k516f.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:\"Original Rags\", by Scott Joplin (1899).mp3",
+   "file": "File:Mozart Piano Concerto K482 opening.wav",
    "start": 0,
-   "title": "Scott Joplin, Original Rags (1899)",
-   "performer": "Scott Joplin, Original Rags (1899), recording by Scott Joplin.",
+   "title": "Mozart, Piano Concerto No. 22, K. 482, opening",
+   "performer": "Mozart, Piano Concerto No. 22, K. 482, opening, recording by Mozart",
    "max_hf": -45
   },
-  "head": "Kismet Rag, 1913: the Sphinx, two snakes and a magic lamp.",
-  "sub": "John Stark's company in St. Louis published Kismet Rag in 1913, with a cover full of Egyptian fantasy by the illustrator H. Reichard.",
-  "credit": "H. Reichard (cover), Kismet Rag by Scott Joplin and Scott Hayden, Stark Music Co., 1913 · Library of Congress · Public domain"
+  "head": "Mozart's 'dice game' page, with every bar lettered.",
+  "sub": "This leaf opens with a piano reduction of the Adagio from the String Quintet in G minor, K. 516, then rows of one-bar fragments known as K. 516f.",
+  "credit": "Wolfgang Amadeus Mozart, String Quintet K. 516 (piano reduction fragment) and Musikalisches Würfelspiel, K. 516f, autograph, 1787 · Bibliothèque nationale de France · Public domain"
  },
  {
   "n": 167,
@@ -3350,7 +3376,9 @@
   "music": null,
   "head": "A Stradivari from 1694, nicknamed Francesca.",
   "sub": "More than 600 instruments survive from Antonio Stradivari's Cremona workshop. This violin dates from the years he was testing a longer, narrower body.",
-  "credit": "Antonio Stradivari, \"Francesca\" Violin, 1694 · The Metropolitan Museum of Art · CC0"
+  "credit": "Antonio Stradivari, \"Francesca\" Violin, 1694 · The Metropolitan Museum of Art · CC0",
+  "caption": "Stradivari introduced a longer, narrower body outline in 1690 and had gone back to a broader shape by 1700. The Francesca was made in 1694, in the middle of that experiment. The Met lists its materials as maple, spruce, ebony and mother of pearl.\n\nImage: Antonio Stradivari, \"Francesca\" Violin, 1694. The Metropolitan Museum of Art. CC0.\n\n#stradivari #violin #cremona #musichistory #instruments",
+  "title": "A Stradivari from 1694, nicknamed Francesca"
  },
  {
   "n": 168,
@@ -3358,24 +3386,24 @@
   "dark": true,
   "date": "2027-01-20",
   "time": "19:00",
-  "key": "rameau-traite-de-lharmonie",
+  "key": "beethoven-op109-autograph",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c168-rameau-traite-de-lharmonie",
-  "video": "reels/c168-rameau-traite-de-lharmonie.mp4",
+  "key_file": "c168-beethoven-op109-autograph",
+  "video": "reels/c168-beethoven-op109-autograph.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Jean-Philippe Rameau - La Poule (Marcelle Meyer, 1953).flac",
+   "file": "File:Beethoven - Moonlight Sonata Op-27 No-2 Mvt-3 (Piano Performance by eldüendesüarez).wav",
    "start": 0,
-   "title": "Rameau, La poule",
-   "performer": "Rameau, La poule, played by Marcelle Meyer",
+   "title": "Beethoven, Moonlight Sonata, Op. 27 No. 2, finale",
+   "performer": "Beethoven, Moonlight Sonata, Op. 27 No. 2, finale, played by eldüendesüarez",
    "max_hf": -45
   },
-  "head": "The book that taught harmony to think in chords, 1722.",
-  "sub": "Rameau's Traité de l'harmonie introduced the 'fundamental bass', a hidden bass line used to explain how chords move.",
-  "credit": "Jean-Philippe Rameau, Traité de l'harmonie, title page, Paris: Ballard, 1722 · Copy not named on Commons · Public domain"
+  "head": "Op. 109, written for Maximiliane Brentano.",
+  "sub": "Beethoven began Piano Sonata No. 30 in E major, Op. 109, early in 1820 and dedicated it to Maximiliane, daughter of his friends Antonie and Franz Brentano.",
+  "credit": "Ludwig van Beethoven, Piano Sonata No. 30 in E major, Op. 109, autograph, first page, 1820 · Library of Congress · Public domain"
  },
  {
   "n": 169,
@@ -3394,7 +3422,9 @@
   "music": null,
   "head": "Norway's fiddle has four strings nobody touches.",
   "sub": "Under the fingerboard of a Hardanger fiddle run four extra strings that ring in sympathy with the bowed ones. A father and son made this one in 1756.",
-  "credit": "Isak Nielsen (Skaar) Botnen and Trond Isaksen Flatebø, Hardanger Fiddle, 1756 · The Metropolitan Museum of Art · CC0"
+  "credit": "Isak Nielsen (Skaar) Botnen and Trond Isaksen Flatebø, Hardanger Fiddle, 1756 · The Metropolitan Museum of Art · CC0",
+  "caption": "Isak Nielsen Botnen and his son Trond Isaksen Flatebø helped make the Hardanger fiddle popular in western Norway, where it played for songs, dances and weddings. Look for the ink-line decoration along the edges and the ivory and mother of pearl inlay on the fingerboard and tailpiece. Edvard Grieg drew on its folk tunes.\n\nImage: Isak Nielsen (Skaar) Botnen and Trond Isaksen Flatebø, Hardanger Fiddle, 1756. The Metropolitan Museum of Art. CC0.\n\n#hardangerfiddle #norway #folkmusic #grieg #musichistory",
+  "title": "Norway's fiddle has four strings nobody touches"
  },
  {
   "n": 170,
@@ -3402,24 +3432,24 @@
   "dark": true,
   "date": "2027-01-21",
   "time": "12:30",
-  "key": "mozart-dice-game-k516f",
+  "key": "schubert-an-die-musik",
   "kind": "score",
   "group": "S1",
   "date_hint": null,
   "off": null,
-  "key_file": "c170-mozart-dice-game-k516f",
-  "video": "reels/c170-mozart-dice-game-k516f.mp4",
+  "key_file": "c170-schubert-an-die-musik",
+  "video": "reels/c170-schubert-an-die-musik.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Mozart Piano Concerto K482 opening.wav",
+   "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - III. Allegro (Paul Pitman).flac",
    "start": 0,
-   "title": "Mozart, Piano Concerto No. 22, K. 482, opening",
-   "performer": "Mozart, Piano Concerto No. 22, K. 482, opening, recording by Mozart",
+   "title": "Schubert, Sonata in A, D. 664, finale",
+   "performer": "Schubert, Sonata in A, D. 664, finale, played by Paul Pitman",
    "max_hf": -45
   },
-  "head": "Mozart's 'dice game' page, with every bar lettered.",
-  "sub": "This leaf opens with a piano reduction of the Adagio from the String Quintet in G minor, K. 516, then rows of one-bar fragments known as K. 516f.",
-  "credit": "Wolfgang Amadeus Mozart, String Quintet K. 516 (piano reduction fragment) and Musikalisches Würfelspiel, K. 516f, autograph, 1787 · Bibliothèque nationale de France · Public domain"
+  "head": "'Du holde Kunst': Schubert's song of thanks to music.",
+  "sub": "Schubert set his friend Franz von Schober's poem An die Musik, D. 547, in March 1817. It was published in 1827 as Op. 88 No. 4.",
+  "credit": "Franz Schubert, An die Musik, D. 547, manuscript, facsimile published by W. Dahms, 1913 · Public domain"
  },
  {
   "n": 171,
@@ -3463,7 +3493,9 @@
   "music": null,
   "head": "Bach's ornament chart, written out for his son, age nine.",
   "sub": "Bach began this keyboard notebook for Wilhelm Friedemann in Köthen on January 22, 1720. Its opening pages explain clefs and how to play the ornaments.",
-  "credit": "Johann Sebastian Bach, Clavier-Büchlein vor Wilhelm Friedemann Bach, ornament table ('Explication'), manuscript, 1720 · Yale University, Irving S. Gilmore Music Library (Music Deposit 31), New Haven · Public domain"
+  "credit": "Johann Sebastian Bach, Clavier-Büchlein vor Wilhelm Friedemann Bach, ornament table ('Explication'), manuscript, 1720 · Yale University, Irving S. Gilmore Music Library (Music Deposit 31), New Haven · Public domain",
+  "caption": "Each ornament sign comes with the notes it stands for, in Bach's hand. Later in the same notebook come early versions of eleven preludes from The Well-Tempered Clavier, and the first versions of the Inventions and Sinfonias.\n\nImage: Johann Sebastian Bach, Clavier-Büchlein vor Wilhelm Friedemann Bach, ornament table ('Explication'), manuscript, 1720. Yale University, Irving S. Gilmore Music Library (Music Deposit 31), New Haven. Public domain.\n\n#bach #ornaments #baroque #manuscript #musichistory #piano",
+  "title": "Bach's ornament chart, written out for his son, age nine"
  },
  {
   "n": 173,
@@ -3482,7 +3514,9 @@
   "music": null,
   "head": "A guitar from Venice, when Venice made the best.",
   "sub": "Matteo Sellas, born in Füssen and working in Venice, built this guitar around 1630 to 1650, with scalloped snakewood ribs and engraved bone plaques.",
-  "credit": "Attributed to Matteo Sellas, Guitar, c. 1630-50 · The Metropolitan Museum of Art · CC0"
+  "credit": "Attributed to Matteo Sellas, Guitar, c. 1630-50 · The Metropolitan Museum of Art · CC0",
+  "caption": "In the 1600s Italian, Spanish and French amateurs played guitar to accompany songs or on its own, and Venice was the center of guitar making. Guitars like this had five pairs of gut strings and a parchment rose in the sound hole. This one was later altered for single strings; its original fittings were put back before it came to the Met.\n\nImage: Attributed to Matteo Sellas, Guitar, c. 1630-50. The Metropolitan Museum of Art. CC0.\n\n#baroqueguitar #guitar #venice #musichistory #instruments",
+  "title": "A guitar from Venice, when Venice made the best"
  },
  {
   "n": 174,
@@ -3490,24 +3524,20 @@
   "dark": true,
   "date": "2027-01-22",
   "time": "19:00",
-  "key": "beethoven-op109-autograph",
+  "key": "sumer-is-icumen-in-harley-978",
   "kind": "score",
-  "group": "S1",
+  "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c174-beethoven-op109-autograph",
-  "video": "reels/c174-beethoven-op109-autograph.mp4",
+  "key_file": "c174-sumer-is-icumen-in-harley-978",
+  "video": "reels/c174-sumer-is-icumen-in-harley-978.mp4",
   "release": "q1-reels",
-  "music": {
-   "file": "File:Beethoven - Moonlight Sonata Op-27 No-2 Mvt-3 (Piano Performance by eldüendesüarez).wav",
-   "start": 0,
-   "title": "Beethoven, Moonlight Sonata, Op. 27 No. 2, finale",
-   "performer": "Beethoven, Moonlight Sonata, Op. 27 No. 2, finale, played by eldüendesüarez",
-   "max_hf": -45
-  },
-  "head": "Op. 109, written for Maximiliane Brentano.",
-  "sub": "Beethoven began Piano Sonata No. 30 in E major, Op. 109, early in 1820 and dedicated it to Maximiliane, daughter of his friends Antonie and Franz Brentano.",
-  "credit": "Ludwig van Beethoven, Piano Sonata No. 30 in E major, Op. 109, autograph, first page, 1820 · Library of Congress · Public domain"
+  "music": null,
+  "head": "Summer is coming in. Sing, cuckoo!",
+  "sub": "Copied in England around 1261 to 1264, this round is the oldest known piece of music in six-part polyphony.",
+  "credit": "Anonymous, Sumer is icumen in (Reading Rota), Harley MS 978, f. 11v, c. 1261-64 · British Library · Public domain",
+  "caption": "A summer song in the Wessex dialect of Middle English, in a manuscript linked to Reading Abbey. Up to four singers enter one after another on the tune, while two more repeat a short two-bar 'Pes' underneath. It is often called the Reading Rota.\n\nImage: Anonymous, Sumer is icumen in (Reading Rota), Harley MS 978, f. 11v, c. 1261-64. British Library. Public domain.\n\n#medievalmusic #manuscript #musichistory #choir #round",
+  "title": "Summer is coming in. Sing, cuckoo!"
  },
  {
   "n": 175,
@@ -3526,7 +3556,9 @@
   "music": null,
   "head": "Yes, Clementi's firm. The one from your Sonatinas.",
   "sub": "Clementi & Co. of London sold this keyed bugle around 1830. The keys let a bugle, built for calls, play full melodies.",
-  "credit": "Clementi & Co., Keyed Bugle in E-flat, c. 1830 · The Metropolitan Museum of Art · CC0"
+  "credit": "Clementi & Co., Keyed Bugle in E-flat, c. 1830 · The Metropolitan Museum of Art · CC0",
+  "caption": "Muzio Clementi was a pianist, composer and teacher, and also a businessman: in 1798 he took over a London music firm that became Clementi & Co. It made pianos and published music, and the Met credits this copper and brass bugle to the same firm. Joseph Halliday patented the keyed bugle in 1810. Look for the key covers along the tube, each closing a hole like on a woodwind.\n\nImage: Clementi & Co., Keyed Bugle in E-flat, c. 1830. The Metropolitan Museum of Art. CC0.\n\n#clementi #keyedbugle #brass #pianoteacher #musichistory",
+  "title": "Yes, Clementi's firm. The one from your Sonatinas"
  },
  {
   "n": 176,
@@ -3534,24 +3566,20 @@
   "dark": true,
   "date": "2027-01-23",
   "time": "12:30",
-  "key": "schubert-an-die-musik",
+  "key": "purcell-chacony-autograph",
   "kind": "score",
-  "group": "S1",
+  "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c176-schubert-an-die-musik",
-  "video": "reels/c176-schubert-an-die-musik.mp4",
+  "key_file": "c176-purcell-chacony-autograph",
+  "video": "reels/c176-purcell-chacony-autograph.mp4",
   "release": "q1-reels",
-  "music": {
-   "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - III. Allegro (Paul Pitman).flac",
-   "start": 0,
-   "title": "Schubert, Sonata in A, D. 664, finale",
-   "performer": "Schubert, Sonata in A, D. 664, finale, played by Paul Pitman",
-   "max_hf": -45
-  },
-  "head": "'Du holde Kunst': Schubert's song of thanks to music.",
-  "sub": "Schubert set his friend Franz von Schober's poem An die Musik, D. 547, in March 1817. It was published in 1827 as Op. 88 No. 4.",
-  "credit": "Franz Schubert, An die Musik, D. 547, manuscript, facsimile published by W. Dahms, 1913 · Public domain"
+  "music": null,
+  "head": "Purcell's Chacony in G minor.",
+  "sub": "Chacony is the old English word for chaconne: variations over a short harmonic pattern that repeats again and again, often in the bass.",
+  "credit": "Henry Purcell, Chacony in G minor, Z 730, Add MS 30930, f. 56r (reversed), c. 1680s · British Library · Public domain",
+  "caption": "Purcell's Chacony in G minor, Z 730, is grouped in his works list with the fantasias and In Nomines of 1680. The British Library keeps this page in Add MS 30930. In a chaconne, the repeating pattern stays put while everything above it keeps changing.\n\nImage: Henry Purcell, Chacony in G minor, Z 730, Add MS 30930, f. 56r (reversed), c. 1680s. British Library. Public domain.\n\n#purcell #baroquemusic #manuscript #chaconne #musichistory",
+  "title": "Purcell's Chacony in G minor"
  },
  {
   "n": 177,
@@ -3584,18 +3612,20 @@
   "dark": true,
   "date": "2027-01-24",
   "time": "08:00",
-  "key": "sumer-is-icumen-in-harley-978",
+  "key": "ravel-sonatine-manuscript-1905",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c178-sumer-is-icumen-in-harley-978",
-  "video": "reels/c178-sumer-is-icumen-in-harley-978.mp4",
+  "key_file": "c178-ravel-sonatine-manuscript-1905",
+  "video": "reels/c178-ravel-sonatine-manuscript-1905.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Summer is coming in. Sing, cuckoo!",
-  "sub": "Copied in England around 1261 to 1264, this round is the oldest known piece of music in six-part polyphony.",
-  "credit": "Anonymous, Sumer is icumen in (Reading Rota), Harley MS 978, f. 11v, c. 1261-64 · British Library · Public domain"
+  "head": "Ravel's Sonatine began as an entry in a contest.",
+  "sub": "A magazine offered a 100-franc prize for a first movement no longer than 75 bars. Ravel entered under an anagram of his own name.",
+  "credit": "Maurice Ravel, Sonatine, first movement, manuscript, 1905 · Holding library to confirm on the file page · Public domain",
+  "caption": "Ravel wrote this first movement for a competition run by the Weekly Critical Review, and the Sonatine grew into three movements, ending with a minuet and a toccata finale. He dedicated it to his friends Ida and Cipa Godebski, whose children later received Ma mère l'Oye. Paule de Lestang gave the first performance in Lyon on March 10, 1906.\n\nImage: Maurice Ravel, Sonatine, first movement, manuscript, 1905. Holding library to confirm on the file page. Public domain.\n\n#ravel #sonatine #manuscript #pianomusic #frenchmusic",
+  "title": "Ravel's Sonatine began as an entry in a contest"
  },
  {
   "n": 179,
@@ -3614,7 +3644,9 @@
   "music": null,
   "head": "A walking stick that is also a flute and an oboe.",
   "sub": "Carved from a single narwhal tusk around 1750. Add a double reed at the bottom and move one key, and the flute becomes an oboe.",
-  "credit": "Georg Henrich Scherer, Walking-Stick Flute/Oboe, c. 1750-57 · The Metropolitan Museum of Art · CC0"
+  "credit": "Georg Henrich Scherer, Walking-Stick Flute/Oboe, c. 1750-57 · The Metropolitan Museum of Art · CC0",
+  "caption": "Georg Henrich Scherer of Butzbach made it, and his customers included Frederick the Great, a keen flutist. It is said to have been the king's gift to his finance minister, Friedrich von der Horst. Narwhal tusk was once prized above gold, because people thought it came from unicorns. Only two walking sticks made from one undivided tusk are known: this one and another in Darmstadt.\n\nImage: Georg Henrich Scherer, Walking-Stick Flute/Oboe, c. 1750-57. The Metropolitan Museum of Art. CC0.\n\n#flute #oboe #frederickthegreat #musicalinstruments #musichistory",
+  "title": "A walking stick that is also a flute and an oboe"
  },
  {
   "n": 180,
@@ -3622,18 +3654,20 @@
   "dark": true,
   "date": "2027-01-24",
   "time": "19:00",
-  "key": "purcell-chacony-autograph",
+  "key": "chopin-grande-valse-brillante-op18-ms",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c180-purcell-chacony-autograph",
-  "video": "reels/c180-purcell-chacony-autograph.mp4",
+  "key_file": "c180-chopin-grande-valse-brillante-op18-ms",
+  "video": "reels/c180-chopin-grande-valse-brillante-op18-ms.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Purcell's Chacony in G minor.",
-  "sub": "Chacony is the old English word for chaconne: variations over a short harmonic pattern that repeats again and again, often in the bass.",
-  "credit": "Henry Purcell, Chacony in G minor, Z 730, Add MS 30930, f. 56r (reversed), c. 1680s · British Library · Public domain"
+  "head": "Page one of Chopin's Grande valse brillante, Op. 18.",
+  "sub": "Chopin composed this waltz in E-flat major in 1833 and published it in 1834, dedicated to Laura Horsford.",
+  "credit": "Frédéric Chopin, Grande valse brillante in E-flat major, Op. 18, manuscript, page 1, c. 1833, facsimile in Die Musik, vol. 7 no. 3, November 1907 · Public domain",
+  "caption": "This manuscript page was reproduced in the music journal Die Musik in November 1907. The waltz later found a second life on stage in the ballet Les Sylphides.\n\nImage: Frédéric Chopin, Grande valse brillante in E-flat major, Op. 18, manuscript, page 1, c. 1833, facsimile in Die Musik, vol. 7 no. 3, November 1907. Public domain.\n\n#chopin #waltz #manuscript #pianomusic #romanticera",
+  "title": "Page one of Chopin's Grande valse brillante, Op. 18"
  },
  {
   "n": 181,
@@ -3652,7 +3686,9 @@
   "music": null,
   "head": "A viol held on the lap, not under the chin.",
   "sub": "The pardessus de viole, the smallest and highest viol, was probably invented in France so women could play the new violin and flute music.",
-  "credit": "Nicholas Chappuy, Pardessus de Viole, c. 1750 · The Metropolitan Museum of Art · CC0"
+  "credit": "Nicholas Chappuy, Pardessus de Viole, c. 1750 · The Metropolitan Museum of Art · CC0",
+  "caption": "Nicholas Chappuy made this pardessus in Mirecourt, France, around 1750. It is played upright on the lap with a bow, which was thought more ladylike than holding a violin on the shoulder. By 1770 the louder violin family was pushing viols aside.\n\nImage: Nicholas Chappuy, Pardessus de Viole, c. 1750. The Metropolitan Museum of Art. CC0.\n\n#viol #pardessusdeviole #baroquemusic #musichistory #womeninmusic",
+  "title": "A viol held on the lap, not under the chin"
  },
  {
   "n": 182,
@@ -3660,18 +3696,20 @@
   "dark": true,
   "date": "2027-01-25",
   "time": "12:30",
-  "key": "ravel-sonatine-manuscript-1905",
+  "key": "debussy-deux-arabesques-bnf",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c182-ravel-sonatine-manuscript-1905",
-  "video": "reels/c182-ravel-sonatine-manuscript-1905.mp4",
+  "key_file": "c182-debussy-deux-arabesques-bnf",
+  "video": "reels/c182-debussy-deux-arabesques-bnf.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Ravel's Sonatine began as an entry in a contest.",
-  "sub": "A magazine offered a 100-franc prize for a first movement no longer than 75 bars. Ravel entered under an anagram of his own name.",
-  "credit": "Maurice Ravel, Sonatine, first movement, manuscript, 1905 · Holding library to confirm on the file page · Public domain"
+  "head": "Debussy's Deux Arabesques, from his twenties.",
+  "sub": "Debussy wrote these two piano pieces between 1888 and 1891. The first is in E major, and the second, in G major, is noticeably quicker and livelier.",
+  "credit": "Claude Debussy, Deux Arabesques, 1888-1891 · Bibliothèque nationale de France (to confirm) · Public domain",
+  "caption": "These pieces come from Debussy's twenties, years before La mer or the Préludes. The first arabesque moves to A major for its middle section, and the second sets off at a quicker, livelier pace.\n\nImage: Claude Debussy, Deux Arabesques, 1888-1891. Bibliothèque nationale de France (to confirm). Public domain.\n\n#debussy #arabesque #manuscript #pianomusic #frenchmusic",
+  "title": "Debussy's Deux Arabesques, from his twenties"
  },
  {
   "n": 183,
@@ -3715,7 +3753,9 @@
   "music": null,
   "head": "Mozart's Sonata in G, K. 283, starts halfway down the page.",
   "sub": "The top two systems finish the sonata before it. Mozart wrote all six sonatas, K. 279 to 284, into one manuscript.",
-  "credit": "Wolfgang Amadeus Mozart, Piano Sonata No. 5 in G major, K. 283 (189h), autograph, f. 14r, 1774-75 · Biblioteka Jagiellońska, Kraków · Public domain"
+  "credit": "Wolfgang Amadeus Mozart, Piano Sonata No. 5 in G major, K. 283 (189h), autograph, f. 14r, 1774-75 · Biblioteka Jagiellońska, Kraków · Public domain",
+  "caption": "Mozart wrote these six sonatas in Munich, where he had gone for his opera La finta giardiniera, between December 1774 and March 1775. Only one of the six, K. 284, was printed in his lifetime. Look above the third system for his title, 'Sonata. 5.', and in the left margin for 'allegro.'\n\nImage: Wolfgang Amadeus Mozart, Piano Sonata No. 5 in G major, K. 283 (189h), autograph, f. 14r, 1774-75. Biblioteka Jagiellońska, Kraków. Public domain.\n\n#mozart #manuscript #pianosonata #musichistory #piano",
+  "title": "Mozart's Sonata in G, K. 283, starts halfway down the page"
  },
  {
   "n": 185,
@@ -3734,7 +3774,9 @@
   "music": null,
   "head": "Carved around 1420, with a tiny musician on top.",
   "sub": "On the back of this boxwood instrument, Cupid hovers over a falconer and a maiden. The pegbox ends in a woman playing her own small four-string instrument.",
-  "credit": "Italian, Rebecchino, c. 1420 · The Metropolitan Museum of Art · CC0"
+  "credit": "Italian, Rebecchino, c. 1420 · The Metropolitan Museum of Art · CC0",
+  "caption": "This Italian instrument, possibly from Milan, is carved all over. Look for the couple under a Tree of Life, the dog at their feet, and a leaping stag at the bottom end. The falcon and the dog stand for loyalty, so the carving probably celebrates faithful love.\n\nImage: Italian, Rebecchino, c. 1420. The Metropolitan Museum of Art. CC0.\n\n#medievalmusic #instruments #woodcarving #arthistory #musichistory",
+  "title": "Carved around 1420, with a tiny musician on top"
  },
  {
   "n": 186,
@@ -3742,18 +3784,20 @@
   "dark": true,
   "date": "2027-01-26",
   "time": "19:00",
-  "key": "chopin-grande-valse-brillante-op18-ms",
+  "key": "beethoven-rage-over-lost-penny",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c186-chopin-grande-valse-brillante-op18-ms",
-  "video": "reels/c186-chopin-grande-valse-brillante-op18-ms.mp4",
+  "key_file": "c186-beethoven-rage-over-lost-penny",
+  "video": "reels/c186-beethoven-rage-over-lost-penny.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Page one of Chopin's Grande valse brillante, Op. 18.",
-  "sub": "Chopin composed this waltz in E-flat major in 1833 and published it in 1834, dedicated to Laura Horsford.",
-  "credit": "Frédéric Chopin, Grande valse brillante in E-flat major, Op. 18, manuscript, page 1, c. 1833, facsimile in Die Musik, vol. 7 no. 3, November 1907 · Public domain"
+  "head": "Beethoven never called it Rage over a Lost Penny.",
+  "sub": "His own title is 'Alla ingharese quasi un capriccio', in the Hungarian style, almost a caprice. The penny title is not in his hand.",
+  "credit": "Ludwig van Beethoven, Rondo a capriccio in G major, Op. 129 ('Alla ingharese quasi un capriccio'), autograph, c. 1795 · The Morgan Library & Museum, New York (Robert Owen Lehman Deposit) · Public domain",
+  "caption": "The high opus number, 129, makes it look like late Beethoven, but he sketched it in 1794 and 1795, in his twenties. Anton Diabelli published it in January 1828, after Beethoven's death, without saying it was unfinished. Robert Schumann called its anger the most amiable and harmless kind.\n\nImage: Ludwig van Beethoven, Rondo a capriccio in G major, Op. 129 ('Alla ingharese quasi un capriccio'), autograph, c. 1795. The Morgan Library & Museum, New York (Robert Owen Lehman Deposit). Public domain.\n\n#beethoven #rageoveralostpenny #manuscript #musichistory #piano",
+  "title": "Beethoven never called it Rage over a Lost Penny"
  },
  {
   "n": 187,
@@ -3772,7 +3816,9 @@
   "music": null,
   "head": "You play this one by turning a crank.",
   "sub": "In a hurdy-gurdy a rosined wheel bows the strings, keys press the melody, drone strings hum below, and a buzzing bridge called the chien adds rhythm.",
-  "credit": "Gilbert Nigout, Hurdy-Gurdy, c. 1879 · The Metropolitan Museum of Art · CC0"
+  "credit": "Gilbert Nigout, Hurdy-Gurdy, c. 1879 · The Metropolitan Museum of Art · CC0",
+  "caption": "Gilbert Nigout made this hurdy-gurdy around 1879 in Jenzat, a village in central France. An inscription on the side of the keybox says it was admitted to the Exposition universelle in Paris. Look for the bone, ivory and mother of pearl trim.\n\nImage: Gilbert Nigout, Hurdy-Gurdy, c. 1879. The Metropolitan Museum of Art. CC0.\n\n#hurdygurdy #folkmusic #france #instruments #musichistory",
+  "title": "You play this one by turning a crank"
  },
  {
   "n": 188,
@@ -3866,7 +3912,9 @@
   "music": null,
   "head": "A gourd banjo with a Baltimore neck.",
   "sub": "The gourd body recalls the banjo's African roots. The neck is by William Boucher Jr., whose Baltimore shop was among the first to make banjos in quantity.",
-  "credit": "William Esperance Boucher Jr., Banjo, c. 1840 · The Metropolitan Museum of Art · CC0"
+  "credit": "William Esperance Boucher Jr., Banjo, c. 1840 · The Metropolitan Museum of Art · CC0",
+  "caption": "Few gourd banjo bodies made before 1900 survive in the Americas. This neck, by a Baltimore drum maker and music dealer, was probably fitted to the gourd later, perhaps to make it playable or to please a collector. Look for the violin-style peghead and the short fifth-string peg.\n\nImage: William Esperance Boucher Jr., Banjo, c. 1840. The Metropolitan Museum of Art. CC0.\n\n#banjo #americanmusic #folkmusic #instruments #musichistory",
+  "title": "A gourd banjo with a Baltimore neck"
  },
  {
   "n": 192,
@@ -3885,7 +3933,9 @@
   "music": null,
   "head": "Bach's Invention No. 1, in his 1723 fair copy.",
   "sub": "Bach wrote out 15 Inventions and 15 Sinfonias as a course for keyboard players, signing it as Capellmeister at Köthen in 1723.",
-  "credit": "Johann Sebastian Bach, Invention No. 1 in C major, BWV 772, autograph fair copy, 1723 · Staatsbibliothek zu Berlin (Mus. ms. Bach P 610) · Public domain"
+  "credit": "Johann Sebastian Bach, Invention No. 1 in C major, BWV 772, autograph fair copy, 1723 · Staatsbibliothek zu Berlin (Mus. ms. Bach P 610) · Public domain",
+  "caption": "Bach's title page calls this a 'forthright instruction' that teaches players to manage two voices, then three, and to develop a cantabile style. He had first drafted the pieces for his son Wilhelm Friedemann. This page opens the set with Invention No. 1 in C major, BWV 772.\n\nImage: Johann Sebastian Bach, Invention No. 1 in C major, BWV 772, autograph fair copy, 1723. Staatsbibliothek zu Berlin (Mus. ms. Bach P 610). Public domain.\n\n#bach #inventions #manuscript #pianoteacher #musichistory",
+  "title": "Bach's Invention No. 1, in his 1723 fair copy"
  },
  {
   "n": 193,
@@ -3904,7 +3954,9 @@
   "music": null,
   "head": "Sixteen strings and a blindfolded Cupid on top.",
   "sub": "Paulus Alletsee of Munich made this English violet, a kind of viola d'amore, in 1726: seven bowed strings and nine more that ring in sympathy.",
-  "credit": "Paulus Alletsee, English violet (Viola d'Amore), 1726 · The Metropolitan Museum of Art · CC0"
+  "credit": "Paulus Alletsee, English violet (Viola d'Amore), 1726 · The Metropolitan Museum of Art · CC0",
+  "caption": "Look at the top of the pegbox, where a carved head of Cupid wears a blindfold, a fitting crest for an instrument named for love. The body has a wavy outline and flame-shaped sound holes. The sympathetic strings run underneath and are never bowed.\n\nImage: Paulus Alletsee, English violet (Viola d'Amore), 1726. The Metropolitan Museum of Art. CC0.\n\n#violadamore #baroquemusic #munich #instruments #musichistory",
+  "title": "Sixteen strings and a blindfolded Cupid on top"
  },
  {
   "n": 194,
@@ -3923,7 +3975,9 @@
   "music": null,
   "head": "Songs for pilgrims who danced through the night.",
   "sub": "The Llibre Vermell of Montserrat, copied around 1399, gave pilgrims chaste and pious songs for their night watch at the church.",
-  "credit": "Anonymous, Stella splendens, Llibre Vermell de Montserrat, fol. 22r, c. 1399 · Abbey of Montserrat · Public domain"
+  "credit": "Anonymous, Stella splendens, Llibre Vermell de Montserrat, fol. 22r, c. 1399 · Abbey of Montserrat · Public domain",
+  "caption": "Pilgrims at Montserrat wanted to sing and dance while they kept watch at night, so the compiler chose songs that were chaste and pious. The book is called the Red Book after the red binding it was given in the 19th century. This page holds Stella splendens, one of only ten songs that survive in it.\n\nImage: Anonymous, Stella splendens, Llibre Vermell de Montserrat, fol. 22r, c. 1399. Abbey of Montserrat. Public domain.\n\n#medievalmusic #manuscript #montserrat #pilgrims #musichistory",
+  "title": "Songs for pilgrims who danced through the night"
  },
  {
   "n": 195,
@@ -3967,7 +4021,9 @@
   "music": null,
   "head": "Schubert's own first page of the Impromptus, Op. 90.",
   "sub": "Schubert wrote four impromptus in 1827. Only the first two were printed in his lifetime, and a publisher later moved No. 3 from G-flat to G major.",
-  "credit": "Franz Schubert, Four Impromptus, D. 899 (Op. 90), autograph manuscript, page 1, 1827 · Morgan Library & Museum, New York · Public domain"
+  "credit": "Franz Schubert, Four Impromptus, D. 899 (Op. 90), autograph manuscript, page 1, 1827 · Morgan Library & Museum, New York · Public domain",
+  "caption": "Schubert composed these four piano pieces in 1827, the year before he died. The third and fourth waited until 1857 to be published, and the publisher printed the third in G major instead of the G-flat major Schubert wrote. His autograph now belongs to the Morgan Library & Museum in New York, which acquired it in 1983.\n\nImage: Franz Schubert, Four Impromptus, D. 899 (Op. 90), autograph manuscript, page 1, 1827. Morgan Library & Museum, New York. Public domain.\n\n#schubert #impromptu #manuscript #pianomusic #musichistory",
+  "title": "Schubert's own first page of the Impromptus, Op. 90"
  },
  {
   "n": 197,
@@ -3986,7 +4042,9 @@
   "music": null,
   "head": "A Naples mandolin dressed in tortoiseshell and pearl.",
   "sub": "Antonio Vinaccia built it in 1781: eight strings in four pairs, tuned like a violin, over a bowl of 23 tortoiseshell ribs.",
-  "credit": "Antonius Vinaccia, Mandolin, 1781 · The Metropolitan Museum of Art · CC0"
+  "credit": "Antonius Vinaccia, Mandolin, 1781 · The Metropolitan Museum of Art · CC0",
+  "caption": "The Met counts this among the most decorative Neapolitan mandolins known. Look for the mother of pearl inlay on the soundboard, the broad inlaid band around the sound hole and the thirteen gilt frets. The scalloped peghead holds eight violin-style pegs set in from behind.\n\nImage: Antonius Vinaccia, Mandolin, 1781. The Metropolitan Museum of Art. CC0.\n\n#mandolin #naples #instruments #musichistory #18thcentury",
+  "title": "A Naples mandolin dressed in tortoiseshell and pearl"
  },
  {
   "n": 198,
@@ -3994,18 +4052,20 @@
   "dark": true,
   "date": "2027-01-30",
   "time": "19:00",
-  "key": "debussy-deux-arabesques-bnf",
+  "key": "debussy-canope-prelude",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c198-debussy-deux-arabesques-bnf",
-  "video": "reels/c198-debussy-deux-arabesques-bnf.mp4",
+  "key_file": "c198-debussy-canope-prelude",
+  "video": "reels/c198-debussy-canope-prelude.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Debussy's Deux Arabesques, from his twenties.",
-  "sub": "Debussy wrote these two piano pieces between 1888 and 1891. The first is in E major, and the second, in G major, is noticeably quicker and livelier.",
-  "credit": "Claude Debussy, Deux Arabesques, 1888-1891 · Bibliothèque nationale de France (to confirm) · Public domain"
+  "head": "Canope: a Debussy prelude named after a canopic jar.",
+  "sub": "Canope is No. 10 in Debussy's second book of Préludes, written in 1911 and 1912. It is marked Très calme et doucement triste.",
+  "credit": "Claude Debussy, Préludes, Book II: No. 10, Canope, 1911-1912 · Bibliothèque nationale de France (to confirm) · Public domain",
+  "caption": "In the original editions, Debussy put each prelude's title at the end of the piece, so the player meets the music before the name. Canope is marked 'very calm and gently sad.' Its title means a canopic jar.\n\nImage: Claude Debussy, Préludes, Book II: No. 10, Canope, 1911-1912. Bibliothèque nationale de France (to confirm). Public domain.\n\n#debussy #preludes #manuscript #pianomusic #frenchmusic",
+  "title": "Canope: a Debussy prelude named after a canopic jar"
  },
  {
   "n": 199,
@@ -4024,7 +4084,9 @@
   "music": null,
   "head": "Before Nazareth, C. F. Martin made guitars in New York.",
   "sub": "Martin trained in Vienna under Johann Stauffer. This guitar, made in New York around 1838, keeps Stauffer's scroll-shaped headstock and metal tuners.",
-  "credit": "Christian Frederick Martin, Guitar, c. 1838 · The Metropolitan Museum of Art · CC0"
+  "credit": "Christian Frederick Martin, Guitar, c. 1838 · The Metropolitan Museum of Art · CC0",
+  "caption": "Christian Frederick Martin came to New York in 1833 and sold and built Viennese-style guitars there. In 1838 he moved his shop to Nazareth, Pennsylvania, where his company still makes guitars. Look for the scroll at the head and the pin bridge, both Stauffer ideas.\n\nImage: Christian Frederick Martin, Guitar, c. 1838. The Metropolitan Museum of Art. CC0.\n\n#guitar #cfmartin #americanmusic #instruments #musichistory",
+  "title": "Before Nazareth, C. F. Martin made guitars in New York"
  },
  {
   "n": 200,
@@ -4118,7 +4180,9 @@
   "music": null,
   "head": "A viola d'amore from before the extra strings.",
   "sub": "Giovanni Grancino made it in Milan in 1701. It may be an early viola d'amore, strung with metal but without the sympathetic strings later ones had.",
-  "credit": "Giovanni Grancino, Viola d'Amore, 1701 · The Metropolitan Museum of Art · CC0"
+  "credit": "Giovanni Grancino, Viola d'Amore, 1701 · The Metropolitan Museum of Art · CC0",
+  "caption": "The earliest written mention of the viola d'amore, by the diarist John Evelyn in 1679, describes five metal strings and a sweet sound. Early versions had no fixed shape, string count or tuning. This one was long used as a viola and was restored around 2000 with six strings.\n\nImage: Giovanni Grancino, Viola d'Amore, 1701. The Metropolitan Museum of Art. CC0.\n\n#violadamore #milan #baroquemusic #instruments #musichistory",
+  "title": "A viola d'amore from before the extra strings"
  },
  {
   "n": 204,
@@ -4126,18 +4190,20 @@
   "dark": true,
   "date": "2027-02-01",
   "time": "19:00",
-  "key": "beethoven-rage-over-lost-penny",
+  "key": "brahms-an-ein-veilchen",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c204-beethoven-rage-over-lost-penny",
-  "video": "reels/c204-beethoven-rage-over-lost-penny.mp4",
+  "key_file": "c204-brahms-an-ein-veilchen",
+  "video": "reels/c204-brahms-an-ein-veilchen.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Beethoven never called it Rage over a Lost Penny.",
-  "sub": "His own title is 'Alla ingharese quasi un capriccio', in the Hungarian style, almost a caprice. The penny title is not in his hand.",
-  "credit": "Ludwig van Beethoven, Rondo a capriccio in G major, Op. 129 ('Alla ingharese quasi un capriccio'), autograph, c. 1795 · The Morgan Library & Museum, New York (Robert Owen Lehman Deposit) · Public domain"
+  "head": "A Brahms song from the same set as his Lullaby.",
+  "sub": "An ein Veilchen, To a Violet, sets a poem by Ludwig Hölty for voice and piano. Brahms published it as Op. 49 No. 2; No. 4 is the Wiegenlied.",
+  "credit": "Johannes Brahms, An ein Veilchen, Op. 49 No. 2, manuscript (final version), before 1872 · Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB), Dresden · Public domain",
+  "caption": "Brahms wrote the five songs of Op. 49 in 1867 and 1868, and Simrock issued them around 1868. The Wiegenlied went on to become one of his most famous pieces. This page, the final version of An ein Veilchen, is kept in Dresden.\n\nImage: Johannes Brahms, An ein Veilchen, Op. 49 No. 2, manuscript (final version), before 1872. Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB), Dresden. Public domain.\n\n#brahms #lieder #artsong #manuscript #musichistory",
+  "title": "A Brahms song from the same set as his Lullaby"
  },
  {
   "n": 205,
@@ -4156,7 +4222,9 @@
   "music": null,
   "head": "A Ming prince's zither, dated 1634.",
   "sub": "Seven silk strings, no frets, and thirteen inlaid dots that mark where the player touches the string for bell-like harmonics.",
-  "credit": "Prince Lu, Qin (guqin), 1634 · The Metropolitan Museum of Art · CC0"
+  "credit": "Prince Lu, Qin (guqin), 1634 · The Metropolitan Museum of Art · CC0",
+  "caption": "Zhu Changfang, Prince of Lu, had hundreds of qin made for his household, each inscribed with the name of the Princedom of Lu. This one, dated 1634, is the earliest of about ten that survive. Look along the top for the row of small inlaid studs, called hui. On the back is a poem by Jingyi Zhuren about moonlight on the Yangzi River.\n\nImage: Prince Lu, Qin (guqin), 1634. The Metropolitan Museum of Art. CC0.\n\n#guqin #qin #chinesemusic #musicalinstruments #musichistory",
+  "title": "A Ming prince's zither, dated 1634"
  },
  {
   "n": 206,
@@ -4164,18 +4232,20 @@
   "dark": true,
   "date": "2027-02-02",
   "time": "12:30",
-  "key": "brahms-an-ein-veilchen",
+  "key": "satie-premiere-sarabande",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c206-brahms-an-ein-veilchen",
-  "video": "reels/c206-brahms-an-ein-veilchen.mp4",
+  "key_file": "c206-satie-premiere-sarabande",
+  "video": "reels/c206-satie-premiere-sarabande.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "A Brahms song from the same set as his Lullaby.",
-  "sub": "An ein Veilchen, To a Violet, sets a poem by Ludwig Hölty for voice and piano. Brahms published it as Op. 49 No. 2; No. 4 is the Wiegenlied.",
-  "credit": "Johannes Brahms, An ein Veilchen, Op. 49 No. 2, manuscript (final version), before 1872 · Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB), Dresden · Public domain"
+  "head": "Satie's first Sarabande, in his own hand.",
+  "sub": "Satie finished his three Sarabandes on September 18, 1887. Their unresolved ninth chords sounded strange then and still do.",
+  "credit": "Erik Satie, Première sarabande (Sarabandes No. 1), autograph manuscript, 1887 · Holding library to confirm · Public domain",
+  "caption": "In the original manuscript Satie dedicated this first Sarabande to his brother Conrad, a dedication dropped before publication. The pieces waited until 1911 for print, after Ravel championed Satie in concert. Debussy's own Sarabande was probably modeled on them. Listen for chords that hang in the air and never settle.\n\nImage: Erik Satie, Première sarabande (Sarabandes No. 1), autograph manuscript, 1887. Holding library to confirm. Public domain.\n\n#satie #sarabande #manuscript #musichistory #piano",
+  "title": "Satie's first Sarabande, in his own hand"
  },
  {
   "n": 207,
@@ -4244,7 +4314,9 @@
   "music": null,
   "head": "No valves, no keys, just a very long brass tube.",
   "sub": "Johann Wilhelm Haas made this trumpet in Nuremberg in the late 1600s. Players got every note from their lips alone.",
-  "credit": "Johann Wilhelm Haas, Natural Trumpet, late 17th century · The Metropolitan Museum of Art · CC0"
+  "credit": "Johann Wilhelm Haas, Natural Trumpet, late 17th century · The Metropolitan Museum of Art · CC0",
+  "caption": "The Haas family of Nuremberg made brass instruments for four generations and were the most prolific dynasty in the trade. In their day, trumpet making and playing in Germany were controlled by guilds, and the instrument belonged to armies and royal pageants. This is one of their plainer brass models. Follow the folded tube from mouthpiece to bell: with no valves or keys, every note came from the player's lips.\n\nImage: Johann Wilhelm Haas, Natural Trumpet, late 17th century. The Metropolitan Museum of Art. CC0.\n\n#trumpet #naturaltrumpet #baroquemusic #brass #musichistory",
+  "title": "No valves, no keys, just a very long brass tube"
  },
  {
   "n": 210,
@@ -4263,7 +4335,9 @@
   "music": null,
   "head": "Mendelssohn's Rondo capriccioso started life as an étude.",
   "sub": "He wrote it as an E minor étude in January 1828, at 18. In 1830 he reworked it in Munich for the pianist Delphine von Schauroth.",
-  "credit": "Felix Mendelssohn, Rondo capriccioso, Op. 14, autograph, p. 3, 1830 · Bibliothèque nationale de France, Paris · Public domain"
+  "credit": "Felix Mendelssohn, Rondo capriccioso, Op. 14, autograph, p. 3, 1830 · Bibliothèque nationale de France, Paris · Public domain",
+  "caption": "For the 1830 version Mendelssohn added a slow, nocturne-like Andante in E major, which leads into a Presto leggiero in E minor, in 6/8. He finished it on June 13, 1830, the date on the first page of this autograph. It came out in 1830 and 1831, in London, Vienna and Paris.\n\nImage: Felix Mendelssohn, Rondo capriccioso, Op. 14, autograph, p. 3, 1830. Bibliothèque nationale de France, Paris. Public domain.\n\n#mendelssohn #rondocapriccioso #manuscript #musichistory #piano",
+  "title": "Mendelssohn's Rondo capriccioso started life as an étude"
  },
  {
   "n": 211,
@@ -4282,7 +4356,9 @@
   "music": null,
   "head": "A hunting horn you could tuck under your arm.",
   "sub": "Made in Paris around 1862 and attributed to Alphonse Sax. Hunters used horns like this to signal the rest of their party.",
-  "credit": "Attributed to Alphonse Sax, Cornet-trompe in D, c. 1862 · The Metropolitan Museum of Art · CC0"
+  "credit": "Attributed to Alphonse Sax, Cornet-trompe in D, c. 1862 · The Metropolitan Museum of Art · CC0",
+  "caption": "Traditional hunting horns were large hoops, awkward to carry. This one is wound tightly so the player could tuck it snug under the arm against the body. Look at how the tubing coils back on itself before it opens into the bell.\n\nImage: Attributed to Alphonse Sax, Cornet-trompe in D, c. 1862. The Metropolitan Museum of Art. CC0.\n\n#horn #huntinghorn #brass #sax #musichistory",
+  "title": "A hunting horn you could tuck under your arm"
  },
  {
   "n": 212,
@@ -4290,18 +4366,20 @@
   "dark": true,
   "date": "2027-02-04",
   "time": "12:30",
-  "key": "debussy-canope-prelude",
+  "key": "debussy-plus-que-lente",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c212-debussy-canope-prelude",
-  "video": "reels/c212-debussy-canope-prelude.mp4",
+  "key_file": "c212-debussy-plus-que-lente",
+  "video": "reels/c212-debussy-plus-que-lente.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Canope: a Debussy prelude named after a canopic jar.",
-  "sub": "Canope is No. 10 in Debussy's second book of Préludes, written in 1911 and 1912. It is marked Très calme et doucement triste.",
-  "credit": "Claude Debussy, Préludes, Book II: No. 10, Canope, 1911-1912 · Bibliothèque nationale de France (to confirm) · Public domain"
+  "head": "Debussy wrote a waltz for a hotel violinist.",
+  "sub": "La plus que lente, 1910, was first heard at the New Carlton Hotel in Paris, arranged for strings and played by the violinist Léoni.",
+  "credit": "Claude Debussy, La plus que lente, autograph, first page, 1910 · Bibliothèque nationale de France, Paris · Public domain",
+  "caption": "The title, 'more than slow', teases the valse lente, the slow waltz then hugely popular in France. Debussy also arranged it for small orchestra with a cimbalom. In 1913 he recorded the piano version himself on Welte-Mignon piano rolls.\n\nImage: Claude Debussy, La plus que lente, autograph, first page, 1910. Bibliothèque nationale de France, Paris. Public domain.\n\n#debussy #waltz #manuscript #musichistory #piano",
+  "title": "Debussy wrote a waltz for a hotel violinist"
  },
  {
   "n": 213,
@@ -4345,7 +4423,9 @@
   "music": null,
   "head": "Schubert's second set of impromptus, December 1827.",
   "sub": "Schubert never saw these four pieces in print. They came out in 1839 as Op. 142, and the publisher added a dedication to Franz Liszt.",
-  "credit": "Franz Schubert, Four Impromptus, D. 935 (Op. 142), autograph manuscript, page 1, December 1827 · Morgan Library & Museum, New York (Cary 341) · Public domain"
+  "credit": "Franz Schubert, Four Impromptus, D. 935 (Op. 142), autograph manuscript, page 1, December 1827 · Morgan Library & Museum, New York (Cary 341) · Public domain",
+  "caption": "Schubert wrote this second set of four impromptus in December 1827, less than a year before his death. They stayed unpublished for more than a decade, and the dedication to Liszt on the first edition was the publisher's idea, not Schubert's. The autograph is now at the Morgan Library & Museum in New York.\n\nImage: Franz Schubert, Four Impromptus, D. 935 (Op. 142), autograph manuscript, page 1, December 1827. Morgan Library & Museum, New York (Cary 341). Public domain.\n\n#schubert #impromptu #manuscript #pianomusic #musichistory",
+  "title": "Schubert's second set of impromptus, December 1827"
  },
  {
   "n": 215,
@@ -4364,7 +4444,9 @@
   "music": null,
   "head": "A bowed instrument shaped like a peacock.",
   "sub": "The taūs has four played strings and fifteen more underneath that ring in sympathy. It was a favorite at 19th-century Indian courts.",
-  "credit": "Indian maker, Taūs (mayuri), 19th century · The Metropolitan Museum of Art · CC0"
+  "credit": "Indian maker, Taūs (mayuri), 19th century · The Metropolitan Museum of Art · CC0",
+  "caption": "The taūs borrows from two other Indian instruments: a body like the sarangi's and a fretted neck like the sitar's. The peacock is the vehicle of Sarasvatī, goddess of music, and a poetic image of courtship. Look for the real feathers on the bird's body and the carved head and feet at the base.\n\nImage: Indian maker, Taūs (mayuri), 19th century. The Metropolitan Museum of Art. CC0.\n\n#taus #mayuri #indianmusic #musicalinstruments #musichistory",
+  "title": "A bowed instrument shaped like a peacock"
  },
  {
   "n": 216,
@@ -4372,18 +4454,20 @@
   "dark": true,
   "date": "2027-02-05",
   "time": "19:00",
-  "key": "satie-premiere-sarabande",
+  "key": "haydn-bear-symphony-82",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c216-satie-premiere-sarabande",
-  "video": "reels/c216-satie-premiere-sarabande.mp4",
+  "key_file": "c216-haydn-bear-symphony-82",
+  "video": "reels/c216-haydn-bear-symphony-82.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Satie's first Sarabande, in his own hand.",
-  "sub": "Satie finished his three Sarabandes on September 18, 1887. Their unresolved ninth chords sounded strange then and still do.",
-  "credit": "Erik Satie, Première sarabande (Sarabandes No. 1), autograph manuscript, 1887 · Holding library to confirm · Public domain"
+  "head": "Haydn's \"Bear\" Symphony, written for a Paris orchestra.",
+  "sub": "The first page of Haydn's 1786 autograph of Symphony No. 82 in C major. It belonged to the Count d'Ogny, who commissioned it.",
+  "credit": "Joseph Haydn, Symphony No. 82 in C major \"The Bear\", Hob. I:82, autograph manuscript, first page, 1786 · Bibliothèque nationale de France, Paris · Public domain",
+  "caption": "The Count d'Ogny ordered six symphonies from Haydn for the Concert de la Loge Olympique, a Paris orchestra with 40 violins and ten double basses. The Chevalier de Saint-Georges handled the deal, and Haydn earned 25 louis d'or a symphony. The \"Bear\" nickname is not Haydn's: listeners heard music for dancing bears in the finale's bagpipe-style drone.\n\nImage: Joseph Haydn, Symphony No. 82 in C major \"The Bear\", Hob. I:82, autograph manuscript, first page, 1786. Bibliothèque nationale de France, Paris. Public domain.\n\n#haydn #symphony #manuscript #musichistory #classicalmusic",
+  "title": "Haydn's \"Bear\" Symphony, written for a Paris orchestra"
  },
  {
   "n": 217,
@@ -4402,7 +4486,9 @@
   "music": null,
   "head": "Before the concertina, Wheatstone made this.",
   "sub": "The symphonium is a mouth-blown reed instrument under three inches tall. Charles Wheatstone patented it in 1829.",
-  "credit": "Charles Wheatstone, Symphonium, c. 1835 · The Metropolitan Museum of Art · CC0"
+  "credit": "Charles Wheatstone, Symphonium, c. 1835 · The Metropolitan Museum of Art · CC0",
+  "caption": "Wheatstone is better known to scientists than to musicians, but he grew up in the family music-instrument trade in London. His symphonium already had two ideas he reused in his concertina: each button gives the same note on push and pull, and the notes alternate between the hands. Look for the outer row of buttons, which hold the sharps and flats.\n\nImage: Charles Wheatstone, Symphonium, c. 1835. The Metropolitan Museum of Art. CC0.\n\n#concertina #wheatstone #freereed #musicalinstruments #musichistory",
+  "title": "Before the concertina, Wheatstone made this"
  },
  {
   "n": 218,
@@ -4421,7 +4507,9 @@
   "music": null,
   "head": "Mozart's Coronation Concerto wasn't written for a coronation.",
   "sub": "He finished it in February 1788. The nickname came later, from his performance at Leopold II's coronation in Frankfurt in October 1790.",
-  "credit": "Wolfgang Amadeus Mozart, Piano Concerto No. 26 in D major, K. 537 'Coronation', autograph, f. 1r, 1788 · The Morgan Library & Museum, New York · Public domain"
+  "credit": "Wolfgang Amadeus Mozart, Piano Concerto No. 26 in D major, K. 537 'Coronation', autograph, f. 1r, 1788 · The Morgan Library & Museum, New York · Public domain",
+  "caption": "In this autograph Mozart left the piano's left hand blank in a great many bars, including the whole slow movement. Most scholars think the publisher Johann André filled the gaps for the 1794 first edition. On this first page, read the labels down the left side: 'Clarini in D' for the trumpets, and 'Timpany in D.'\n\nImage: Wolfgang Amadeus Mozart, Piano Concerto No. 26 in D major, K. 537 'Coronation', autograph, f. 1r, 1788. The Morgan Library & Museum, New York. Public domain.\n\n#mozart #pianoconcerto #manuscript #musichistory #piano",
+  "title": "Mozart's Coronation Concerto wasn't written for a coronation"
  },
  {
   "n": 219,
@@ -4465,7 +4553,9 @@
   "music": null,
   "head": "A lost Brahms page, found in a Hamburg family's papers.",
   "sub": "This fragment of Wechsellied zum Tanze, Op. 31 No. 1, was unknown until 2010, when Hamburg's state library bought the Avé-Lallemant family papers.",
-  "credit": "Johannes Brahms, Wechsellied zum Tanze, Op. 31 No. 1, autograph (fragment), c. 1859 · Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky, Hamburg · Public domain"
+  "credit": "Johannes Brahms, Wechsellied zum Tanze, Op. 31 No. 1, autograph (fragment), c. 1859 · Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky, Hamburg · Public domain",
+  "caption": "Theodor Avé-Lallemant chaired Hamburg's Philharmonic Concerts and was a friend of Brahms, who was godfather to one of his sons. The piece, marked Tempo di Menuetto con moto, sets a poem by Goethe for four voices and piano. Brahms wrote it in 1859, and it was first sung in Vienna in December 1863.\n\nImage: Johannes Brahms, Wechsellied zum Tanze, Op. 31 No. 1, autograph (fragment), c. 1859. Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky, Hamburg. Public domain.\n\n#brahms #manuscript #choir #hamburg #musichistory",
+  "title": "A lost Brahms page, found in a Hamburg family's papers"
  },
  {
   "n": 221,
@@ -4484,7 +4574,9 @@
   "music": null,
   "head": "Before the tuba, the bass horn.",
   "sub": "Frederick Pace of London made this brass bass horn around 1835. It grew out of the serpent around 1800.",
-  "credit": "Frederick Pace, English Bass Horn in B-flat, c. 1835 · The Metropolitan Museum of Art · CC0"
+  "credit": "Frederick Pace, English Bass Horn in B-flat, c. 1835 · The Metropolitan Museum of Art · CC0",
+  "caption": "The bass horn was popular in bands and orchestras until the 1830s, when the ophicleide, a keyed serpent, took its place. Valved low brass then made both obsolete, and the tuba does the job today. Look at the narrow tube doubling back on itself like a hairpin before the flared bell.\n\nImage: Frederick Pace, English Bass Horn in B-flat, c. 1835. The Metropolitan Museum of Art. CC0.\n\n#tuba #basshorn #brass #musicalinstruments #musichistory",
+  "title": "Before the tuba, the bass horn"
  },
  {
   "n": 222,
@@ -4503,7 +4595,9 @@
   "music": null,
   "head": "Chopin's first piano sonata, written for his teacher.",
   "sub": "Chopin wrote the Sonata in C minor, Op. 4 in 1828 as a student of Józef Elsner. It stayed unpublished until 1851, two years after his death.",
-  "credit": "Frédéric Chopin, Piano Sonata No. 1 in C minor, Op. 4, autograph manuscript, first page, c. 1828 · Holding library to confirm · Public domain"
+  "credit": "Frédéric Chopin, Piano Sonata No. 1 in C minor, Op. 4, autograph manuscript, first page, c. 1828 · Holding library to confirm · Public domain",
+  "caption": "Chopin dedicated this early sonata to Elsner, his composition teacher. The Viennese publisher Tobias Haslinger finally printed it in 1851. Its slow third movement is written in 5/4 time. This is the first page of Chopin's manuscript.\n\nImage: Frédéric Chopin, Piano Sonata No. 1 in C minor, Op. 4, autograph manuscript, first page, c. 1828. Holding library to confirm. Public domain.\n\n#chopin #pianosonata #manuscript #musichistory #piano",
+  "title": "Chopin's first piano sonata, written for his teacher"
  },
  {
   "n": 223,
@@ -4522,7 +4616,9 @@
   "music": null,
   "head": "A London viol with a famous label and a hidden maker.",
   "sub": "It carries Richard Meares's label, but its style points to the workshop of Edward Lewis. Tree rings in its top date to 1672 and 1673.",
-  "credit": "Labeled Richard Meares (London), Division Viol, c. 1680, 1982.324 · The Metropolitan Museum of Art, New York · CC0"
+  "credit": "Labeled Richard Meares (London), Division Viol, c. 1680, 1982.324 · The Metropolitan Museum of Art, New York · CC0",
+  "caption": "The English built smaller bass viols, called division viols, for showy solo playing. This one was probably begun by Edward Lewis, who died before finishing it; Richard Meares II likely completed it and added his father's label. Look for the tied-on gut frets. Viols rest on or between the legs and are bowed underhand, palm up.\n\nImage: Labeled Richard Meares (London), Division Viol, c. 1680, 1982.324. The Metropolitan Museum of Art, New York. CC0.\n\n#violadagamba #viol #baroquemusic #musichistory #instruments",
+  "title": "A London viol with a famous label and a hidden maker"
  },
  {
   "n": 224,
@@ -4541,7 +4637,9 @@
   "music": null,
   "head": "Vivaldi's Credo, saved in the Turin manuscripts.",
   "sub": "His Credo in E minor, RV 591, is the only choral setting of the Creed by Vivaldi that survives. The manuscript is in Turin.",
-  "credit": "Antonio Vivaldi, Credo in E minor, RV 591, manuscript, page not identified, date unknown · Biblioteca Nazionale Universitaria, Turin · Public domain"
+  "credit": "Antonio Vivaldi, Credo in E minor, RV 591, manuscript, page not identified, date unknown · Biblioteca Nazionale Universitaria, Turin · Public domain",
+  "caption": "In 1926 researchers found fourteen bound volumes of Vivaldi's music in a monastery in Piedmont. With money from Turin businessmen Roberto Foa and Filippo Giordano, they and other rediscovered manuscripts went to the Turin National University Library. The Credo opens with a motif close to his famous Gloria and closes with a fugue.\n\nImage: Antonio Vivaldi, Credo in E minor, RV 591, manuscript, page not identified, date unknown. Biblioteca Nazionale Universitaria, Turin. Public domain.\n\n#vivaldi #credo #manuscript #musichistory #choralmusic",
+  "title": "Vivaldi's Credo, saved in the Turin manuscripts"
  },
  {
   "n": 225,
@@ -4574,18 +4672,20 @@
   "dark": true,
   "date": "2027-02-09",
   "time": "08:00",
-  "key": "debussy-plus-que-lente",
+  "key": "debussy-feux-dartifice",
   "kind": "score",
   "group": "S321",
   "date_hint": null,
   "off": null,
-  "key_file": "c226-debussy-plus-que-lente",
-  "video": "reels/c226-debussy-plus-que-lente.mp4",
+  "key_file": "c226-debussy-feux-dartifice",
+  "video": "reels/c226-debussy-feux-dartifice.mp4",
   "release": "q1-reels",
   "music": null,
-  "head": "Debussy wrote a waltz for a hotel violinist.",
-  "sub": "La plus que lente, 1910, was first heard at the New Carlton Hotel in Paris, arranged for strings and played by the violinist Léoni.",
-  "credit": "Claude Debussy, La plus que lente, autograph, first page, 1910 · Bibliothèque nationale de France, Paris · Public domain"
+  "head": "The last of Debussy's 24 Préludes, in his own hand.",
+  "sub": "Feux d'artifice, Fireworks, closes Book 2. The pianist Ricardo Viñes played it in Paris on April 5, 1913.",
+  "credit": "Claude Debussy, Préludes, Book 2, No. 12, Feux d'artifice, autograph, first page, c. 1912-13 · Bibliothèque nationale de France (Paris Conservatoire collection), Paris · Public domain",
+  "caption": "Debussy's Préludes fill two books of twelve, and Fireworks is the very last, marked 'Modérément animé.' Durand published Book 2 in 1913. Look for the stamp of the Paris Conservatoire, where Debussy had enrolled at the age of ten.\n\nImage: Claude Debussy, Préludes, Book 2, No. 12, Feux d'artifice, autograph, first page, c. 1912-13. Bibliothèque nationale de France (Paris Conservatoire collection), Paris. Public domain.\n\n#debussy #preludes #fireworks #manuscript #musichistory #piano",
+  "title": "The last of Debussy's 24 Préludes, in his own hand"
  },
  {
   "n": 227,
@@ -4604,7 +4704,9 @@
   "music": null,
   "head": "The dance teacher's pocket fiddle.",
   "sub": "A visiting dancing master played a slim fiddle like this at lessons. Its shape fit a coat pocket, which gave it the name pochette.",
-  "credit": "France, Pochette, ca. 1700-1799, 89.4.2901 · The Metropolitan Museum of Art, New York · CC0"
+  "credit": "France, Pochette, ca. 1700-1799, 89.4.2901 · The Metropolitan Museum of Art, New York · CC0",
+  "caption": "Dancing was an expected accomplishment for French aristocrats, and lessons were given at home. The teacher brought the music along, tucked in a pocket. This French pochette, made sometime in the 1700s from maple, ivory and ebony, is just over 16 inches long. Fancy ones like it were collected as works of art in their own right.\n\nImage: France, Pochette, ca. 1700-1799, 89.4.2901. The Metropolitan Museum of Art, New York. CC0.\n\n#pochette #dancingmaster #baroquemusic #musichistory #instruments",
+  "title": "The dance teacher's pocket fiddle"
  },
  {
   "n": 228,
@@ -4612,18 +4714,24 @@
   "dark": true,
   "date": "2027-02-09",
   "time": "19:00",
-  "key": "debussy-feux-dartifice",
-  "kind": "score",
-  "group": "S321",
+  "key": "baudouin-painted-serpent",
+  "kind": "art",
+  "group": "A3",
   "date_hint": null,
   "off": null,
-  "key_file": "c228-debussy-feux-dartifice",
-  "video": "reels/c228-debussy-feux-dartifice.mp4",
+  "key_file": "c228-baudouin-painted-serpent",
+  "video": "reels/c228-baudouin-painted-serpent.mp4",
   "release": "q1-reels",
-  "music": null,
-  "head": "The last of Debussy's 24 Préludes, in his own hand.",
-  "sub": "Feux d'artifice, Fireworks, closes Book 2. The pianist Ricardo Viñes played it in Paris on April 5, 1913.",
-  "credit": "Claude Debussy, Préludes, Book 2, No. 12, Feux d'artifice, autograph, first page, c. 1912-13 · Bibliothèque nationale de France (Paris Conservatoire collection), Paris · Public domain"
+  "music": {
+   "file": "File:Missa Papae Marcelli - IV. Sanctus.flac",
+   "start": 0,
+   "title": "Palestrina, Missa Papae Marcelli: Sanctus",
+   "performer": "Palestrina, Missa Papae Marcelli: Sanctus, recording by European Archive / Giovanni Pierluigi da Palestrina",
+   "max_hf": -45
+  },
+  "head": "A serpent painted to look like a real snake.",
+  "sub": "Most serpents were plain black. This one, by C. Baudouin of Paris, c. 1820, has rare zoomorphic paint.",
+  "credit": "C. Baudouin, Serpent, c. 1820 · The Metropolitan Museum of Art · CC0"
  },
  {
   "n": 229,
@@ -4642,7 +4750,9 @@
   "music": null,
   "head": "Twelve bells on a stick, shaken in a Shinto dance.",
   "sub": "A hidden inscription says a priestess named Kuriyama Kamiko used this bell-tree at a shrine in Nara Prefecture in 1699.",
-  "credit": "Japanese maker, Suzu, 17th century · The Metropolitan Museum of Art · CC0"
+  "credit": "Japanese maker, Suzu, 17th century · The Metropolitan Museum of Art · CC0",
+  "caption": "Suzu like this are shaken by miko, female shrine attendants, during kagura dances. This one has twelve barrel-shaped bells, each slit ending in a little heart-shaped cutout. Look at the five-lobed metal guard above the handle, with flowers and openwork hearts.\n\nImage: Japanese maker, Suzu, 17th century. The Metropolitan Museum of Art. CC0.\n\n#suzu #japanesemusic #kagura #bells #musichistory",
+  "title": "Twelve bells on a stick, shaken in a Shinto dance"
  },
  {
   "n": 230,
@@ -4750,18 +4860,24 @@
   "dark": true,
   "date": "2027-02-11",
   "time": "19:00",
-  "key": "haydn-bear-symphony-82",
-  "kind": "score",
-  "group": "S321",
+  "key": "molenaer-helmet-and-spoons",
+  "kind": "art",
+  "group": "A1",
   "date_hint": null,
   "off": null,
-  "key_file": "c234-haydn-bear-symphony-82",
-  "video": "reels/c234-haydn-bear-symphony-82.mp4",
+  "key_file": "c234-molenaer-helmet-and-spoons",
+  "video": "reels/c234-molenaer-helmet-and-spoons.mp4",
   "release": "q1-reels",
-  "music": null,
-  "head": "Haydn's \"Bear\" Symphony, written for a Paris orchestra.",
-  "sub": "The first page of Haydn's 1786 autograph of Symphony No. 82 in C major. It belonged to the Count d'Ogny, who commissioned it.",
-  "credit": "Joseph Haydn, Symphony No. 82 in C major \"The Bear\", Hob. I:82, autograph manuscript, first page, 1786 · Bibliothèque nationale de France, Paris · Public domain"
+  "music": {
+   "file": "File:Missa Papae Marcelli - V. Agnus Dei I.flac",
+   "start": 0,
+   "title": "Palestrina, Missa Papae Marcelli: Agnus Dei I",
+   "performer": "Palestrina, Missa Papae Marcelli: Agnus Dei I, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+   "max_hf": -45
+  },
+  "head": "Music made with a helmet and two spoons.",
+  "sub": "In Jan Miense Molenaer's 1629 painting, a girl beats an old helmet with spoons while the boys play violin and rommelpot.",
+  "credit": "Jan Miense Molenaer, Two Boys and a Girl Making Music, 1629 · National Gallery, London · Public domain"
  },
  {
   "n": 235,
@@ -4780,7 +4896,9 @@
   "music": null,
   "head": "A Tibetan temple drum, held up on a carved handle.",
   "sub": "This 18th-century double-headed drum is almost four and a half feet tall with its handle, and is struck with a curved beater.",
-  "credit": "Tibetan maker, Rnga (Lag-Rnga), 18th century · The Metropolitan Museum of Art · CC0"
+  "credit": "Tibetan maker, Rnga (Lag-Rnga), 18th century · The Metropolitan Museum of Art · CC0",
+  "caption": "The rnga belongs to the orchestra that accompanies Buddhist ceremonies, processions, ritual dance and theater. It can keep time under chant or break in with an interlude. The player usually holds the handle in the left hand. Look for the lotus and lozenge carving on the handle and the ring at the top for hanging it up.\n\nImage: Tibetan maker, Rnga (Lag-Rnga), 18th century. The Metropolitan Museum of Art. CC0.\n\n#tibetanmusic #drum #percussion #musicalinstruments #musichistory",
+  "title": "A Tibetan temple drum, held up on a carved handle"
  },
  {
   "n": 236,
@@ -4874,7 +4992,9 @@
   "music": null,
   "head": "Shaped like a guitar, played like an accordion.",
   "sub": "The melophone was invented in Paris in 1837. Inside the body, a bellows blows across free reeds; buttons on the neck pick the notes.",
-  "credit": "French maker, Melophone, c. 1850-55 · The Metropolitan Museum of Art · CC0"
+  "credit": "French maker, Melophone, c. 1850-55 · The Metropolitan Museum of Art · CC0",
+  "caption": "Music-box maker Pierre Charles Leclerc designed it with string players in mind: the eight rows of keys on the neck work like strings tuned in fifths. He persuaded Fromental Halévy to write a melophone solo into his 1838 opera Guido et Ginevra, and for a while it was a Paris salon novelty. By the 1860s it had gone out of fashion.\n\nImage: French maker, Melophone, c. 1850-55. The Metropolitan Museum of Art. CC0.\n\n#melophone #accordion #freereed #musicalinstruments #musichistory",
+  "title": "Shaped like a guitar, played like an accordion"
  },
  {
   "n": 240,
@@ -4882,24 +5002,24 @@
   "dark": true,
   "date": "2027-02-13",
   "time": "19:00",
-  "key": "baudouin-painted-serpent",
+  "key": "rossetti-veronica-veronese",
   "kind": "art",
-  "group": "A3",
+  "group": "A2",
   "date_hint": null,
   "off": null,
-  "key_file": "c240-baudouin-painted-serpent",
-  "video": "reels/c240-baudouin-painted-serpent.mp4",
+  "key_file": "c240-rossetti-veronica-veronese",
+  "video": "reels/c240-rossetti-veronica-veronese.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa Papae Marcelli - IV. Sanctus.flac",
+   "file": "File:Paganini - Caprice in A minor, Op. 1, No. 24 (Menuhin, Baller).flac",
    "start": 0,
-   "title": "Palestrina, Missa Papae Marcelli: Sanctus",
-   "performer": "Palestrina, Missa Papae Marcelli: Sanctus, recording by European Archive / Giovanni Pierluigi da Palestrina",
+   "title": "Paganini, Caprice No. 24",
+   "performer": "Paganini, Caprice No. 24, played by Yehudi Menuhin",
    "max_hf": -45
   },
-  "head": "A serpent painted to look like a real snake.",
-  "sub": "Most serpents were plain black. This one, by C. Baudouin of Paris, c. 1820, has rare zoomorphic paint.",
-  "credit": "C. Baudouin, Serpent, c. 1820 · The Metropolitan Museum of Art · CC0"
+  "head": "Rossetti lent his own violin to this painting.",
+  "sub": "Veronica Veronese, 1872, shows a woman about to play, inspired by a bird's song.",
+  "credit": "Dante Gabriel Rossetti, Veronica Veronese, 1872 · Delaware Art Museum · Public domain"
  },
  {
   "n": 241,
@@ -4918,7 +5038,9 @@
   "music": null,
   "head": "A tiny organ for teaching canaries to sing.",
   "sub": "Turn the crank and this serinette pumps its bellows and plays one of eight tunes on ten small pipes. Its name comes from serin, French for canary.",
-  "credit": "France (Mirecourt), Serinette, early 19th century, 44.127 · The Metropolitan Museum of Art, New York · CC0"
+  "credit": "France (Mirecourt), Serinette, early 19th century, 44.127 · The Metropolitan Museum of Art, New York · CC0",
+  "caption": "Bird owners cranked a serinette over and over so their canaries would learn its tunes. Inside the box is a pinned wooden barrel, a wedge-shaped bellows and metal flue pipes. The printed label on the barrel names a workshop in Mirecourt, in the Vosges, and a Paris dealer, Davrainville, on the Rue Basse du Rempart.\n\nImage: France (Mirecourt), Serinette, early 19th century, 44.127. The Metropolitan Museum of Art, New York. CC0.\n\n#serinette #birdorgan #mechanicalmusic #musichistory #instruments",
+  "title": "A tiny organ for teaching canaries to sing"
  },
  {
   "n": 242,
@@ -5012,7 +5134,9 @@
   "music": null,
   "head": "The serpent: a bass horn made of wood and leather.",
   "sub": "It is played with a mouthpiece like a trombone's, yet it is wood wrapped in leather. French churches used it from the 1600s to support plainchant.",
-  "credit": "France, Serpent, ca. 1810, 2005.372 · The Metropolitan Museum of Art, New York · CC0"
+  "credit": "France, Serpent, ca. 1810, 2005.372 · The Metropolitan Museum of Art, New York · CC0",
+  "caption": "Tradition says a clergyman in Auxerre, Edmé Guillaume, invented the serpent around 1590. Its six finger holes sit in two groups of three, placed for the hands rather than for good tuning, which made it hard to play in tune. This one was made in France around 1810, not long before the ophicleide and then the tuba pushed the serpent aside.\n\nImage: France, Serpent, ca. 1810, 2005.372. The Metropolitan Museum of Art, New York. CC0.\n\n#serpent #brass #churchmusic #musichistory #instruments",
+  "title": "The serpent: a bass horn made of wood and leather"
  },
  {
   "n": 246,
@@ -5020,24 +5144,24 @@
   "dark": true,
   "date": "2027-02-15",
   "time": "19:00",
-  "key": "molenaer-helmet-and-spoons",
+  "key": "lavinia-fontana-mirror-self-portrait",
   "kind": "art",
   "group": "A1",
   "date_hint": null,
   "off": null,
-  "key_file": "c246-molenaer-helmet-and-spoons",
-  "video": "reels/c246-molenaer-helmet-and-spoons.mp4",
+  "key_file": "c246-lavinia-fontana-mirror-self-portrait",
+  "video": "reels/c246-lavinia-fontana-mirror-self-portrait.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa Papae Marcelli - V. Agnus Dei I.flac",
+   "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
    "start": 0,
-   "title": "Palestrina, Missa Papae Marcelli: Agnus Dei I",
-   "performer": "Palestrina, Missa Papae Marcelli: Agnus Dei I, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+   "title": "Couperin, Les barricades mystérieuses",
+   "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer",
    "max_hf": -45
   },
-  "head": "Music made with a helmet and two spoons.",
-  "sub": "In Jan Miense Molenaer's 1629 painting, a girl beats an old helmet with spoons while the boys play violin and rommelpot.",
-  "credit": "Jan Miense Molenaer, Two Boys and a Girl Making Music, 1629 · National Gallery, London · Public domain"
+  "head": "Lavinia Fontana painted herself from a mirror.",
+  "sub": "Her 1577 self-portrait at the keyboard was a betrothal gift to the family of her future husband, the Zappis.",
+  "credit": "Lavinia Fontana, Self-Portrait at the Virginal with a Servant, 1577 · Accademia Nazionale di San Luca, Rome · Public domain"
  },
  {
   "n": 247,
@@ -5045,24 +5169,24 @@
   "dark": false,
   "date": "2027-02-16",
   "time": "08:00",
-  "key": "rossetti-veronica-veronese",
+  "key": "la-tour-hurdy-gurdy-fly",
   "kind": "art",
-  "group": "A2",
+  "group": "A1",
   "date_hint": null,
   "off": null,
-  "key_file": "c247-rossetti-veronica-veronese",
-  "video": "reels/c247-rossetti-veronica-veronese.mp4",
+  "key_file": "c247-la-tour-hurdy-gurdy-fly",
+  "video": "reels/c247-la-tour-hurdy-gurdy-fly.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Paganini - Caprice in A minor, Op. 1, No. 24 (Menuhin, Baller).flac",
+   "file": "File:Domenico Scarlatti - Sonate en sol majeur Kk.455 (Horowitz, 1947).flac",
    "start": 0,
-   "title": "Paganini, Caprice No. 24",
-   "performer": "Paganini, Caprice No. 24, played by Yehudi Menuhin",
+   "title": "Scarlatti, Sonata in G major, K. 455",
+   "performer": "Scarlatti, Sonata in G major, K. 455, played by Vladimir Horowitz",
    "max_hf": -45
   },
-  "head": "Rossetti lent his own violin to this painting.",
-  "sub": "Veronica Veronese, 1872, shows a woman about to play, inspired by a bird's song.",
-  "credit": "Dante Gabriel Rossetti, Veronica Veronese, 1872 · Delaware Art Museum · Public domain"
+  "head": "Why is he called the hurdy-gurdy player with a fly?",
+  "sub": "Georges de La Tour painted this street musician around 1620 to 1625. It belongs to the Musée d'Arts de Nantes.",
+  "credit": "Georges de La Tour, The Hurdy-Gurdy Player, c. 1620-25 · Musée d'Arts de Nantes · Public domain"
  },
  {
   "n": 248,
@@ -5095,63 +5219,13 @@
   "dark": false,
   "date": "2027-02-16",
   "time": "19:00",
-  "key": "lavinia-fontana-mirror-self-portrait",
-  "kind": "art",
-  "group": "A1",
-  "date_hint": null,
-  "off": null,
-  "key_file": "c249-lavinia-fontana-mirror-self-portrait",
-  "video": "reels/c249-lavinia-fontana-mirror-self-portrait.mp4",
-  "release": "q1-reels",
-  "music": {
-   "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
-   "start": 0,
-   "title": "Couperin, Les barricades mystérieuses",
-   "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer",
-   "max_hf": -45
-  },
-  "head": "Lavinia Fontana painted herself from a mirror.",
-  "sub": "Her 1577 self-portrait at the keyboard was a betrothal gift to the family of her future husband, the Zappis.",
-  "credit": "Lavinia Fontana, Self-Portrait at the Virginal with a Servant, 1577 · Accademia Nazionale di San Luca, Rome · Public domain"
- },
- {
-  "n": 250,
-  "no": 250,
-  "dark": true,
-  "date": "2027-02-17",
-  "time": "08:00",
-  "key": "la-tour-hurdy-gurdy-fly",
-  "kind": "art",
-  "group": "A1",
-  "date_hint": null,
-  "off": null,
-  "key_file": "c250-la-tour-hurdy-gurdy-fly",
-  "video": "reels/c250-la-tour-hurdy-gurdy-fly.mp4",
-  "release": "q1-reels",
-  "music": {
-   "file": "File:Domenico Scarlatti - Sonate en sol majeur Kk.455 (Horowitz, 1947).flac",
-   "start": 0,
-   "title": "Scarlatti, Sonata in G major, K. 455",
-   "performer": "Scarlatti, Sonata in G major, K. 455, played by Vladimir Horowitz",
-   "max_hf": -45
-  },
-  "head": "Why is he called the hurdy-gurdy player with a fly?",
-  "sub": "Georges de La Tour painted this street musician around 1620 to 1625. It belongs to the Musée d'Arts de Nantes.",
-  "credit": "Georges de La Tour, The Hurdy-Gurdy Player, c. 1620-25 · Musée d'Arts de Nantes · Public domain"
- },
- {
-  "n": 251,
-  "no": 251,
-  "dark": false,
-  "date": "2027-02-17",
-  "time": "12:30",
   "key": "van-gogh-marguerite-gachet",
   "kind": "art",
   "group": "A2",
   "date_hint": null,
   "off": null,
-  "key_file": "c251-van-gogh-marguerite-gachet",
-  "video": "reels/c251-van-gogh-marguerite-gachet.mp4",
+  "key_file": "c249-van-gogh-marguerite-gachet",
+  "video": "reels/c249-van-gogh-marguerite-gachet.mp4",
   "release": "q1-reels",
   "music": {
    "file": "File:Debussy - Arabesque No-1 in E (Piano Performance by eldüendesüarez).wav",
@@ -5165,18 +5239,18 @@
   "credit": "Vincent van Gogh, Marguerite Gachet at the Piano, 1890 · Kunstmuseum Basel · Public domain"
  },
  {
-  "n": 252,
-  "no": 252,
+  "n": 250,
+  "no": 250,
   "dark": true,
   "date": "2027-02-17",
-  "time": "19:00",
+  "time": "08:00",
   "key": "menzel-joachim-clara-schumann",
   "kind": "art",
   "group": "A2",
   "date_hint": "2026-12-20",
   "off": 0,
-  "key_file": "c252-menzel-joachim-clara-schumann",
-  "video": "reels/c252-menzel-joachim-clara-schumann.mp4",
+  "key_file": "c250-menzel-joachim-clara-schumann",
+  "video": "reels/c250-menzel-joachim-clara-schumann.mp4",
   "release": "q1-reels",
   "music": {
    "file": "File:Robert Schumann - Concerto for Piano and Orchestra in A minor, op. 54 - 1. Allegro affettuoso (Sviatoslav Richter, Witold Rowicki, Warsaw National Philharmonic Orchestra, 1959).flac",
@@ -5190,18 +5264,18 @@
   "credit": "Adolph Menzel, Joseph Joachim and Clara Schumann, 1854 · Lost; reproduction via Deutsche Fotothek · Public domain"
  },
  {
-  "n": 253,
-  "no": 253,
+  "n": 251,
+  "no": 251,
   "dark": false,
-  "date": "2027-02-18",
-  "time": "08:00",
+  "date": "2027-02-17",
+  "time": "12:30",
   "key": "vallayer-coster-attributes-of-music",
   "kind": "art",
   "group": "A1",
   "date_hint": "2026-12-21",
   "off": 0,
-  "key_file": "c253-vallayer-coster-attributes-of-music",
-  "video": "reels/c253-vallayer-coster-attributes-of-music.mp4",
+  "key_file": "c251-vallayer-coster-attributes-of-music",
+  "video": "reels/c251-vallayer-coster-attributes-of-music.mp4",
   "release": "q1-reels",
   "music": {
    "file": "File:François Couperin - Le tic toc choc ou les maillotins (Marcelle Meyer, 1954).flac",
@@ -5215,18 +5289,18 @@
   "credit": "Anne Vallayer-Coster, The Attributes of Music, 1770 · Musée du Louvre, Paris · Public domain"
  },
  {
-  "n": 254,
-  "no": 254,
+  "n": 252,
+  "no": 252,
   "dark": true,
-  "date": "2027-02-18",
-  "time": "12:30",
+  "date": "2027-02-17",
+  "time": "19:00",
   "key": "teresa-carreno-at-the-piano",
   "kind": "art",
   "group": "A3",
   "date_hint": "2026-12-22",
   "off": 0,
-  "key_file": "c254-teresa-carreno-at-the-piano",
-  "video": "reels/c254-teresa-carreno-at-the-piano.mp4",
+  "key_file": "c252-teresa-carreno-at-the-piano",
+  "video": "reels/c252-teresa-carreno-at-the-piano.mp4",
   "release": "q1-reels",
   "music": {
    "file": "File:Albeniz I - Tango. (Piano Performance by eldüendesüarez).wav",
@@ -5240,18 +5314,18 @@
   "credit": "Bain News Service, Teresa Carreño at the piano, before 1917 · Library of Congress · Public domain"
  },
  {
-  "n": 255,
-  "no": 255,
+  "n": 253,
+  "no": 253,
   "dark": false,
   "date": "2027-02-18",
-  "time": "19:00",
+  "time": "08:00",
   "key": "scarlatti-knight-of-santiago",
   "kind": "art",
   "group": "A1",
   "date_hint": null,
   "off": null,
-  "key_file": "c255-scarlatti-knight-of-santiago",
-  "video": "reels/c255-scarlatti-knight-of-santiago.mp4",
+  "key_file": "c253-scarlatti-knight-of-santiago",
+  "video": "reels/c253-scarlatti-knight-of-santiago.mp4",
   "release": "q1-reels",
   "music": {
    "file": "File:Domenico Scarlatti, Sonata in D minor, K.32.wav",
@@ -5265,18 +5339,43 @@
   "credit": "Domingo Antonio Velasco, Portrait of Domenico Scarlatti, 1738 · Casa dos Patudos, Alpiarça · Public domain"
  },
  {
-  "n": 256,
-  "no": 256,
+  "n": 254,
+  "no": 254,
   "dark": true,
-  "date": "2027-02-19",
-  "time": "08:00",
+  "date": "2027-02-18",
+  "time": "12:30",
+  "key": "grieg-wedding-day-troldhaugen-autograph",
+  "kind": "score",
+  "group": "S2",
+  "date_hint": "2027-02-18",
+  "off": 0,
+  "key_file": "c254-grieg-wedding-day-troldhaugen-autograph",
+  "video": "reels/c254-grieg-wedding-day-troldhaugen-autograph.mp4",
+  "release": "q1-reels",
+  "music": {
+   "file": "File:Brahms - Intermezzo in E-flat Op-118 No-6 (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "Brahms, Intermezzo in E-flat minor, Op. 118 No. 6",
+   "performer": "Brahms, Intermezzo in E-flat minor, Op. 118 No. 6, played by eldüendesüarez",
+   "max_hf": -45
+  },
+  "head": "Grieg's first title for Wedding Day at Troldhaugen.",
+  "sub": "Grieg's famous piano piece is literally 'Wedding Anniversary at Troldhaugen'. It is No. 6 of the eighth book of his Lyric Pieces, Op. 65.",
+  "credit": "Edvard Grieg, Wedding Day at Troldhaugen, Op. 65 No. 6 (autograph, first page), 1896 · Bergen Public Library, Grieg Archives · Public domain"
+ },
+ {
+  "n": 255,
+  "no": 255,
+  "dark": false,
+  "date": "2027-02-18",
+  "time": "19:00",
   "key": "lautrec-bruant-poster",
   "kind": "art",
   "group": "A2",
   "date_hint": null,
   "off": null,
-  "key_file": "c256-lautrec-bruant-poster",
-  "video": "reels/c256-lautrec-bruant-poster.mp4",
+  "key_file": "c255-lautrec-bruant-poster",
+  "video": "reels/c255-lautrec-bruant-poster.mp4",
   "release": "q1-reels",
   "music": {
    "file": "File:Brahms - Capriccio in BOp-76 No-2 (Piano Performance by eldüendesüarez).wav",
@@ -5288,6 +5387,31 @@
   "head": "The red scarf that made a cabaret singer famous.",
   "sub": "Toulouse-Lautrec's 1892 poster for Aristide Bruant, printed in five colors and nearly 1.5 meters tall.",
   "credit": "Henri de Toulouse-Lautrec, Ambassadeurs: Aristide Bruant, 1892 · The Metropolitan Museum of Art · CC0"
+ },
+ {
+  "n": 256,
+  "no": 256,
+  "dark": true,
+  "date": "2027-02-19",
+  "time": "08:00",
+  "key": "mussorgsky-pictures-bessel-title",
+  "kind": "score",
+  "group": "S2",
+  "date_hint": "2027-02-19",
+  "off": 0,
+  "key_file": "c256-mussorgsky-pictures-bessel-title",
+  "video": "reels/c256-mussorgsky-pictures-bessel-title.mp4",
+  "release": "q1-reels",
+  "music": {
+   "file": "File:Brahms - Intermezzo in E-flat Op-117 No-1 (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "Brahms, Intermezzo in E-flat, Op. 117 No. 1",
+   "performer": "Brahms, Intermezzo in E-flat, Op. 117 No. 1, played by eldüendesüarez",
+   "max_hf": -45
+  },
+  "head": "Mussorgsky's Pictures at an Exhibition, dedicated to Stasov.",
+  "sub": "Mussorgsky wrote the suite in 1874 after an exhibition of works by his friend Viktor Hartmann, who had died the year before.",
+  "credit": "Modest Mussorgsky, Tableaux d'une exposition (title page, W. Bessel edition), 1925 · Bibliothèque nationale de France · Public domain"
  },
  {
   "n": 257,
@@ -5306,7 +5430,9 @@
   "music": null,
   "head": "Three rows of strings on one harp.",
   "sub": "The two outer rows are tuned alike to a diatonic scale. The middle row holds the sharps and flats. John Richards made this one in Wales around 1750.",
-  "credit": "John Richards, Welsh Triple Harp, c. 1750 · The Metropolitan Museum of Art · CC0"
+  "credit": "John Richards, Welsh Triple Harp, c. 1750 · The Metropolitan Museum of Art · CC0",
+  "caption": "The triple harp began in 16th-century Italy and reached the British Isles early in the 1600s, where Welsh harpers in London took it up. Richards, of Llanrwst, was one of the leading Welsh harp makers of his century. This one was played so much that it was restored several times, once by the London maker Joseph Morley in the early 1800s.\n\nImage: John Richards, Welsh Triple Harp, c. 1750. The Metropolitan Museum of Art. CC0.\n\n#harp #tripleharp #wales #handel #musichistory",
+  "title": "Three rows of strings on one harp"
  },
  {
   "n": 258,

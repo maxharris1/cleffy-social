@@ -302,6 +302,7 @@ if __name__ == "__main__":
     if cmd == "pool": pool()
     elif cmd == "images": images()
     elif cmd == "imagesx": images("q1/items-extra.json", "srcx", "q1/image_fails_x.json")
+    elif cmd == "images321": images("q1/321/items-new.json", "src321", "q1/321/image_fails.json")
     elif cmd == "build": build(int(sys.argv[2]), int(sys.argv[3]))
     elif cmd == "check321":
         import check321; check321.main()
