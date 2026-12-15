@@ -10,7 +10,7 @@ import requests
 
 API = "https://commons.wikimedia.org/w/api.php"
 S = requests.Session()
-S.headers["User-Agent"] = "cleffy-social-bot/1.0 (Cleffy Instagram; public-domain archive Reels)"
+S.headers["User-Agent"] = "cleffy-social-bot/1.0 (https://github.com/maxharris1/cleffy-social; public-domain archive Reels)"
 OK_LIC = re.compile(r"public domain|^pd|cc0", re.I)          # pool: only PD / CC0 (no attribution chains)
 OK_LIC_BUILD = re.compile(r"public domain|^pd|cc0|cc by(-sa)? ?[1-4]", re.I)
 DUR = 15
@@ -21,7 +21,8 @@ def get(params):
         try:
             r = S.get(API, params={"format": "json", **params}, timeout=60)
             if r.status_code == 429 or r.status_code >= 500:
-                time.sleep(10 * (i + 1)); continue
+                ra = r.headers.get("retry-after", "")
+                time.sleep(max(int(ra) if ra.isdigit() else 0, 15 * (i + 1))); continue
             return r.json()
         except (ValueError, requests.RequestException):
             time.sleep(5 * (i + 1))

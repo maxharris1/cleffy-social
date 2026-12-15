@@ -98,10 +98,11 @@ def audio(budget):
         if ac: titles.append(ac)
         for q in qs:
             if q not in qhits:
-                r = get({"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{q} filemime:audio", "gsrlimit": 8})
+                r = get({"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{q} filemime:audio", "gsrlimit": 12})
                 qhits[q] = [p["title"] for p in sorted((r.get("query", {}).get("pages", {}) or {}).values(), key=lambda p: p.get("index", 0))
                             if not re.search(r"\.(mid|midi)$", p["title"], re.I)]
-                time.sleep(0.4)
+                print(f"search {q!r}: {len(qhits[q])}" + ("" if r else " (no answer)"), flush=True)
+                time.sleep(2.5)
             titles += qhits[q]
         res[key] = list(dict.fromkeys(titles))
     allt = list(dict.fromkeys(t for v in res.values() for t in v))
