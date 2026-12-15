@@ -53,7 +53,12 @@
   "pons-lyre-guitar",
   "bohm-piano-marie-louise",
   "beale-harp-piano-1843",
-  "bartsch-ophicleide"
+  "bartsch-ophicleide",
+  "ruckers-double-virginal-1581",
+  "mahler-beethoven-lyre-guitar",
+  "goermans-chinoiserie-harpsichord",
+  "beckerath-brahms-piano",
+  "barak-norman-division-viol"
  ],
  "as_score": [
   "gherarducci-puer-natus-gradual-leaf"
@@ -1321,5 +1326,31 @@
   "adolphe-sax-alto-1855": "2027-02-11",
   "handel-king-shall-rejoice": "2027-02-16",
   "debussy-la-mer-hokusai-cover": "2026-12-27"
- }
+ },
+ "pin": [
+  "debussy-clair-de-lune-first-edition",
+  "partabgarh-sitar",
+  "ockeghem-missa-prolationum",
+  "tielke-guitar",
+  "chopin-heroic-polonaise-autograph",
+  "grunewald-isenheim-concert-of-angels",
+  "pierpont-one-horse-open-sleigh",
+  "broadwood-grand-1792",
+  "beethoven-moonlight-first-edition",
+  "nunns-clark-square-1853",
+  "gruber-silent-night-autograph",
+  "piero-nativity-angel-musicians",
+  "gherarducci-puer-natus-gradual-leaf",
+  "bellot-harpsichord-1742",
+  "paganini-24-caprices-first-edition",
+  "ming-ivory-pipa",
+  "rimsky-korsakov-scheherazade-manuscript",
+  "rossetti-a-christmas-carol",
+  "chopin-ballade-4-autograph",
+  "ruckers-muselar-1622",
+  "debussy-la-mer-hokusai-cover"
+ ],
+ "n0": 58,
+ "d0": "2026-12-15",
+ "ndays": 68
 }

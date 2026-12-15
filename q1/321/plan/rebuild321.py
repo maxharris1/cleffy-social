@@ -7,7 +7,7 @@ plan.json: {"art_keep": [keys], "instruments": [keys of existing art entries tha
 import json, sys, datetime as dt, re, collections
 R, P = sys.argv[1], json.load(open(sys.argv[2]))
 q = json.load(open(f"{R}/q1/queue.json"))
-N0, D0 = 76, dt.date(2026, 12, 21)
+N0, D0 = P.get("n0", 76), dt.date.fromisoformat(P.get("d0", "2026-12-21"))
 keep = [e for e in q if e["n"] < N0]
 rest = [e for e in q if e["n"] >= N0] + P["new"]
 for e in rest:
@@ -22,7 +22,7 @@ art_keep = set(P["art_keep"])
 later = [e for e in pools["a"] if e["key"] not in art_keep]           # paintings moved past Feb 20
 pools["a"] = [e for e in pools["a"] if e["key"] in art_keep]
 PAT = [["s", "i", "s"], ["i", "s", "a"]]
-ndays = 62
+ndays = P.get("ndays", 62)
 slots = [(d, s, PAT[d % 2][s]) for d in range(ndays) for s in range(3)]
 need = collections.Counter(c for _, _, c in slots)
 print("need", dict(need), "have", {k: len(v) for k, v in pools.items()}, "moved later", len(later))
@@ -31,8 +31,14 @@ def who(e):
     c = e.get("credit", "")
     return re.split(r"[,·(]", c)[0].strip().split()[-1].lower() if c else e["key"].split("-")[0]
 placed = set()
+# 0. pinned items (an approved batch) take the first slots in order
+byk = {e["key"]: e for c in pools for e in pools[c]}
+for i, k in enumerate(P.get("pin", [])):
+    d, s_, c = slots[i]; e = byk[k]
+    assert cat(e) == c, (k, c)
+    grid[(d, s_)] = e; placed.add(k); e["off"] = None
 # 1. dated items: nearest free slot of their category within 3 days
-dated = sorted([e for c in pools for e in pools[c] if e.get("date_hint")], key=lambda e: e["date_hint"])
+dated = sorted([e for c in pools for e in pools[c] if e.get("date_hint") and e["key"] not in placed], key=lambda e: e["date_hint"])
 for e in dated:
     d = (dt.date.fromisoformat(e["date_hint"]) - D0).days
     c = cat(e)
