@@ -150,44 +150,44 @@
   "hf_db": -53.0
  },
  "102": {
-  "file": "File:Haydn - String Quartet, Op. 64 No. 5 in D major 'The Lark' - I. Allegro moderato (Musopen String Quartet).flac",
+  "file": "File:Tournament Galop - Rampart Winds - United States Air Force Academy Band.mp3",
   "license": "Public domain",
-  "artist": "Joseph Haydn",
-  "mean_db": -18.4,
-  "title": "Haydn, 'Lark' Quartet, Op. 64 No. 5, first movement",
-  "performer": "Haydn, 'Lark' Quartet, Op. 64 No. 5, first movement, performed by the Musopen String Quartet",
-  "flatness": 0.0167,
-  "hf_db": -46.7
+  "artist": "Composition: Louis Moreau Gottschalk; Transcription: Sarah Balian; Performance: United States Air Force Academy Band, Ra",
+  "mean_db": -18.5,
+  "title": "Gottschalk, Tournament Galop",
+  "performer": "Gottschalk, Tournament Galop, played by the US Air Force Academy Band",
+  "flatness": 0.0244,
+  "hf_db": -46.9
  },
  "106": {
-  "file": "File:Claude Debussy, Images - 01 Reflets dans l'eau (Marcelle Meyer, 1957).flac",
-  "license": "Public domain",
-  "artist": "Claude Debussy",
-  "mean_db": -20.8,
-  "title": "Debussy, Reflets dans l'eau",
-  "performer": "Debussy, Reflets dans l'eau, played by Marcelle Meyer",
-  "flatness": 0.0382,
-  "hf_db": -59.3
- },
- "110": {
-  "file": "File:Ludwig van Beethoven - Concerto for Piano and Orchestra no. 4 in G major - 2. Andante con moto (Wilhelm Kempff, Ferdinand Leitner, Berliner Philharmoniker, 1962).flac",
+  "file": "File:Ludwig van Beethoven - Concerto for Piano and Orchestra no. 4 in G major - 1. Allegro moderato (Wilhelm Kempff, Ferdinand Leitner, Berliner Philharmoniker, 1962).flac",
   "license": "Public domain",
   "artist": "Ludwig van Beethoven",
-  "mean_db": -18.5,
-  "title": "Beethoven, Piano Concerto No. 4, Andante",
-  "performer": "Beethoven, Piano Concerto No. 4, Andante, recording by Ludwig van Beethoven",
-  "flatness": 0.0358,
-  "hf_db": -51.4
+  "mean_db": -17.5,
+  "title": "Beethoven, Piano Concerto No. 4, first movement",
+  "performer": "Beethoven, Piano Concerto No. 4, first movement, recording by Ludwig van Beethoven",
+  "flatness": 0.0273,
+  "hf_db": -52.0
+ },
+ "110": {
+  "file": "File:Beethoven - Bagatelle Op-33 No-4 (Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Beethoven",
+  "mean_db": -19.5,
+  "title": "Beethoven, Bagatelle, Op. 33 No. 4",
+  "performer": "Beethoven, Bagatelle, Op. 33 No. 4, played by eldüendesüarez",
+  "flatness": 0.0113,
+  "hf_db": -49.0
  },
  "118": {
-  "file": "File:Mischa Elman - Nocturne in E flat major, Op 9 No 2.mp3",
+  "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 29 Prelude No. 15 in G major, BWV 860.flac",
   "license": "Public domain",
-  "artist": "",
-  "mean_db": -21.9,
-  "title": "Chopin, Nocturne Op. 9 No. 2 (violin arrangement)",
-  "performer": "Chopin, Nocturne Op. 9 No. 2 (violin arrangement), played by Mischa Elman",
-  "flatness": 0.0351,
-  "hf_db": -47.5
+  "artist": "Johann Sebastian Bach",
+  "mean_db": -19.6,
+  "title": "J. S. Bach, Prelude No. 15 in G major, BWV 860",
+  "performer": "J. S. Bach, Prelude No. 15 in G major, BWV 860, played by Kimiko Ishizaka",
+  "flatness": 0.0122,
+  "hf_db": -54.8
  },
  "122": {
   "file": "File:Mercury, the Winged Messenger - Concert Band - United States Air Force Band.mp3",
@@ -560,13 +560,13 @@
   "hf_db": -51.4
  },
  "114": {
-  "file": "File:\"Leola (Two-Step)\" (1905), by Scott Joplin.mp3",
+  "file": "File:The Jogo Blues by W.C. Handy (1913).mp3",
   "license": "Public domain",
-  "artist": "",
-  "mean_db": -18.9,
-  "title": "Scott Joplin, Leola (1905)",
-  "performer": "Scott Joplin, Leola (1905), recording via Wikimedia Commons",
-  "flatness": 0.0084,
-  "hf_db": -51.0
+  "artist": "W.C. Handy",
+  "mean_db": -19.8,
+  "title": "Handy, The Jogo Blues",
+  "performer": "Handy, The Jogo Blues, 1913 recording",
+  "flatness": 0.0087,
+  "hf_db": -52.0
  }
 }
