@@ -170,44 +170,44 @@
   "hf_db": -53.9
  },
  "101": {
-  "file": "File:Paganini - Caprice in A minor, Op. 1, No. 24 (Menuhin, Baller).flac",
+  "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 01 Prelude No. 1 in C major, BWV 846.flac",
   "license": "Public domain",
-  "artist": "Concert Films Corporation/Paul Gordon",
-  "mean_db": -19.6,
-  "title": "Paganini, Caprice No. 24",
-  "performer": "Paganini, Caprice No. 24, played by Yehudi Menuhin",
-  "flatness": 0.0477,
-  "hf_db": -47.0
+  "artist": "Johann Sebastian Bach",
+  "mean_db": -18.5,
+  "title": "Bach, Prelude in C major, BWV 846",
+  "performer": "Bach, Prelude in C major, BWV 846, played by Kimiko Ishizaka",
+  "flatness": 0.0159,
+  "hf_db": -58.7
  },
  "109": {
-  "file": "File:Mozart, Wolfgang Amadeus — Piano Sonata No. 10 in C major, K. 330 — 1st movement — Bui-Nguyen Trieu-Tuong — MusOpen Project.mp3",
-  "license": "CC BY-SA 3.0",
-  "artist": "Wolfgang Amadeus Mozart",
-  "mean_db": -20.0,
-  "title": "Mozart, Piano Sonata in C, K. 330, first movement",
-  "performer": "Mozart, Piano Sonata in C, K. 330, first movement, recording by Wolfgang Amadeus Mozart",
-  "flatness": 0.0097,
-  "hf_db": -53.5
+  "file": "File:Domenico Scarlatti - Sonates Kk. 263 & 264 (Ralph Kirkpatrick, 1954).flac",
+  "license": "Public domain",
+  "artist": "Domenico Scarlatti",
+  "mean_db": -18.3,
+  "title": "Scarlatti, Sonata in E minor, K. 263",
+  "performer": "Scarlatti, Sonata in E minor, K. 263, played by Ralph Kirkpatrick on harpsichord",
+  "flatness": 0.0311,
+  "hf_db": -47.6
  },
  "113": {
-  "file": "File:Bach, JS - Italian Concerto Mvt-2 (Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Bach, JS",
-  "mean_db": -18.7,
-  "title": "J. S. Bach, Italian Concerto, Andante",
-  "performer": "J. S. Bach, Italian Concerto, Andante, played by eldüendesüarez",
-  "flatness": 0.012,
-  "hf_db": -56.5
+  "file": "File:Domenico Scarlatti - Sonate en sol majeur Kk.455 (Horowitz, 1947).flac",
+  "license": "Public domain",
+  "artist": "Domenico Scarlatti",
+  "mean_db": -18.0,
+  "title": "Scarlatti, Sonata in G major, K. 455",
+  "performer": "Scarlatti, Sonata in G major, K. 455, played by Vladimir Horowitz",
+  "flatness": 0.0266,
+  "hf_db": -53.1
  },
  "117": {
-  "file": "File:Albeniz I - Tango. (Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Albeniz I",
-  "mean_db": -18.1,
-  "title": "Albéniz, España Op. 165 No. 2, Tango",
-  "performer": "Albéniz, España Op. 165 No. 2, Tango, played by eldüendesüarez",
-  "flatness": 0.0102,
-  "hf_db": -50.8
+  "file": "File:Dufay mon chier amy.wav",
+  "license": "Public domain",
+  "artist": "Guillaume Dufay (1397-1474)",
+  "mean_db": -19.1,
+  "title": "Dufay, Mon chier amy",
+  "performer": "Dufay, Mon chier amy",
+  "flatness": 0.0277,
+  "hf_db": -51.9
  },
  "121": {
   "file": "File:\"Quando le sere al placido\" (Ferruccio Giannini).wav",
@@ -520,14 +520,14 @@
   "hf_db": -58.1
  },
  "105": {
-  "file": "File:Brahms - Intermezzo in B-flat Op-117 No-2 (Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Brahms",
-  "mean_db": -19.9,
-  "title": "Brahms, Intermezzo in B-flat, Op. 117 No. 2",
-  "performer": "Brahms, Intermezzo in B-flat, Op. 117 No. 2, played by eldüendesüarez",
-  "flatness": 0.0104,
-  "hf_db": -53.2
+  "file": "File:Do you Shakuhachi (Antti Luode).mp3",
+  "license": "CC BY 3.0",
+  "artist": "Antti Luode",
+  "mean_db": -17.8,
+  "title": "Do you Shakuhachi",
+  "performer": "Do you Shakuhachi, by Antti Luode",
+  "flatness": 0.0339,
+  "hf_db": -50.6
  },
  "173": {
   "file": "File:Jean-Philippe Rameau - Les Tourbillons (Marcelle Meyer, 1953).flac",
