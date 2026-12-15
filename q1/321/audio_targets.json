@@ -1,147 +1,71 @@
 {
- "purcell-orpheus-britannicus": [
-  "Purcell Dido",
-  "Purcell Abdelazer",
-  "Purcell song"
- ],
- "saint-saens-carnival-autograph": [
-  "Le Cygne",
-  "Saint-Saëns Swan cello",
-  "Carnaval des animaux"
- ],
- "zoffany-sharp-family-barge": [
-  "Water Music",
-  "Handel Water Music",
-  "Händel"
+ "tibetan-rnga-temple-drum": [
+  "Tibetan monastery music",
+  "Tibetan ritual music",
+  "cham dance Tibet",
+  "dungchen",
+  "Tibetan monks"
  ],
  "burmese-saung-gauk-ramayana": [
-  "Burma",
-  "Myanmar",
-  "Burmese"
- ],
- "jacquet-de-la-guerre-dedication": [
-  "Jacquet",
-  "MMG7 cembalo",
-  "harpsichord suite"
- ],
- "anguissola-self-portrait-clavichord": [
-  "MMG7 cembalo",
-  "MMG7 klavikord",
-  "Renaissance dance"
- ],
- "liszt-liebestraum-2-copy": [
-  "Liebestraum",
-  "Liszt Consolation",
-  "Liszt"
- ],
- "grouwels-mother-and-child-virginal": [
-  "MMG7 virginal",
-  "William Byrd",
-  "Giles Farnaby"
- ],
- "schubert-an-die-musik": [
-  "Schubert Lied",
-  "Schubert song",
-  "Ständchen Schubert"
- ],
- "untermyer-rebecchino-1420": [
-  "MMG7 medeltid",
-  "medieval dance",
-  "MMG7 fidel"
- ],
- "nigout-jenzat-hurdy-gurdy": [
-  "vevlira",
-  "MMG7 vevlira",
-  "Drehleier"
- ],
- "llibre-vermell-stella-splendens": [
-  "Montserrat",
-  "Cantigas de Santa Maria",
-  "MMG7 medeltida"
- ],
- "holmes-ode-triomphale-autograph": [
-  "Holmès",
-  "Chaminade",
-  "Cécile Chaminade"
- ],
- "vinaccia-mandolin-1781": [
-  "MMG7 mandolin",
-  "mandolino",
-  "Neapolitan song"
- ],
- "martin-new-york-guitar-1838": [
-  "Michael Laucke",
-  "MMG7 gitarr",
-  "Sor guitar"
- ],
- "mendelssohn-lied-ohne-worte-duet": [
-  "Mendelssohn Song without Words",
-  "Mendelssohn Lied",
-  "Mendelssohn piano"
- ],
- "peacock-taus-mayuri": [
-  "Hindustani",
-  "raag",
-  "sarod"
- ],
- "kuriyama-suzu-1699": [
-  "gagaku",
-  "Japanese court music",
-  "Japanese folk music"
- ],
- "tibetan-rnga-temple-drum": [
-  "Tibetan monastery",
-  "Tibetan Buddhist",
-  "Tibetan horn"
- ],
- "harris-after-the-ball-cover": [
-  "After the Ball waltz",
-  "1890s waltz",
-  "Charles Harris"
- ],
- "leyster-serenade-star": [
-  "MMG7 luta",
-  "lute",
-  "Laute"
- ],
- "adolphe-sax-alto-1855": [
-  "saxophone quartet",
-  "saxophone Air Force",
-  "saxophone"
- ],
- "met-serinette": [
-  "bird organ",
-  "barrel organ",
-  "street organ"
+  "Burmese harp",
+  "saung gauk",
+  "Myanmar traditional music",
+  "hsaing waing",
+  "Burmese music"
  ],
  "met-serpent": [
-  "MMG7 serpent",
-  "serpent bass",
-  "Musikverket"
+  "serpent (instrument)",
+  "west gallery music",
+  "Mozart serpent",
+  "ophicleide",
+  "church band hymn 1800"
  ],
- "watteau-mezzetin-serenade": [
-  "MMG7 gitarr",
-  "baroque guitar",
-  "Robert de Visée"
+ "baudouin-painted-serpent": [
+  "serpent horn",
+  "bass horn music",
+  "Haydn military band",
+  "Harmoniemusik",
+  "Beethoven march wind band"
  ],
- "lautrec-bruant-poster": [
-  "Bruant",
-  "chanson française 1900",
-  "Montmartre"
+ "untermyer-rebecchino-1420": [
+  "rebec",
+  "vielle medieval",
+  "estampie",
+  "saltarello",
+  "Trecento"
  ],
- "richards-welsh-triple-harp": [
-  "telyn",
-  "MMG7 harpa",
-  "Welsh"
+ "urbino-virginal-1540": [
+  "Renaissance keyboard",
+  "Cabezón",
+  "Frescobaldi toccata",
+  "Andrea Gabrieli",
+  "Italian harpsichord 16th century"
+ ],
+ "leyster-serenade-star": [
+  "Dutch Renaissance lute",
+  "Valerius Nederlandtsche Gedenck-clanck",
+  "Sweelinck",
+  "Constantijn Huygens",
+  "lute 17th century"
+ ],
+ "la-tour-hurdy-gurdy-fly": [
+  "vielle à roue",
+  "hurdy-gurdy music",
+  "Chédeville",
+  "musette baroque",
+  "Boismortier"
  ],
  "strozzi-diporti-di-euterpe": [
-  "Strozzi",
-  "Monteverdi",
-  "Italian baroque song"
+  "Barbara Strozzi",
+  "Monteverdi Lamento",
+  "Caccini Amarilli",
+  "Italian baroque song",
+  "Cavalli"
  ],
- "vermeer-guitar-player-ransom": [
-  "Laucke",
-  "MMG7",
-  "Statens musikverk"
+ "purcell-orpheus-britannicus": [
+  "Music for a While",
+  "Purcell Music for a While",
+  "Dido's Lament",
+  "Purcell When I am laid"
  ]
 }

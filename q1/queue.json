@@ -2969,7 +2969,12 @@
   "key_file": "c149-grouwels-mother-and-child-virginal",
   "video": "reels/c149-grouwels-mother-and-child-virginal.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Orgeln i fest och glädje II - SMV - MMG7 0052.wav",
+   "start": 30,
+   "title": "Branle de S. Nicolas (early 1600s), from \"Orgeln i fest och glädje II\"",
+   "performer": "Statens musikverk, Sweden (public domain)"
+  },
   "head": "A mother and child virginal, Middelburg, 1600.",
   "sub": "The big virginal holds a smaller octave virginal that can be taken out, the child. Lodewijck Grouwels made the pair in the Dutch town of Middelburg.",
   "credit": "Lodewijck Grouwels, Double Virginal, 1600 · The Metropolitan Museum of Art · CC0",
@@ -3015,7 +3020,12 @@
   "key_file": "c151-urbino-virginal-1540",
   "video": "reels/c151-urbino-virginal-1540.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+   "start": 30,
+   "title": "Mudarra, Si me llaman a mi (1546)",
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)"
+  },
   "head": "Ordered for the Duchess of Urbino in 1540.",
   "sub": "An inscription inside says this Venetian virginal cost 250 Roman scudi. Nearly five centuries on, it can still be played.",
   "credit": "Virginal, Venice, 1540 · The Metropolitan Museum of Art · CC0",
@@ -3416,11 +3426,10 @@
   "video": "reels/c167-sellas-venetian-guitar.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+   "file": "File:Fancies for viols II - SMV - MMG7 0039.wav",
    "start": 30,
-   "title": "Mudarra, Si me llaman a mí",
-   "performer": "Mudarra, Si me llaman a mí (1546), Studio der frühen Musik (Statens musikverk, public domain)",
-   "max_hf": -40
+   "title": "Fantasia for viols, 17th-century England",
+   "performer": "Statens musikverk, Sweden (public domain)"
   },
   "head": "A guitar from Venice, when Venice made the best.",
   "sub": "Matteo Sellas, born in Füssen and working in Venice, built this guitar around 1630 to 1650, with scalloped snakewood ribs and engraved bone plaques.",
@@ -3570,7 +3579,12 @@
   "key_file": "c173-untermyer-rebecchino-1420",
   "video": "reels/c173-untermyer-rebecchino-1420.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Studio des frühen Musik I - SMV - MMG7 0023.wav",
+   "start": 30,
+   "title": "Medieval chanson, 13th to 14th century",
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)"
+  },
   "head": "Carved around 1420, with a tiny musician on top.",
   "sub": "On the back of this boxwood instrument, Cupid hovers over a falconer and a maiden. The pegbox ends in a woman playing her own small four-string instrument.",
   "credit": "Italian, Rebecchino, c. 1420 · The Metropolitan Museum of Art · CC0",
@@ -3772,7 +3786,12 @@
   "key_file": "c181-nigout-jenzat-hurdy-gurdy",
   "video": "reels/c181-nigout-jenzat-hurdy-gurdy.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Polska - SMV - MMF7 0692 06.wav",
+   "start": 30,
+   "title": "Swedish polska on nyckelharpa, a keyed cousin of the hurdy-gurdy",
+   "performer": "Recorded for Jan Ling, Statens musikverk (CC0)"
+  },
   "head": "You play this one by turning a crank.",
   "sub": "In a hurdy-gurdy a rosined wheel bows the strings, keys press the melody, drone strings hum below, and a buzzing bridge called the chien adds rhythm.",
   "credit": "Gilbert Nigout, Hurdy-Gurdy, c. 1879 · The Metropolitan Museum of Art · CC0",
@@ -3896,7 +3915,12 @@
   "key_file": "c186-llibre-vermell-stella-splendens",
   "video": "reels/c186-llibre-vermell-stella-splendens.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Fundación Joaquín Díaz - ATO 00722 04 - Cantigas de Santa María.ogg",
+   "start": 0,
+   "title": "Cantigas de Santa María (13th century)",
+   "performer": "Fundación Joaquín Díaz (CC BY-SA 3.0)"
+  },
   "head": "Songs for pilgrims who danced through the night.",
   "sub": "The Llibre Vermell of Montserrat, copied around 1399, gave pilgrims chaste and pious songs for their night watch at the church.",
   "credit": "Anonymous, Stella splendens, Llibre Vermell de Montserrat, fol. 22r, c. 1399 · Abbey of Montserrat · Public domain",
@@ -4019,7 +4043,12 @@
   "key_file": "c191-vinaccia-mandolin-1781",
   "video": "reels/c191-vinaccia-mandolin-1781.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Tarantella - Air Force Strings - United States Air Force Band.mp3",
+   "start": 0,
+   "title": "Tarantella (traditional Neapolitan dance)",
+   "performer": "U.S. Air Force Strings (public domain)"
+  },
   "head": "A Naples mandolin dressed in tortoiseshell and pearl.",
   "sub": "Antonio Vinaccia built it in 1781: eight strings in four pairs, tuned like a violin, over a bowl of 23 tortoiseshell ribs.",
   "credit": "Antonius Vinaccia, Mandolin, 1781 · The Metropolitan Museum of Art · CC0",
@@ -4222,7 +4251,12 @@
   "key_file": "c199-martin-new-york-guitar-1838",
   "video": "reels/c199-martin-new-york-guitar-1838.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
+   "start": 0,
+   "title": "Satie, Gymnopédie No. 1, on guitar",
+   "performer": "Michael Laucke (public domain)"
+  },
   "head": "Before Nazareth, C. F. Martin made guitars in New York.",
   "sub": "Martin trained in Vienna under Johann Stauffer. This guitar, made in New York around 1838, keeps Stauffer's scroll-shaped headstock and metal tuners.",
   "credit": "Christian Frederick Martin, Guitar, c. 1838 · The Metropolitan Museum of Art · CC0",
@@ -4471,7 +4505,12 @@
   "key_file": "c209-peacock-taus-mayuri",
   "video": "reels/c209-peacock-taus-mayuri.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Sami-ninne-Sri ragam-Ramakrishnamurthy.wav",
+   "start": 0,
+   "title": "Saami Ninne, raga Sri",
+   "performer": "Ramakrishnan Murthy, CompMusic (CC BY 3.0)"
+  },
   "head": "A bowed instrument shaped like a peacock.",
   "sub": "The taūs has four played strings and fifteen more underneath that ring in sympathy. It was a favorite at 19th-century Indian courts.",
   "credit": "Indian maker, Taūs (mayuri), 19th century · The Metropolitan Museum of Art · CC0",
@@ -4796,26 +4835,30 @@
   "dark": true,
   "date": "2027-02-07",
   "time": "19:00",
-  "key": "vivaldi-credo-rv591",
+  "key": "handel-giulio-cesare-vadoro",
   "kind": "score",
-  "group": "S321",
-  "date_hint": null,
-  "off": null,
-  "key_file": "c222-vivaldi-credo-rv591",
-  "video": "reels/c222-vivaldi-credo-rv591.mp4",
+  "group": "S1",
+  "date_hint": "2027-02-20",
+  "off": 0,
+  "key_file": "c222-handel-giulio-cesare-vadoro",
+  "video": "reels/c222-handel-giulio-cesare-vadoro.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - Philip Milman - Lud and Schlatts Musical Emporium.wav",
+   "file": "File:Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 18 Variatio 17 a 2 Clav.mp3",
    "start": 0,
-   "title": "Vivaldi, Winter",
-   "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)",
-   "max_hf": -40
+   "title": "J. S. Bach, Goldberg Variations: Variation 17",
+   "performer": "J. S. Bach, Goldberg Variations: Variation 17, played by Kimiko Ishizaka",
+   "max_hf": -45
   },
-  "head": "Vivaldi's Credo, saved in the Turin manuscripts.",
-  "sub": "His Credo in E minor, RV 591, is the only choral setting of the Creed by Vivaldi that survives. The manuscript is in Turin.",
-  "credit": "Antonio Vivaldi, Credo in E minor, RV 591, manuscript, page not identified, date unknown · Biblioteca Nazionale Universitaria, Turin · Public domain",
-  "caption": "In 1926 researchers found fourteen bound volumes of Vivaldi's music in a monastery in Piedmont. With money from Turin businessmen Roberto Foa and Filippo Giordano, they and other rediscovered manuscripts went to the Turin National University Library. The Credo opens with a motif close to his famous Gloria and closes with a fugue.\n\nImage: Antonio Vivaldi, Credo in E minor, RV 591, manuscript, page not identified, date unknown. Biblioteca Nazionale Universitaria, Turin. Public domain.\n\n#vivaldi #credo #manuscript #musichistory #choralmusic",
-  "title": "Vivaldi's Credo, saved in the Turin manuscripts"
+  "head": "Cleopatra's seduction aria, in Handel's hand.",
+  "sub": "In 'V'adoro, pupille' from Giulio Cesare, Cleopatra sings to Caesar while a band of Muses plays on stage, with harp, viola da gamba and theorbo.",
+  "credit": "George Frideric Handel, Giulio Cesare, HWV 17, 'V'adoro, pupille', autograph, 1723 · British Library (R.M.20.c.4) · Public domain",
+  "crop": [
+   985,
+   0,
+   1840,
+   761
+  ]
  },
  {
   "n": 223,
@@ -4831,7 +4874,13 @@
   "key_file": "c223-kuriyama-suzu-1699",
   "video": "reels/c223-kuriyama-suzu-1699.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:伊丹の秋洗い唄.wav",
+   "start": 0,
+   "title": "Itami Aki Arai Uta, a traditional sake brewers' song",
+   "performer": "Hiroshi Minato, Mahito Yabuta, shakuhachi Inoue Yuizan (CC BY-SA 4.0)",
+   "max_hf": -40
+  },
   "head": "Twelve bells on a stick, shaken in a Shinto dance.",
   "sub": "A hidden inscription says a priestess named Kuriyama Kamiko used this bell-tree at a shrine in Nara Prefecture in 1699.",
   "credit": "Japanese maker, Suzu, 17th century · The Metropolitan Museum of Art · CC0",
@@ -5125,7 +5174,12 @@
   "key_file": "c235-met-serinette",
   "video": "reels/c235-met-serinette.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Música de organillero de la Ciudad de México, noviembre 2020.mp3",
+   "start": 0,
+   "title": "Barrel organ in Mexico City, 2020",
+   "performer": "Recorded by Juan Carlos Fonseca Mata (CC BY-SA 4.0)"
+  },
   "head": "A tiny organ for teaching canaries to sing.",
   "sub": "Turn the crank and this serinette pumps its bellows and plays one of eight tunes on ten small pipes. Its name comes from serin, French for canary.",
   "credit": "France (Mirecourt), Serinette, early 19th century, 44.127 · The Metropolitan Museum of Art, New York · CC0",
@@ -5663,7 +5717,12 @@
   "key_file": "c257-richards-welsh-triple-harp",
   "video": "reels/c257-richards-welsh-triple-harp.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Sain Tramwywn Hedd a Robin Llanrwst 2016.webmsd.webm",
+   "start": 30,
+   "title": "Tramwywn ar Gyflym Adennydd, a Plygain carol sung in Llanrwst, 2016",
+   "performer": "Hedd ap Emlyn and Robin Llwyd ab Owain (CC BY-SA 4.0)"
+  },
   "head": "Three rows of strings on one harp.",
   "sub": "The two outer rows are tuned alike to a diatonic scale. The middle row holds the sharps and flats. John Richards made this one in Wales around 1750.",
   "credit": "John Richards, Welsh Triple Harp, c. 1750 · The Metropolitan Museum of Art · CC0",
@@ -5726,30 +5785,26 @@
   "dark": true,
   "date": "2027-02-20",
   "time": "12:30",
-  "key": "handel-giulio-cesare-vadoro",
+  "key": "vivaldi-credo-rv591",
   "kind": "score",
-  "group": "S1",
-  "date_hint": "2027-02-20",
-  "off": 0,
-  "key_file": "c260-handel-giulio-cesare-vadoro",
-  "video": "reels/c260-handel-giulio-cesare-vadoro.mp4",
+  "group": "S321",
+  "date_hint": null,
+  "off": null,
+  "key_file": "c260-vivaldi-credo-rv591",
+  "video": "reels/c260-vivaldi-credo-rv591.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 18 Variatio 17 a 2 Clav.mp3",
+   "file": "File:Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - Philip Milman - Lud and Schlatts Musical Emporium.wav",
    "start": 0,
-   "title": "J. S. Bach, Goldberg Variations: Variation 17",
-   "performer": "J. S. Bach, Goldberg Variations: Variation 17, played by Kimiko Ishizaka",
-   "max_hf": -45
+   "title": "Vivaldi, Winter",
+   "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)",
+   "max_hf": -40
   },
-  "head": "Cleopatra's seduction aria, in Handel's hand.",
-  "sub": "In 'V'adoro, pupille' from Giulio Cesare, Cleopatra sings to Caesar while a band of Muses plays on stage, with harp, viola da gamba and theorbo.",
-  "credit": "George Frideric Handel, Giulio Cesare, HWV 17, 'V'adoro, pupille', autograph, 1723 · British Library (R.M.20.c.4) · Public domain",
-  "crop": [
-   985,
-   0,
-   1840,
-   761
-  ]
+  "head": "Vivaldi's Credo, saved in the Turin manuscripts.",
+  "sub": "His Credo in E minor, RV 591, is the only choral setting of the Creed by Vivaldi that survives. The manuscript is in Turin.",
+  "credit": "Antonio Vivaldi, Credo in E minor, RV 591, manuscript, page not identified, date unknown · Biblioteca Nazionale Universitaria, Turin · Public domain",
+  "caption": "In 1926 researchers found fourteen bound volumes of Vivaldi's music in a monastery in Piedmont. With money from Turin businessmen Roberto Foa and Filippo Giordano, they and other rediscovered manuscripts went to the Turin National University Library. The Credo opens with a motif close to his famous Gloria and closes with a fugue.\n\nImage: Antonio Vivaldi, Credo in E minor, RV 591, manuscript, page not identified, date unknown. Biblioteca Nazionale Universitaria, Turin. Public domain.\n\n#vivaldi #credo #manuscript #musichistory #choralmusic",
+  "title": "Vivaldi's Credo, saved in the Turin manuscripts"
  },
  {
   "n": 261,

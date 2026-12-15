@@ -66,6 +66,9 @@ for (d, s, c) in slots:
     out.append(dict(e))
     n += 1
 for e in later: out.append(dict(e))
+for a, b in P.get("swap", []):
+    ia = next(i for i, e in enumerate(out) if e["key"] == a); ib = next(i for i, e in enumerate(out) if e["key"] == b)
+    out[ia], out[ib] = out[ib], out[ia]
 for k, e in enumerate(out[len(keep):]):
     n = N0 + k; d = k // 3
     e.update(n=n, no=n, dark=(n % 2 == 0), date=(D0 + dt.timedelta(d)).isoformat(), time=["08:00", "12:30", "19:00"][k % 3],

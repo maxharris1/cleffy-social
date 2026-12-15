@@ -1832,11 +1832,10 @@
    "performer": "Marais, Pièces de viole, Book 3, Suite No. 4, from Harmonia artificiosa II (Statens musikverk, public domain)"
   },
   "sellas-venetian-guitar": {
-   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+   "file": "File:Fancies for viols II - SMV - MMG7 0039.wav",
    "start": 30,
-   "title": "Mudarra, Si me llaman a mí",
-   "performer": "Mudarra, Si me llaman a mí (1546), Studio der frühen Musik (Statens musikverk, public domain)",
-   "max_hf": -40
+   "title": "Fantasia for viols, 17th-century England",
+   "performer": "Statens musikverk, Sweden (public domain)"
   },
   "orazio-gentileschi-lute-player": {
    "file": "File:Dikt och ton i drottning Elisabeths England I - SMV - MMG7 0049.wav",
@@ -1956,6 +1955,73 @@
    "start": 0,
    "title": "Mozart, Piano Concerto No. 22",
    "performer": "Mozart, Piano Concerto No. 22, opening"
+  },
+  "grouwels-mother-and-child-virginal": {
+   "file": "File:Orgeln i fest och glädje II - SMV - MMG7 0052.wav",
+   "start": 30,
+   "title": "Branle de S. Nicolas (early 1600s), from \"Orgeln i fest och glädje II\"",
+   "performer": "Statens musikverk, Sweden (public domain)"
+  },
+  "urbino-virginal-1540": {
+   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+   "start": 30,
+   "title": "Mudarra, Si me llaman a mi (1546)",
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)"
+  },
+  "untermyer-rebecchino-1420": {
+   "file": "File:Studio des frühen Musik I - SMV - MMG7 0023.wav",
+   "start": 30,
+   "title": "Medieval chanson, 13th to 14th century",
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)"
+  },
+  "llibre-vermell-stella-splendens": {
+   "file": "File:Fundación Joaquín Díaz - ATO 00722 04 - Cantigas de Santa María.ogg",
+   "start": 0,
+   "title": "Cantigas de Santa María (13th century)",
+   "performer": "Fundación Joaquín Díaz (CC BY-SA 3.0)"
+  },
+  "nigout-jenzat-hurdy-gurdy": {
+   "file": "File:Polska - SMV - MMF7 0692 06.wav",
+   "start": 30,
+   "title": "Swedish polska on nyckelharpa, a keyed cousin of the hurdy-gurdy",
+   "performer": "Recorded for Jan Ling, Statens musikverk (CC0)"
+  },
+  "vinaccia-mandolin-1781": {
+   "file": "File:Tarantella - Air Force Strings - United States Air Force Band.mp3",
+   "start": 0,
+   "title": "Tarantella (traditional Neapolitan dance)",
+   "performer": "U.S. Air Force Strings (public domain)"
+  },
+  "martin-new-york-guitar-1838": {
+   "file": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
+   "start": 0,
+   "title": "Satie, Gymnopédie No. 1, on guitar",
+   "performer": "Michael Laucke (public domain)"
+  },
+  "peacock-taus-mayuri": {
+   "file": "File:Sami-ninne-Sri ragam-Ramakrishnamurthy.wav",
+   "start": 0,
+   "title": "Saami Ninne, raga Sri",
+   "performer": "Ramakrishnan Murthy, CompMusic (CC BY 3.0)"
+  },
+  "kuriyama-suzu-1699": {
+   "file": "File:伊丹の秋洗い唄.wav",
+   "start": 0,
+   "title": "Itami Aki Arai Uta, a traditional sake brewers' song",
+   "performer": "Hiroshi Minato, Mahito Yabuta, shakuhachi Inoue Yuizan (CC BY-SA 4.0)",
+   "max_hf": -40
+  },
+  "met-serinette": {
+   "file": "File:Música de organillero de la Ciudad de México, noviembre 2020.mp3",
+   "start": 0,
+   "title": "Barrel organ in Mexico City, 2020",
+   "performer": "Recorded by Juan Carlos Fonseca Mata (CC BY-SA 4.0)"
+  },
+  "richards-welsh-triple-harp": {
+   "file": "File:Sain Tramwywn Hedd a Robin Llanrwst 2016.webmsd.webm",
+   "start": 30,
+   "title": "Tramwywn ar Gyflym Adennydd, a Plygain carol sung in Llanrwst, 2016",
+   "performer": "Hedd ap Emlyn and Robin Llwyd ab Owain (CC BY-SA 4.0)"
   }
  },
  "date_hint": {
@@ -2024,5 +2090,11 @@
  "n0": 58,
  "d0": "2026-12-15",
  "ndays": 68,
- "fix": {}
+ "fix": {},
+ "swap": [
+  [
+   "vivaldi-credo-rv591",
+   "handel-giulio-cesare-vadoro"
+  ]
+ ]
 }
