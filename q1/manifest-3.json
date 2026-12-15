@@ -190,106 +190,16 @@
   "hf_db": -54.8
  },
  "122": {
-  "file": "File:Mercury, the Winged Messenger - Concert Band - United States Air Force Band.mp3",
+  "file": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - II. Andante cantabile (Musopen String Quartet).flac",
   "license": "Public domain",
-  "artist": "Composition: Gustav Holst; Arrangement: Master Sgt. John Romano; Performance: United States Air Force Band, Concert Band",
-  "mean_db": -18.4,
-  "title": "Holst, The Planets: Mercury",
-  "performer": "Holst, The Planets: Mercury, performed by the U.S. Air Force Band",
-  "flatness": 0.0259,
-  "hf_db": -49.5
+  "artist": "Wolfgang Amadeus Mozart",
+  "mean_db": -18.8,
+  "title": "Mozart, 'Dissonance' Quartet, K. 465, Andante cantabile",
+  "performer": "Mozart, 'Dissonance' Quartet, K. 465, Andante cantabile, performed by the Musopen String Quartet",
+  "flatness": 0.0183,
+  "hf_db": -45.6
  },
  "126": {
-  "file": "File:Chopin - Fantaisie-Impromptu in C-sharp Op-66 (Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Chopin",
-  "mean_db": -17.1,
-  "title": "Chopin, Fantaisie-Impromptu, Op. 66",
-  "performer": "Chopin, Fantaisie-Impromptu, Op. 66, played by eldüendesüarez",
-  "flatness": 0.0065,
-  "hf_db": -49.0
- },
- "130": {
-  "file": "File:Claude Debussy, Images - 03 Mouvement (Marcelle Meyer, 1957).flac",
-  "license": "Public domain",
-  "artist": "Claude Debussy",
-  "mean_db": -17.1,
-  "title": "Debussy, Mouvement",
-  "performer": "Debussy, Mouvement, played by Marcelle Meyer",
-  "flatness": 0.0269,
-  "hf_db": -57.0
- },
- "134": {
-  "file": "File:Brahms - Intermezzo in E-flat Op-117 No-1 (Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Brahms",
-  "mean_db": -19.0,
-  "title": "Brahms, Intermezzo in E-flat, Op. 117 No. 1",
-  "performer": "Brahms, Intermezzo in E-flat, Op. 117 No. 1, played by eldüendesüarez",
-  "flatness": 0.014,
-  "hf_db": -59.0
- },
- "138": {
-  "file": "File:Bach, JS - Prelude (WTC Bk-1 No-7)(Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Bach, JS.",
-  "mean_db": -18.2,
-  "title": "J. S. Bach, Prelude No. 7, Well-Tempered Clavier Book 1",
-  "performer": "J. S. Bach, Prelude No. 7, Well-Tempered Clavier Book 1, played by eldüendesüarez",
-  "flatness": 0.0124,
-  "hf_db": -52.7
- },
- "146": {
-  "file": "File:Pyotr Ilyich Tchaikovsky- Swan Lake- Extract from Act 4.flac",
-  "license": "Public domain",
-  "artist": "Pyotr Ilyich Tchaikovsky; Antal Dorati; London Philharmonic Orchestra",
-  "mean_db": -19.9,
-  "title": "Tchaikovsky, Swan Lake, Act 4",
-  "performer": "Tchaikovsky, Swan Lake, Act 4, recording via Wikimedia Commons",
-  "flatness": 0.0144,
-  "hf_db": -45.9
- },
- "150": {
-  "file": "File:Domenico Scarlatti - Sonates Kk. 263 & 264 (Ralph Kirkpatrick, 1954).flac",
-  "license": "Public domain",
-  "artist": "Domenico Scarlatti",
-  "mean_db": -18.3,
-  "title": "Scarlatti, Sonatas K. 263 and 264",
-  "performer": "Scarlatti, Sonatas K. 263 and 264, played by Ralph Kirkpatrick",
-  "flatness": 0.0311,
-  "hf_db": -47.6
- },
- "158": {
-  "file": "File:Cantique de Jean Racine (Op. 11).webm",
-  "license": "CC0",
-  "artist": "Mentxuwiki",
-  "mean_db": -18.5,
-  "title": "Fauré, Cantique de Jean Racine, Op. 11",
-  "performer": "Fauré, Cantique de Jean Racine, Op. 11, recording by Mentxuwiki",
-  "flatness": 0.0323,
-  "hf_db": -57.1
- },
- "162": {
-  "file": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
-  "license": "Public domain",
-  "artist": "Mlaucke",
-  "mean_db": -18.0,
-  "title": "Satie, Gymnopédie No. 1",
-  "performer": "Satie, Gymnopédie No. 1, played by Michael Laucke",
-  "flatness": 0.0364,
-  "hf_db": -46.2
- },
- "166": {
-  "file": "File:Chopin - Mazurka No. 18 in C minor, Op. 30 No. 1 (Edward Neeman).flac",
-  "license": "Public domain",
-  "artist": "Frédéric Chopin",
-  "mean_db": -17.7,
-  "title": "Chopin, Mazurka in C minor, Op. 30 No. 1",
-  "performer": "Chopin, Mazurka in C minor, Op. 30 No. 1, played by Edward Neeman",
-  "flatness": 0.0084,
-  "hf_db": -56.9
- },
- "170": {
   "file": "File:Erik Satie, Désespoir agréable, 1908.wav",
   "license": "CC BY-SA 4.0",
   "artist": "AugusteBlanqui",
@@ -298,6 +208,96 @@
   "performer": "Satie, Désespoir agréable, recording by AugusteBlanqui",
   "flatness": 0.0064,
   "hf_db": -56.6
+ },
+ "130": {
+  "file": "File:Caprice on Danish and Russian Airs, Op.79 (Saint-Saëns, Camille).mp3",
+  "license": "CC BY-SA 3.0",
+  "artist": "Score: Saint-Saëns, Camille Recording: Pandora Records/Al Goldstein Archive",
+  "mean_db": -18.9,
+  "title": "Saint-Saëns, Caprice on Danish and Russian Airs, Op. 79",
+  "performer": "Saint-Saëns, Caprice on Danish and Russian Airs, Op. 79, recording via Wikimedia Commons",
+  "flatness": 0.0318,
+  "hf_db": -45.6
+ },
+ "134": {
+  "file": "File:Claude Debussy, Images - 01 Reflets dans l'eau (Marcelle Meyer, 1957).flac",
+  "license": "Public domain",
+  "artist": "Claude Debussy",
+  "mean_db": -20.8,
+  "title": "Debussy, Reflets dans l'eau",
+  "performer": "Debussy, Reflets dans l'eau, played by Marcelle Meyer, 1957",
+  "flatness": 0.0382,
+  "hf_db": -59.3
+ },
+ "138": {
+  "file": "File:Missa pange lingua josquin.wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Денислав Банев",
+  "mean_db": -20.0,
+  "title": "Josquin des Prez, Missa Pange lingua",
+  "performer": "Josquin des Prez, Missa Pange lingua, recording by Денислав Банев",
+  "flatness": 0.0274,
+  "hf_db": -50.0
+ },
+ "146": {
+  "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 39 Prelude No. 20 in A minor, BWV 865.flac",
+  "license": "Public domain",
+  "artist": "Johann Sebastian Bach",
+  "mean_db": -17.7,
+  "title": "J. S. Bach, Prelude No. 20 in A minor, BWV 865",
+  "performer": "J. S. Bach, Prelude No. 20 in A minor, BWV 865, played by Kimiko Ishizaka",
+  "flatness": 0.0123,
+  "hf_db": -52.8
+ },
+ "150": {
+  "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
+  "license": "Public domain",
+  "artist": "François Couperin, Marcelle Meyer (Paris, Salle Adyar, late 1953 or January 1954)",
+  "mean_db": -17.8,
+  "title": "Couperin, Les barricades mystérieuses",
+  "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer",
+  "flatness": 0.0412,
+  "hf_db": -55.3
+ },
+ "158": {
+  "file": "File:Missa Papae Marcelli - III. Credo.flac",
+  "license": "CC0",
+  "artist": "European Archive Music / Giovanni Pierluigi da Palestrina",
+  "mean_db": -19.6,
+  "title": "Palestrina, Missa Papae Marcelli: Credo",
+  "performer": "Palestrina, Missa Papae Marcelli: Credo, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+  "flatness": 0.0444,
+  "hf_db": -49.1
+ },
+ "162": {
+  "file": "File:Jean-Philippe Rameau - La Poule (Marcelle Meyer, 1953).flac",
+  "license": "Public domain",
+  "artist": "Jean-Philippe Rameau",
+  "mean_db": -18.3,
+  "title": "Rameau, La poule",
+  "performer": "Rameau, La poule, played by Marcelle Meyer",
+  "flatness": 0.0361,
+  "hf_db": -53.7
+ },
+ "166": {
+  "file": "File:Beethoven - Moonlight Sonata Op-27 No-2 Mvt-3 (Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Beethoven",
+  "mean_db": -18.4,
+  "title": "Beethoven, Moonlight Sonata, Op. 27 No. 2, finale",
+  "performer": "Beethoven, Moonlight Sonata, Op. 27 No. 2, finale, played by eldüendesüarez",
+  "flatness": 0.0076,
+  "hf_db": -48.2
+ },
+ "170": {
+  "file": "File:Sumer Is Icumen In (13th century English round).ogg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Brandtnight2000",
+  "mean_db": -16.8,
+  "title": "Sumer is icumen in",
+  "performer": "Sumer is icumen in, 13th-century English round, recording by Brandtnight2000 (CC BY-SA 4.0)",
+  "flatness": 0.0367,
+  "hf_db": -47.5
  },
  "174": {
   "file": "File:Jean-Philippe Rameau - Les Tourbillons (Marcelle Meyer, 1953).flac",
@@ -310,24 +310,24 @@
   "hf_db": -54.0
  },
  "178": {
-  "file": "File:Бетховен Людвиг Ван - Соната 8 для ф-но Патетическая в до миноре, Op. 13 - 2. Adagio cantabile.wav",
+  "file": "File:Chopin - Grande valse brillante in E flat major, Op. 18.ogg",
   "license": "CC0",
-  "artist": "Ludwig van Beethoven",
-  "mean_db": -17.1,
-  "title": "Beethoven, 'Pathétique' Sonata, Adagio cantabile",
-  "performer": "Beethoven, 'Pathétique' Sonata, Adagio cantabile, recording by Ludwig van Beethoven",
-  "flatness": 0.0125,
-  "hf_db": -60.2
+  "artist": "Frédéric Chopin",
+  "mean_db": -18.2,
+  "title": "Chopin, Grande valse brillante, Op. 18",
+  "performer": "Chopin, Grande valse brillante in E-flat major, Op. 18",
+  "flatness": 0.0117,
+  "hf_db": -50.5
  },
  "182": {
-  "file": "File:Chopin - Mazurka No. 33 in B major, Op. 56 No. 1 (Xuan He).flac",
-  "license": "Public domain",
-  "artist": "Frédéric Chopin",
-  "mean_db": -18.7,
-  "title": "Chopin, Mazurka in B major, Op. 56 No. 1",
-  "performer": "Chopin, Mazurka in B major, Op. 56 No. 1, played by Xuan He",
-  "flatness": 0.0077,
-  "hf_db": -55.3
+  "file": "File:Schubert's Impromptu no. 2 in A-flat major, D.935 - Chiara Bertoglio.ogg",
+  "license": "CC BY 3.0",
+  "artist": "Chiara Bertoglio",
+  "mean_db": -17.9,
+  "title": "Schubert, Impromptu in A-flat major, D. 935 No. 2",
+  "performer": "Schubert, Impromptu in A-flat major, D. 935 No. 2, played by Chiara Bertoglio (CC BY 3.0)",
+  "flatness": 0.0144,
+  "hf_db": -61.3
  },
  "186": {
   "file": "File:AnandaBhairavi.wav",
@@ -340,134 +340,134 @@
   "hf_db": -49.7
  },
  "190": {
-  "file": "File:Jean-Philippe Rameau - Les Trois mains (Marcelle Meyer, 1953).flac",
-  "license": "Public domain",
-  "artist": "Jean-Philippe Rameau",
-  "mean_db": -18.9,
-  "title": "Rameau, Les trois mains",
-  "performer": "Rameau, Les trois mains, played by Marcelle Meyer",
-  "flatness": 0.026,
-  "hf_db": -53.7
+  "file": "File:Chaminade - Automne (Etude de Concert) Op-35 No-2 (Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Chaminade",
+  "mean_db": -19.5,
+  "title": "Chaminade, Automne, Op. 35 No. 2",
+  "performer": "Chaminade, Automne, Op. 35 No. 2, played by eldüendesüarez",
+  "flatness": 0.0064,
+  "hf_db": -56.6
  },
  "194": {
-  "file": "File:Debussy Gymnopedie 1, arrangement of Satie’s Gymnopedie 3.wav",
+  "file": "File:Claude Debussy - Préludes (Livre II) - III. La Puerta del vino (Marcelle Meyer, 1956).flac",
   "license": "Public domain",
-  "artist": "Satie arr Debussy",
-  "mean_db": -18.2,
-  "title": "Satie, Gymnopédie (orchestrated by Debussy)",
-  "performer": "Satie, Gymnopédie (orchestrated by Debussy), recording by Satie arr Debussy",
-  "flatness": 0.0221,
-  "hf_db": -45.6
+  "artist": "Claude Debussy",
+  "mean_db": -21.3,
+  "title": "Debussy, La Puerta del vino",
+  "performer": "Debussy, Préludes Book II, La Puerta del vino, played by Marcelle Meyer, 1956",
+  "flatness": 0.0408,
+  "hf_db": -61.7
  },
  "198": {
-  "file": "File:Chopin - Mazurka in A-flat major, B. 85 (Edward Neeman).flac",
-  "license": "Public domain",
-  "artist": "Frédéric Chopin",
-  "mean_db": -17.5,
-  "title": "Chopin, Mazurka in A-flat, B. 85",
-  "performer": "Chopin, Mazurka in A-flat, B. 85, played by Edward Neeman",
-  "flatness": 0.0215,
-  "hf_db": -57.8
+  "file": "File:Beethoven - Bagatelle Op-33 No-1 (Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Beethoven",
+  "mean_db": -18.8,
+  "title": "Beethoven, Bagatelle Op. 33 No. 1",
+  "performer": "Beethoven, Bagatelle Op. 33 No. 1, played by eldüendesüarez (CC BY-SA 4.0)",
+  "flatness": 0.0103,
+  "hf_db": -48.1
  },
  "202": {
-  "file": "File:Claude Debussy - Préludes (Livre II) - I. Brouillards (Marcelle Meyer, 1956).flac",
+  "file": "File:Mozart Piano Concerto 22 first movement opening.wav",
   "license": "Public domain",
-  "artist": "Claude Debussy",
-  "mean_db": -17.5,
-  "title": "Debussy, Brouillards",
-  "performer": "Debussy, Brouillards, played by Marcelle Meyer",
-  "flatness": 0.0362,
-  "hf_db": -58.9
+  "artist": "Mozart",
+  "mean_db": -20.0,
+  "title": "Mozart, Piano Concerto No. 22",
+  "performer": "Mozart, Piano Concerto No. 22, opening",
+  "flatness": 0.0181,
+  "hf_db": -47.4
  },
  "210": {
-  "file": "File:Goin' Home - Concert Band - United States Air Force Band.mp3",
+  "file": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
   "license": "Public domain",
-  "artist": "",
-  "mean_db": -17.8,
-  "title": "Dvořák, Goin' Home (Largo from the 'New World')",
-  "performer": "Dvořák, Goin' Home (Largo from the 'New World'), performed by the U.S. Air Force Band",
-  "flatness": 0.0194,
-  "hf_db": -50.2
+  "artist": "Felix Mendelssohn",
+  "mean_db": -17.3,
+  "title": "Mendelssohn, The Hebrides",
+  "performer": "Mendelssohn, The Hebrides overture, played by the Musopen Symphony",
+  "flatness": 0.0125,
+  "hf_db": -48.3
  },
  "214": {
-  "file": "File:Dvořák - String Quartet No. 12 in F major, Op. 96 'American' - II. Lento (Musopen String Quartet).flac",
+  "file": "File:Haydn Symphony 22 opening.wav",
   "license": "Public domain",
-  "artist": "Antonín Dvořák",
-  "mean_db": -19.5,
-  "title": "Dvořák, 'American' Quartet, Lento",
-  "performer": "Dvořák, 'American' Quartet, Lento, performed by the Musopen String Quartet",
-  "flatness": 0.0166,
-  "hf_db": -45.7
+  "artist": "Haydn",
+  "mean_db": -19.9,
+  "title": "Haydn, Symphony No. 22",
+  "performer": "Haydn, Symphony No. 22, opening",
+  "flatness": 0.0226,
+  "hf_db": -54.4
  },
  "218": {
-  "file": "File:Robert Schumann - Concerto for Piano and Orchestra in A minor, op. 54 - 2. Intermezzo. Andantino grazioso – attacca (Sviatoslav Richter, Witold Rowicki, Warsaw National Philharmonic Orchestra, 1959).flac",
+  "file": "File:Mozart; Piano Concerto No. 26 in D Major, KV 537 \"Coronation\", 2. Larghetto.flac",
   "license": "Public domain",
-  "artist": "Sviatoslav Richter, Witold Rowicki, Warsaw National Philharmonic Orchestra",
-  "mean_db": -18.0,
-  "title": "Schumann, Piano Concerto: Intermezzo",
-  "performer": "Schumann, Piano Concerto: Intermezzo, recording via Wikimedia Commons",
-  "flatness": 0.0424,
-  "hf_db": -52.7
+  "artist": "Wolfgang Amadeus Mozart",
+  "mean_db": -17.2,
+  "title": "Mozart, Piano Concerto No. 26, K. 537, Larghetto",
+  "performer": "Mozart, Piano Concerto No. 26 in D major, K. 537, Larghetto",
+  "flatness": 0.0253,
+  "hf_db": -56.5
  },
  "226": {
-  "file": "File:Träumerei (Kinderszenen, Op 15 No 7) - Robert Schumann.wav",
-  "license": "CC BY-SA 3.0",
-  "artist": "Edigarmonteiro",
-  "mean_db": -18.4,
-  "title": "Schumann, Träumerei, Kinderszenen Op. 15 No. 7",
-  "performer": "Schumann, Träumerei, Kinderszenen Op. 15 No. 7, recording by Edigarmonteiro",
-  "flatness": 0.035,
-  "hf_db": -49.4
+  "file": "File:Missa Papae Marcelli - IV. Sanctus.flac",
+  "license": "CC0",
+  "artist": "European Archive / Giovanni Pierluigi da Palestrina",
+  "mean_db": -17.4,
+  "title": "Palestrina, Missa Papae Marcelli: Sanctus",
+  "performer": "Palestrina, Missa Papae Marcelli: Sanctus, recording by European Archive / Giovanni Pierluigi da Palestrina",
+  "flatness": 0.036,
+  "hf_db": -46.4
  },
  "242": {
-  "file": "File:La mer - I. De l'aube à midi sur la mer - Concert Band - United States Air Force Band.mp3",
+  "file": "File:Claude Debussy - Préludes (Livre II) - VIII. Ondine (Marcelle Meyer, 1956).flac",
   "license": "Public domain",
   "artist": "Claude Debussy",
-  "mean_db": -20.3,
-  "title": "Debussy, La mer: From Dawn to Noon on the Sea",
-  "performer": "Debussy, La mer: From Dawn to Noon on the Sea, performed by the U.S. Air Force Band",
-  "flatness": 0.0226,
-  "hf_db": -49.8
+  "mean_db": -18.4,
+  "title": "Debussy, Ondine",
+  "performer": "Debussy, Ondine, played by Marcelle Meyer",
+  "flatness": 0.0453,
+  "hf_db": -55.4
  },
  "246": {
-  "file": "File:Mendelssohn Vater-unser-Sonate op. 65,6｜Matthias Privler｜Späth-Orgel Allerheiligenkirche München-Schwabing｜2002｜live.mp3",
-  "license": "CC BY-SA 4.0",
-  "artist": "Composition: Felix Mendelssohn Performance and file: Matthias Privler",
-  "mean_db": -19.0,
-  "title": "Mendelssohn, Organ Sonata No. 6",
-  "performer": "Mendelssohn, Organ Sonata No. 6, played by Matthias Privler",
-  "flatness": 0.0148,
-  "hf_db": -61.9
+  "file": "File:Domenico Scarlatti - Sonate en sol majeur Kk.455 (Horowitz, 1947).flac",
+  "license": "Public domain",
+  "artist": "Domenico Scarlatti",
+  "mean_db": -18.0,
+  "title": "Scarlatti, Sonata in G major, K. 455",
+  "performer": "Scarlatti, Sonata in G major, K. 455, played by Vladimir Horowitz",
+  "flatness": 0.0266,
+  "hf_db": -53.1
  },
  "250": {
-  "file": "File:Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 09 Variatio 8 a 2 Clav.mp3",
-  "license": "CC0",
-  "artist": "JS Bach and Kimiko Ishizaka",
-  "mean_db": -19.2,
-  "title": "J. S. Bach, Goldberg Variations: Variation 8",
-  "performer": "J. S. Bach, Goldberg Variations: Variation 8, played by Kimiko Ishizaka",
-  "flatness": 0.0107,
-  "hf_db": -51.7
+  "file": "File:François Couperin - Le tic toc choc ou les maillotins (Marcelle Meyer, 1954).flac",
+  "license": "Public domain",
+  "artist": "François Couperin, Marcelle Meyer (Paris, Salle Adyar, late 1953 or January 1954)",
+  "mean_db": -17.5,
+  "title": "Couperin, Le tic-toc-choc",
+  "performer": "Couperin, Le tic-toc-choc, played by Marcelle Meyer",
+  "flatness": 0.0354,
+  "hf_db": -50.4
  },
  "254": {
-  "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - III. Allegro (Paul Pitman).flac",
+  "file": "File:Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac",
   "license": "Public domain",
-  "artist": "Franz Schubert",
-  "mean_db": -18.4,
-  "title": "Schubert, Sonata in A, D. 664, finale",
-  "performer": "Schubert, Sonata in A, D. 664, finale, played by Paul Pitman",
-  "flatness": 0.01,
-  "hf_db": -53.4
+  "artist": "Edvard Grieg",
+  "mean_db": -17.6,
+  "title": "Grieg, In the Hall of the Mountain King",
+  "performer": "Grieg, Peer Gynt Suite No. 1, In the Hall of the Mountain King, played by the Musopen Symphony",
+  "flatness": 0.0247,
+  "hf_db": -61.8
  },
  "258": {
-  "file": "File:Haydn from C minor Sonata finale 01.wav",
+  "file": "File:Jean-Philippe Rameau - La Poule (Marcelle Meyer, 1953).flac",
   "license": "Public domain",
-  "artist": "Joseph Haydn",
-  "mean_db": -19.4,
-  "title": "Haydn, Sonata in C minor, finale",
-  "performer": "Haydn, Sonata in C minor, finale, recording by Joseph Haydn",
-  "flatness": 0.0084,
-  "hf_db": -54.3
+  "artist": "Jean-Philippe Rameau",
+  "mean_db": -18.3,
+  "title": "Rameau, La poule",
+  "performer": "Rameau, La poule, played by Marcelle Meyer",
+  "flatness": 0.0361,
+  "hf_db": -53.7
  },
  "46": {
   "file": "File:Hector Berlioz - Les Nuits d'été, op.7 - II Le spectre de la rose (Eleanor Steber).flac",
@@ -500,24 +500,24 @@
   "hf_db": -53.5
  },
  "154": {
-  "file": "File:Satie Gymnopedie No 3 performed by Michael Laucke.flac",
+  "file": "File:Landini - Ecco la primavera.ogg",
   "license": "Public domain",
-  "artist": "Mlaucke",
-  "mean_db": -18.5,
-  "title": "Satie, Gymnopédie No. 3",
-  "performer": "Satie, Gymnopédie No. 3, played by Michael Laucke",
-  "flatness": 0.043,
-  "hf_db": -49.1
+  "artist": "Francesco Landini, versão midi de Tetraktys",
+  "mean_db": -18.7,
+  "title": "Landini, Ecco la primavera",
+  "performer": "Landini, Ecco la primavera, from the Squarcialupi Codex",
+  "flatness": 0.0242,
+  "hf_db": -51.0
  },
  "206": {
-  "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 39 Prelude No. 20 in A minor, BWV 865.flac",
+  "file": "File:Satie Gymnopedie No. 3 for piano solo 01.wav",
   "license": "Public domain",
-  "artist": "Johann Sebastian Bach",
+  "artist": "Satie",
   "mean_db": -17.7,
-  "title": "J. S. Bach, Prelude No. 20 in A minor, BWV 865",
-  "performer": "J. S. Bach, Prelude No. 20 in A minor, BWV 865, played by Kimiko Ishizaka",
-  "flatness": 0.0123,
-  "hf_db": -52.8
+  "title": "Satie, Gymnopédie No. 3",
+  "performer": "Satie, Gymnopédie No. 3",
+  "flatness": 0.0075,
+  "hf_db": -58.0
  },
  "222": {
   "file": "File:Satie Gymnopedie No 2 performed by Michael Laucke.flac",
@@ -530,24 +530,24 @@
   "hf_db": -53.5
  },
  "230": {
-  "file": "File:\"Original Rags\", by Scott Joplin (1899).mp3",
+  "file": "File:\"Black Canary Rag\" (1911), by Harry Austin Tierney.mp3",
   "license": "Public domain",
-  "artist": "Scott Joplin.",
-  "mean_db": -19.2,
-  "title": "Scott Joplin, Original Rags (1899)",
-  "performer": "Scott Joplin, Original Rags (1899), recording by Scott Joplin.",
-  "flatness": 0.0079,
-  "hf_db": -49.7
+  "artist": "Harry Austin Tierney",
+  "mean_db": -19.1,
+  "title": "Harry Austin Tierney, Black Canary Rag (1911)",
+  "performer": "Harry Austin Tierney, Black Canary Rag (1911), recording by Harry Austin Tierney",
+  "flatness": 0.0085,
+  "hf_db": -51.5
  },
  "234": {
-  "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - II. Andante (Paul Pitman).flac",
-  "license": "Public domain",
-  "artist": "Franz Schubert",
-  "mean_db": -18.3,
-  "title": "Schubert, Sonata in A, D. 664, Andante",
-  "performer": "Schubert, Sonata in A, D. 664, Andante, played by Paul Pitman",
-  "flatness": 0.0109,
-  "hf_db": -60.3
+  "file": "File:Бетховен Людвиг Ван - Соната 8 для ф-но Патетическая в до миноре, Op. 13 - 2. Adagio cantabile.wav",
+  "license": "CC0",
+  "artist": "Ludwig van Beethoven",
+  "mean_db": -17.1,
+  "title": "Beethoven, 'Pathétique' Sonata, Adagio cantabile",
+  "performer": "Beethoven, 'Pathétique' Sonata, Adagio cantabile, recording by Ludwig van Beethoven",
+  "flatness": 0.0125,
+  "hf_db": -60.2
  },
  "238": {
   "file": "File:Missa Papae Marcelli - V. Agnus Dei I.flac",
@@ -568,5 +568,165 @@
   "performer": "Handy, The Jogo Blues, 1913 recording",
   "flatness": 0.0087,
   "hf_db": -52.0
+ },
+ "262": {
+  "file": "File:Haydn - String Quartet, Op. 64 No. 5 in D major 'The Lark' - I. Allegro moderato (Musopen String Quartet).flac",
+  "license": "Public domain",
+  "artist": "Joseph Haydn",
+  "mean_db": -18.4,
+  "title": "Haydn, 'Lark' Quartet, Op. 64 No. 5, first movement",
+  "performer": "Haydn, 'Lark' Quartet, Op. 64 No. 5, first movement, performed by the Musopen String Quartet",
+  "flatness": 0.0167,
+  "hf_db": -46.7
+ },
+ "266": {
+  "file": "File:Mozart, Wolfgang Amadeus — Piano Sonata No. 10 in C major, K. 330 — 1st movement — Bui-Nguyen Trieu-Tuong — MusOpen Project.mp3",
+  "license": "CC BY-SA 3.0",
+  "artist": "Wolfgang Amadeus Mozart",
+  "mean_db": -20.0,
+  "title": "Mozart, Piano Sonata in C, K. 330, first movement",
+  "performer": "Mozart, Piano Sonata in C, K. 330, first movement, recording by Wolfgang Amadeus Mozart",
+  "flatness": 0.0097,
+  "hf_db": -53.5
+ },
+ "270": {
+  "file": "File:Brahms - Intermezzo in C-sharp Op-117 No-3 (Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Brahms",
+  "mean_db": -18.3,
+  "title": "Brahms, Intermezzo in C-sharp minor, Op. 117 No. 3",
+  "performer": "Brahms, Intermezzo in C-sharp minor, Op. 117 No. 3, played by eldüendesüarez",
+  "flatness": 0.0063,
+  "hf_db": -56.4
+ },
+ "274": {
+  "file": "File:Brahms - Rhapsody in G Op-79 No-2. (Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Brahms",
+  "mean_db": -18.6,
+  "title": "Brahms, Rhapsody in G minor, Op. 79 No. 2",
+  "performer": "Brahms, Rhapsody in G minor, Op. 79 No. 2, played by eldüendesüarez",
+  "flatness": 0.0072,
+  "hf_db": -49.3
+ },
+ "278": {
+  "file": "File:Canon (2004) - Strolling Strings - United States Air Force Band.mp3",
+  "license": "Public domain",
+  "artist": "Composition: Johann Pachelbel; Arrangement: Frank Hudson; Performance: United States Air Force Band, Strolling Strings; ",
+  "mean_db": -18.3,
+  "title": "Pachelbel, Canon in D",
+  "performer": "Pachelbel, Canon in D, performed by the U.S. Air Force Strolling Strings",
+  "flatness": 0.0406,
+  "hf_db": -52.8
+ },
+ "282": {
+  "file": "File:Satie Gymnopedie No 3 performed by Michael Laucke.flac",
+  "license": "Public domain",
+  "artist": "Mlaucke",
+  "mean_db": -18.5,
+  "title": "Satie, Gymnopédie No. 3",
+  "performer": "Satie, Gymnopédie No. 3, played by Michael Laucke",
+  "flatness": 0.043,
+  "hf_db": -49.1
+ },
+ "286": {
+  "file": "File:Chopin - Mazurka No. 18 in C minor, Op. 30 No. 1 (Edward Neeman).flac",
+  "license": "Public domain",
+  "artist": "Frédéric Chopin",
+  "mean_db": -17.7,
+  "title": "Chopin, Mazurka in C minor, Op. 30 No. 1",
+  "performer": "Chopin, Mazurka in C minor, Op. 30 No. 1, played by Edward Neeman",
+  "flatness": 0.0084,
+  "hf_db": -56.9
+ },
+ "290": {
+  "file": "File:Kimiko Ishizaka - J.S. Bach, The Art of Fugue, BWV 1080 - 01 Contrapunctus 1.flac",
+  "license": "CC0",
+  "artist": "Johann Sebastian Bach (composer), Kimiko Ishizaka (performer)",
+  "mean_db": -16.8,
+  "title": "J. S. Bach, The Art of Fugue: Contrapunctus 1",
+  "performer": "J. S. Bach, The Art of Fugue: Contrapunctus 1, played by Kimiko Ishizaka",
+  "flatness": 0.0249,
+  "hf_db": -56.4
+ },
+ "294": {
+  "file": "File:Džildas ārija iz op. \"Rigoletto\"2091.wav",
+  "license": "Public domain",
+  "artist": "",
+  "mean_db": -19.1,
+  "title": "Verdi, Rigoletto: Gilda's aria",
+  "performer": "Verdi, Rigoletto: Gilda's aria, recording via Wikimedia Commons",
+  "flatness": 0.0139,
+  "hf_db": -58.1
+ },
+ "298": {
+  "file": "File:Claude Debussy - Préludes (Livre II) - I. Brouillards (Marcelle Meyer, 1956).flac",
+  "license": "Public domain",
+  "artist": "Claude Debussy",
+  "mean_db": -17.5,
+  "title": "Debussy, Brouillards",
+  "performer": "Debussy, Brouillards, played by Marcelle Meyer",
+  "flatness": 0.0362,
+  "hf_db": -58.9
+ },
+ "302": {
+  "file": "File:Mendelssohn Vater-unser-Sonate op. 65,6｜Matthias Privler｜Späth-Orgel Allerheiligenkirche München-Schwabing｜2002｜live.mp3",
+  "license": "CC BY-SA 4.0",
+  "artist": "Composition: Felix Mendelssohn Performance and file: Matthias Privler",
+  "mean_db": -19.0,
+  "title": "Mendelssohn, Organ Sonata No. 6",
+  "performer": "Mendelssohn, Organ Sonata No. 6, played by Matthias Privler",
+  "flatness": 0.0148,
+  "hf_db": -61.9
+ },
+ "306": {
+  "file": "File:Claude Debussy, Images - 01 Reflets dans l'eau (Marcelle Meyer, 1957).flac",
+  "license": "Public domain",
+  "artist": "Claude Debussy",
+  "mean_db": -20.8,
+  "title": "Debussy, Reflets dans l'eau",
+  "performer": "Debussy, Reflets dans l'eau, played by Marcelle Meyer",
+  "flatness": 0.0382,
+  "hf_db": -59.3
+ },
+ "310": {
+  "file": "File:Missa Papae Marcelli - II. Gloria.flac",
+  "license": "CC0",
+  "artist": "European Archive Music / Giovanni Pierluigi da Palestrina",
+  "mean_db": -17.3,
+  "title": "Palestrina, Missa Papae Marcelli: Gloria",
+  "performer": "Palestrina, Missa Papae Marcelli: Gloria, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+  "flatness": 0.0399,
+  "hf_db": -48.8
+ },
+ "314": {
+  "file": "File:Missa Papae Marcelli - V. Agnus Dei I.flac",
+  "license": "CC0",
+  "artist": "European Archive Music / Giovanni Pierluigi da Palestrina",
+  "mean_db": -17.9,
+  "title": "Palestrina, Missa Papae Marcelli: Agnus Dei I",
+  "performer": "Palestrina, Missa Papae Marcelli: Agnus Dei I, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+  "flatness": 0.0422,
+  "hf_db": -51.4
+ },
+ "318": {
+  "file": "File:Debussy - Clair de lune.(Piano Performance by eldüendesüarez).wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Debussy",
+  "mean_db": -20.6,
+  "title": "Debussy, Clair de lune",
+  "performer": "Debussy, Clair de lune, played by eldüendesüarez",
+  "flatness": 0.0261,
+  "hf_db": -58.9
+ },
+ "322": {
+  "file": "File:Dongdaemun nori.wav",
+  "license": "CC BY 4.0",
+  "artist": "한국저작권위원회",
+  "mean_db": -17.9,
+  "title": "Dongdaemun nori",
+  "performer": "Dongdaemun nori, Korean traditional music (Korea Copyright Commission, CC BY 4.0)",
+  "flatness": 0.0542,
+  "hf_db": -50.2
  }
 }
