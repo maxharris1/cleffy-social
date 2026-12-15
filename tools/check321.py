@@ -98,10 +98,18 @@ def audio(budget):
         if ac: titles.append(ac)
         for q in qs:
             if q not in qhits:
-                r = get({"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{q} filemime:audio", "gsrlimit": 8})
+                for k in range(5):
+                    r = get({"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{q} filemime:audio -intitle:LL-Q", "gsrlimit": 12})
+                    if "query" in r or not (r.get("error") or r.get("warnings")): break
+                    print(f"  retry {q!r}: {json.dumps(r.get('error') or r.get('warnings'))[:200]}", flush=True)
+                    time.sleep(20 * (k + 1))
+                if not (r.get("query") or {}).get("pages"):
+                    time.sleep(4)
+                    r = get({"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": f"{q} filetype:audio -intitle:LL-Q", "gsrlimit": 12})
                 qhits[q] = [p["title"] for p in sorted((r.get("query", {}).get("pages", {}) or {}).values(), key=lambda p: p.get("index", 0))
                             if not re.search(r"\.(mid|midi)$", p["title"], re.I)]
-                time.sleep(0.4)
+                print(f"search {q!r}: {len(qhits[q])}" + ("" if r else " (no answer)"), flush=True)
+                time.sleep(4)
             titles += qhits[q]
         res[key] = list(dict.fromkeys(titles))
     allt = list(dict.fromkeys(t for v in res.values() for t in v))
