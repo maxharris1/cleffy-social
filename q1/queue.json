@@ -2661,20 +2661,24 @@
   "dark": false,
   "date": "2027-01-10",
   "time": "12:30",
-  "key": "burmese-saung-gauk-ramayana",
-  "kind": "instrument",
-  "group": "I321",
+  "key": "kauffman-music-or-painting",
+  "kind": "art",
+  "group": "A1",
   "date_hint": null,
   "off": null,
-  "key_file": "c137-burmese-saung-gauk-ramayana",
-  "video": "reels/c137-burmese-saung-gauk-ramayana.mp4",
+  "key_file": "c137-kauffman-music-or-painting",
+  "video": "reels/c137-kauffman-music-or-painting.mp4",
   "release": "q1-reels",
-  "music": null,
-  "head": "Myanmar's national harp, painted with the Ramayana.",
-  "sub": "The saung gauk is an arched harp. This 19th-century one has 13 twisted silk strings, tied to the neck with red cords that end in gold tassels.",
-  "credit": "Saùng-Gauk (arched harp), Burma, 19th century · The Metropolitan Museum of Art · CC0",
-  "caption": "Look along the boat-shaped body: scenes from the Ramayana are painted in gold on black. The strings rise from a gold-lacquered deerskin soundboard to the curved neck. The saung often accompanied singing, and the Met calls it one of the oldest surviving harp traditions.\n\nImage: Saùng-Gauk (arched harp), Burma, 19th century. The Metropolitan Museum of Art. CC0.\n\n#harp #myanmar #saung #musichistory #instruments",
-  "title": "Myanmar's national harp, painted with the Ramayana"
+  "music": {
+   "file": "File:Haydn - String Quartet, Op. 64 No. 5 in D major 'The Lark' - I. Allegro moderato (Musopen String Quartet).flac",
+   "start": 0,
+   "title": "Haydn, 'Lark' Quartet, Op. 64 No. 5, first movement",
+   "performer": "Haydn, 'Lark' Quartet, Op. 64 No. 5, first movement, performed by the Musopen String Quartet",
+   "max_hf": -45
+  },
+  "head": "Angelica Kauffman had to choose: opera or painting?",
+  "sub": "She was a gifted singer. In this 1794 self-portrait she stands between Music and Painting and makes her choice.",
+  "credit": "Angelica Kauffman, Self-Portrait Hesitating between the Arts of Music and Painting, 1794 · Nostell Priory, National Trust · Public domain"
  },
  {
   "n": 138,
@@ -3021,11 +3025,10 @@
   "video": "reels/c151-urbino-virginal-1540.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
-   "start": 30,
-   "title": "Mudarra, Si me llaman a mi (1546)",
-   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
-   "max_hf": -40
+   "file": "File:Andrea Gabrieli Ricercare del 12o tono.wav",
+   "start": 0,
+   "title": "Andrea Gabrieli, Ricercare del 12° tono (Venice, 1500s)",
+   "performer": "Wikimedia Commons (public domain)"
   },
   "head": "Ordered for the Duchess of Urbino in 1540.",
   "sub": "An inscription inside says this Venetian virginal cost 250 Roman scudi. Nearly five centuries on, it can still be played.",
@@ -3583,9 +3586,10 @@
   "release": "q1-reels",
   "music": {
    "file": "File:Studio des frühen Musik I - SMV - MMG7 0023.wav",
-   "start": 30,
+   "start": 150,
    "title": "Medieval chanson, 13th to 14th century",
-   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)"
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
+   "max_hf": -40
   },
   "head": "Carved around 1420, with a tiny musician on top.",
   "sub": "On the back of this boxwood instrument, Cupid hovers over a falconer and a maiden. The pegbox ends in a woman playing her own small four-string instrument.",
@@ -4973,20 +4977,24 @@
   "dark": false,
   "date": "2027-02-09",
   "time": "12:30",
-  "key": "tibetan-rnga-temple-drum",
-  "kind": "instrument",
-  "group": "I321",
+  "key": "eakins-concert-singer",
+  "kind": "art",
+  "group": "A2",
   "date_hint": null,
   "off": null,
-  "key_file": "c227-tibetan-rnga-temple-drum",
-  "video": "reels/c227-tibetan-rnga-temple-drum.mp4",
+  "key_file": "c227-eakins-concert-singer",
+  "video": "reels/c227-eakins-concert-singer.mp4",
   "release": "q1-reels",
-  "music": null,
-  "head": "A Tibetan temple drum, held up on a carved handle.",
-  "sub": "This 18th-century double-headed drum is almost four and a half feet tall with its handle, and is struck with a curved beater.",
-  "credit": "Tibetan maker, Rnga (Lag-Rnga), 18th century · The Metropolitan Museum of Art · CC0",
-  "caption": "The rnga belongs to the orchestra that accompanies Buddhist ceremonies, processions, ritual dance and theater. It can keep time under chant or break in with an interlude. The player usually holds the handle in the left hand. Look for the lotus and lozenge carving on the handle and the ring at the top for hanging it up.\n\nImage: Tibetan maker, Rnga (Lag-Rnga), 18th century. The Metropolitan Museum of Art. CC0.\n\n#tibetanmusic #drum #percussion #musicalinstruments #musichistory",
-  "title": "A Tibetan temple drum, held up on a carved handle"
+  "music": {
+   "file": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
+   "start": 0,
+   "title": "Mendelssohn, The Hebrides Overture",
+   "performer": "Mendelssohn, The Hebrides Overture, performed by the Musopen Symphony",
+   "max_hf": -45
+  },
+  "head": "Eakins carved the music into the frame.",
+  "sub": "The singer Weda Cook posed for nearly two years. The opening bars of her aria are carved into the frame.",
+  "credit": "Thomas Eakins, The Concert Singer, 1890–92 · Philadelphia Museum of Art · Public domain"
  },
  {
   "n": 228,
@@ -5079,11 +5087,11 @@
   "video": "reels/c231-leyster-serenade-star.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Missa Papae Marcelli - IV. Sanctus.flac",
-   "start": 0,
-   "title": "Palestrina, Missa Papae Marcelli: Sanctus",
-   "performer": "Palestrina, Missa Papae Marcelli: Sanctus, recording by European Archive / Giovanni Pierluigi da Palestrina",
-   "max_hf": -45
+   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+   "start": 30,
+   "title": "Mudarra, Si me llaman a mi (1546)",
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
+   "max_hf": -40
   },
   "head": "Judith Leyster signed this one with a star.",
   "sub": "Her monogram, a J joined to a star, marks this 1629 painting of a singing lute player. Leyster died on February 10, 1660.",
@@ -5278,7 +5286,12 @@
   "key_file": "c239-met-serpent",
   "video": "reels/c239-met-serpent.mp4",
   "release": "q1-reels",
-  "music": null,
+  "music": {
+   "file": "File:Mozart's Serenade No. 10 \"Grand Partita\" - II. Menuetto - United States Marine Band.mp3",
+   "start": 0,
+   "title": "Mozart, Serenade No. 10 \"Gran Partita\": Menuetto",
+   "performer": "United States Marine Band (public domain)"
+  },
   "head": "The serpent: a bass horn made of wood and leather.",
   "sub": "It is played with a mouthpiece like a trombone's, yet it is wood wrapped in leather. French churches used it from the 1600s to support plainchant.",
   "credit": "France, Serpent, ca. 1810, 2005.372 · The Metropolitan Museum of Art, New York · CC0",
@@ -5450,11 +5463,10 @@
   "video": "reels/c246-la-tour-hurdy-gurdy-fly.mp4",
   "release": "q1-reels",
   "music": {
-   "file": "File:Domenico Scarlatti - Sonate en sol majeur Kk.455 (Horowitz, 1947).flac",
+   "file": "File:Bach, JS - Musette in D (Piano Performance by eldüendesüarez).wav",
    "start": 0,
-   "title": "Scarlatti, Sonata in G major, K. 455",
-   "performer": "Scarlatti, Sonata in G major, K. 455, played by Vladimir Horowitz",
-   "max_hf": -45
+   "title": "J. S. Bach, Musette in D major, BWV Anh. 126",
+   "performer": "eldüendesüarez (CC BY-SA 4.0)"
   },
   "head": "Why is he called the hurdy-gurdy player with a fly?",
   "sub": "Georges de La Tour painted this street musician around 1620 to 1625. It belongs to the Musée d'Arts de Nantes.",
@@ -5841,24 +5853,20 @@
   "dark": true,
   "date": "2027-02-21",
   "time": "08:00",
-  "key": "kauffman-music-or-painting",
-  "kind": "art",
-  "group": "A1",
+  "key": "burmese-saung-gauk-ramayana",
+  "kind": "instrument",
+  "group": "I321",
   "date_hint": null,
   "off": null,
-  "key_file": "c262-kauffman-music-or-painting",
-  "video": "reels/c262-kauffman-music-or-painting.mp4",
+  "key_file": "c262-burmese-saung-gauk-ramayana",
+  "video": "reels/c262-burmese-saung-gauk-ramayana.mp4",
   "release": "q1-reels",
-  "music": {
-   "file": "File:Haydn - String Quartet, Op. 64 No. 5 in D major 'The Lark' - I. Allegro moderato (Musopen String Quartet).flac",
-   "start": 0,
-   "title": "Haydn, 'Lark' Quartet, Op. 64 No. 5, first movement",
-   "performer": "Haydn, 'Lark' Quartet, Op. 64 No. 5, first movement, performed by the Musopen String Quartet",
-   "max_hf": -45
-  },
-  "head": "Angelica Kauffman had to choose: opera or painting?",
-  "sub": "She was a gifted singer. In this 1794 self-portrait she stands between Music and Painting and makes her choice.",
-  "credit": "Angelica Kauffman, Self-Portrait Hesitating between the Arts of Music and Painting, 1794 · Nostell Priory, National Trust · Public domain"
+  "music": null,
+  "head": "Myanmar's national harp, painted with the Ramayana.",
+  "sub": "The saung gauk is an arched harp. This 19th-century one has 13 twisted silk strings, tied to the neck with red cords that end in gold tassels.",
+  "credit": "Saùng-Gauk (arched harp), Burma, 19th century · The Metropolitan Museum of Art · CC0",
+  "caption": "Look along the boat-shaped body: scenes from the Ramayana are painted in gold on black. The strings rise from a gold-lacquered deerskin soundboard to the curved neck. The saung often accompanied singing, and the Met calls it one of the oldest surviving harp traditions.\n\nImage: Saùng-Gauk (arched harp), Burma, 19th century. The Metropolitan Museum of Art. CC0.\n\n#harp #myanmar #saung #musichistory #instruments",
+  "title": "Myanmar's national harp, painted with the Ramayana"
  },
  {
   "n": 263,
@@ -5866,24 +5874,20 @@
   "dark": false,
   "date": "2027-02-21",
   "time": "12:30",
-  "key": "eakins-concert-singer",
-  "kind": "art",
-  "group": "A2",
+  "key": "tibetan-rnga-temple-drum",
+  "kind": "instrument",
+  "group": "I321",
   "date_hint": null,
   "off": null,
-  "key_file": "c263-eakins-concert-singer",
-  "video": "reels/c263-eakins-concert-singer.mp4",
+  "key_file": "c263-tibetan-rnga-temple-drum",
+  "video": "reels/c263-tibetan-rnga-temple-drum.mp4",
   "release": "q1-reels",
-  "music": {
-   "file": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
-   "start": 0,
-   "title": "Mendelssohn, The Hebrides Overture",
-   "performer": "Mendelssohn, The Hebrides Overture, performed by the Musopen Symphony",
-   "max_hf": -45
-  },
-  "head": "Eakins carved the music into the frame.",
-  "sub": "The singer Weda Cook posed for nearly two years. The opening bars of her aria are carved into the frame.",
-  "credit": "Thomas Eakins, The Concert Singer, 1890–92 · Philadelphia Museum of Art · Public domain"
+  "music": null,
+  "head": "A Tibetan temple drum, held up on a carved handle.",
+  "sub": "This 18th-century double-headed drum is almost four and a half feet tall with its handle, and is struck with a curved beater.",
+  "credit": "Tibetan maker, Rnga (Lag-Rnga), 18th century · The Metropolitan Museum of Art · CC0",
+  "caption": "The rnga belongs to the orchestra that accompanies Buddhist ceremonies, processions, ritual dance and theater. It can keep time under chant or break in with an interlude. The player usually holds the handle in the left hand. Look for the lotus and lozenge carving on the handle and the ring at the top for hanging it up.\n\nImage: Tibetan maker, Rnga (Lag-Rnga), 18th century. The Metropolitan Museum of Art. CC0.\n\n#tibetanmusic #drum #percussion #musicalinstruments #musichistory",
+  "title": "A Tibetan temple drum, held up on a carved handle"
  },
  {
   "n": 264,

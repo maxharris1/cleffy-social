@@ -1964,17 +1964,17 @@
    "performer": "Statens musikverk, Sweden (public domain)"
   },
   "urbino-virginal-1540": {
-   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
-   "start": 30,
-   "title": "Mudarra, Si me llaman a mi (1546)",
-   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
-   "max_hf": -40
+   "file": "File:Andrea Gabrieli Ricercare del 12o tono.wav",
+   "start": 0,
+   "title": "Andrea Gabrieli, Ricercare del 12° tono (Venice, 1500s)",
+   "performer": "Wikimedia Commons (public domain)"
   },
   "untermyer-rebecchino-1420": {
    "file": "File:Studio des frühen Musik I - SMV - MMG7 0023.wav",
-   "start": 30,
+   "start": 150,
    "title": "Medieval chanson, 13th to 14th century",
-   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)"
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
+   "max_hf": -40
   },
   "llibre-vermell-stella-splendens": {
    "file": "File:Fundación Joaquín Díaz - ATO 00722 04 - Cantigas de Santa María.ogg",
@@ -2026,6 +2026,25 @@
    "start": 30,
    "title": "Tramwywn ar Gyflym Adennydd, a Plygain carol sung in Llanrwst, 2016",
    "performer": "Hedd ap Emlyn and Robin Llwyd ab Owain (CC BY-SA 4.0)"
+  },
+  "leyster-serenade-star": {
+   "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+   "start": 30,
+   "title": "Mudarra, Si me llaman a mi (1546)",
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
+   "max_hf": -40
+  },
+  "la-tour-hurdy-gurdy-fly": {
+   "file": "File:Bach, JS - Musette in D (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "J. S. Bach, Musette in D major, BWV Anh. 126",
+   "performer": "eldüendesüarez (CC BY-SA 4.0)"
+  },
+  "met-serpent": {
+   "file": "File:Mozart's Serenade No. 10 \"Grand Partita\" - II. Menuetto - United States Marine Band.mp3",
+   "start": 0,
+   "title": "Mozart, Serenade No. 10 \"Gran Partita\": Menuetto",
+   "performer": "United States Marine Band (public domain)"
   }
  },
  "date_hint": {
@@ -2099,6 +2118,14 @@
   [
    "vivaldi-credo-rv591",
    "handel-giulio-cesare-vadoro"
+  ],
+  [
+   "burmese-saung-gauk-ramayana",
+   "kauffman-music-or-painting"
+  ],
+  [
+   "tibetan-rnga-temple-drum",
+   "eakins-concert-singer"
   ]
  ]
 }
