@@ -71,6 +71,7 @@ for k, e in enumerate(out[len(keep):]):
     e.update(n=n, no=n, dark=(n % 2 == 0), date=(D0 + dt.timedelta(d)).isoformat(), time=["08:00", "12:30", "19:00"][k % 3],
              key_file=f"c{n}-{e['key']}", video=f"reels/c{n}-{e['key']}.mp4", release="q1-reels")
     if e["key"] in P["music"]: e["music"] = P["music"][e["key"]]
+    e.update(P.get("fix", {}).get(e["key"], {}))
     e["kind"] = {"s": "score", "i": "instrument", "a": "art"}[cat(e)]
     e.pop("rebuild", None)
 json.dump(out, open(f"{R}/q1/queue.json", "w"), indent=1, ensure_ascii=False)

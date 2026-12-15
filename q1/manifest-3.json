@@ -110,44 +110,44 @@
   "hf_db": -49.8
  },
  "86": {
-  "file": "File:Silent Night - Singing Sergeants - United States Air Force Band.mp3",
+  "file": "File:Hungarian Dance No. 1 - Strolling Strings - United States Air Force Band.mp3",
   "license": "Public domain",
-  "artist": "Composition: Franz Xaver Gruber; Lyrics: John F. Young; Performance: United States Air Force Band; Recording: United Sta",
-  "mean_db": -19.4,
-  "title": "Gruber, Silent Night",
-  "performer": "Gruber, Silent Night, performed by the U.S. Air Force Singing Sergeants",
-  "flatness": 0.0267,
-  "hf_db": -60.4
+  "artist": "Johannes Brahms",
+  "mean_db": -18.7,
+  "title": "Brahms, Hungarian Dance No. 1",
+  "performer": "Brahms, Hungarian Dance No. 1, performed by the U.S. Air Force Strolling Strings",
+  "flatness": 0.0364,
+  "hf_db": -45.3
  },
  "90": {
-  "file": "File:Paganini - Caprice in A minor, Op. 1, No. 24 (Menuhin, Baller).flac",
+  "file": "File:Satie Gymnopedie No 3 performed by Michael Laucke.flac",
   "license": "Public domain",
-  "artist": "Concert Films Corporation/Paul Gordon",
-  "mean_db": -19.6,
-  "title": "Paganini, Caprice No. 24",
-  "performer": "Paganini, Caprice No. 24, played by Yehudi Menuhin",
-  "flatness": 0.0477,
-  "hf_db": -47.0
+  "artist": "Mlaucke",
+  "mean_db": -18.5,
+  "title": "Satie, Gymnopédie No. 3",
+  "performer": "Satie, Gymnopédie No. 3, played by Michael Laucke",
+  "flatness": 0.043,
+  "hf_db": -49.1
  },
  "94": {
-  "file": "File:Chopin - Ballade No. 4 in F minor, Op. 52 (Frank Levy).flac",
-  "license": "Public domain",
-  "artist": "Frédéric Chopin / Frank Lévy",
-  "mean_db": -17.0,
-  "title": "Chopin, Ballade No. 4 in F minor, Op. 52",
-  "performer": "Chopin, Ballade No. 4 in F minor, Op. 52, played by Frank Lévy",
-  "flatness": 0.0101,
-  "hf_db": -54.1
+  "file": "File:Missa Papae Marcelli - III. Credo.flac",
+  "license": "CC0",
+  "artist": "European Archive Music / Giovanni Pierluigi da Palestrina",
+  "mean_db": -19.6,
+  "title": "Palestrina, Missa Papae Marcelli: Credo",
+  "performer": "Palestrina, Missa Papae Marcelli: Credo, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
+  "flatness": 0.0444,
+  "hf_db": -49.1
  },
  "98": {
-  "file": "File:Chopin - Polonaise No. 6 in A-flat major, Op. 53 'Héroïque' (Luke Faulkner).flac",
+  "file": "File:Maurice Ravel - Le Tombeau de Couperin - VI. Toccata (Robert Casadesus, 1951).flac",
   "license": "Public domain",
-  "artist": "Frédéric Chopin / Luke Faulkner",
-  "mean_db": -19.1,
-  "title": "Chopin, Polonaise in A-flat, Op. 53 'Heroic'",
-  "performer": "Chopin, Polonaise in A-flat, Op. 53 'Heroic', played by Luke Faulkner",
-  "flatness": 0.0202,
-  "hf_db": -57.4
+  "artist": "Maurice Ravel",
+  "mean_db": -17.4,
+  "title": "Ravel, Le Tombeau de Couperin: Toccata",
+  "performer": "Ravel, Toccata from Le Tombeau de Couperin, played by Robert Casadesus",
+  "flatness": 0.0258,
+  "hf_db": -53.0
  },
  "102": {
   "file": "File:Haydn - String Quartet, Op. 64 No. 5 in D major 'The Lark' - I. Allegro moderato (Musopen String Quartet).flac",
@@ -480,14 +480,14 @@
   "hf_db": -47.4
  },
  "82": {
-  "file": "File:Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+  "file": "File:04 Horenstein 9. Beethoven Pantheon XP 2550 - 4. satz.flac",
   "license": "Public domain",
-  "artist": "Composition: SSgt Tim Davis and SrA David Duneman, James Pierpont; Mixing and Mastering: SSgt Tim Davis; Performance: Un",
-  "mean_db": -19.4,
-  "title": "Pierpont, Jingle Bells",
-  "performer": "Pierpont, Jingle Bells, performed by Starlifter and Roots in Blue, U.S. Air Force Band of Mid-America",
-  "flatness": 0.053,
-  "hf_db": -41.5
+  "artist": "Wilma LIPP, Elisabeth, Julius PATZAK, Otto WIENER, Jascha HORENSTEIN Pro Musica-Choir Pro Musica Symphony Orchestra",
+  "mean_db": -21.4,
+  "title": "Beethoven, Symphony No. 9, finale",
+  "performer": "Beethoven, Symphony No. 9, finale, Jascha Horenstein conducting",
+  "flatness": 0.0379,
+  "hf_db": -48.9
  },
  "142": {
   "file": "File:Satie Gymnopedie No 2 performed by Michael Laucke.flac",

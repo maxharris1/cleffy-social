@@ -110,54 +110,54 @@
   "hf_db": -45.0
  },
  "79": {
-  "file": "File:Bach, JS - Prelude (WTC Bk-1 No-5 (Piano Performance by eldüendesüarez).wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Bach, JS.",
-  "mean_db": -19.7,
-  "title": "J. S. Bach, Prelude No. 5, Well-Tempered Clavier Book 1",
-  "performer": "J. S. Bach, Prelude No. 5, Well-Tempered Clavier Book 1, played by eldüendesüarez",
-  "flatness": 0.01,
-  "hf_db": -53.6
+  "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - II. Andante (Paul Pitman).flac",
+  "license": "Public domain",
+  "artist": "Franz Schubert",
+  "mean_db": -18.3,
+  "title": "Schubert, Piano Sonata in A major, D. 664, Andante",
+  "performer": "Schubert, Piano Sonata in A major, D. 664, Andante, played by Paul Pitman",
+  "flatness": 0.0109,
+  "hf_db": -60.3
  },
  "83": {
-  "file": "File:Haydn from C minor Sonata finale 01.wav",
+  "file": "File:François Couperin - Le tic toc choc ou les maillotins (Marcelle Meyer, 1954).flac",
   "license": "Public domain",
-  "artist": "Joseph Haydn",
-  "mean_db": -19.4,
-  "title": "Haydn, Sonata in C minor, finale",
-  "performer": "Haydn, Sonata in C minor, finale, recording by Joseph Haydn",
-  "flatness": 0.0084,
-  "hf_db": -54.3
+  "artist": "François Couperin, Marcelle Meyer (Paris, Salle Adyar, late 1953 or January 1954)",
+  "mean_db": -17.5,
+  "title": "Couperin, Le tic-toc-choc",
+  "performer": "Couperin, Le tic-toc-choc, played by Marcelle Meyer",
+  "flatness": 0.0354,
+  "hf_db": -50.4
  },
  "91": {
-  "file": "File:Sweet Pipa Of Mine (Antti Luode).mp3",
-  "license": "CC BY 3.0",
-  "artist": "Antti Luode",
+  "file": "File:Bach, JS - Italian Concerto Mvt-1. (Piano Performance by eldüendesüarez.wav",
+  "license": "CC BY-SA 4.0",
+  "artist": "Bach, JS",
   "mean_db": -18.8,
-  "title": "Antti Luode, Sweet Pipa Of Mine",
-  "performer": "Antti Luode, Sweet Pipa Of Mine, played on pipa",
-  "flatness": 0.0243,
-  "hf_db": -51.2
+  "title": "J. S. Bach, Italian Concerto, first movement",
+  "performer": "J. S. Bach, Italian Concerto, first movement, played by eldüendesüarez",
+  "flatness": 0.013,
+  "hf_db": -48.5
  },
  "95": {
-  "file": "File:G Major Sonata of Domenico Scarlatti (Allegro K146) played and learned by piano student Zichen,Tao.wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Jason M. C., Han",
-  "mean_db": -18.1,
-  "title": "Scarlatti, Sonata in G major, K. 146",
-  "performer": "Scarlatti, Sonata in G major, K. 146, recording by Jason M. C., Han",
-  "flatness": 0.0493,
-  "hf_db": -52.9
+  "file": "File:Beethoven Violin Sonata Op 96, first movement, bars 1-22.wav",
+  "license": "Public domain",
+  "artist": "Ludwig van Beethoven",
+  "mean_db": -19.3,
+  "title": "Beethoven, Violin Sonata in G major, Op. 96, first movement",
+  "performer": "Beethoven, Violin Sonata in G major, Op. 96, first movement, opening bars (Wikimedia Commons, public domain)",
+  "flatness": 0.0246,
+  "hf_db": -47.5
  },
  "99": {
-  "file": "File:Haydn from C minor Sonata finale 01.wav",
+  "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
   "license": "Public domain",
-  "artist": "Joseph Haydn",
-  "mean_db": -19.4,
-  "title": "Haydn, Sonata in C minor, finale",
-  "performer": "Haydn, Sonata in C minor, finale, recording by Joseph Haydn",
-  "flatness": 0.0084,
-  "hf_db": -54.3
+  "artist": "Domenico Scarlatti",
+  "mean_db": -19.5,
+  "title": "Scarlatti, Sonata in D major, K. 119",
+  "performer": "Scarlatti, Sonata in D major, K. 119, played by Ralph Kirkpatrick on harpsichord",
+  "flatness": 0.0419,
+  "hf_db": -44.5
  },
  "103": {
   "file": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
@@ -490,14 +490,14 @@
   "hf_db": -55.4
  },
  "87": {
-  "file": "File:Puer natus est nobis - Concert Band - United States Air Force Band.mp3",
+  "file": "File:Rameau- Nouvelles Suites de pièces de clavecin- Suite en la mineur - Gavotte et six doubles.flac",
   "license": "Public domain",
-  "artist": "Composition: traditional; Performance: United States Air Force Band, Concert Band; Recording: United States Air Force Ba",
-  "mean_db": -18.6,
-  "title": "Puer natus est nobis (Gregorian chant)",
-  "performer": "Puer natus est nobis (Gregorian chant), performed by the U.S. Air Force Band",
-  "flatness": 0.0318,
-  "hf_db": -52.9
+  "artist": "Jean-Philippe Rameau",
+  "mean_db": -19.4,
+  "title": "Rameau, Gavotte with six doubles",
+  "performer": "Rameau, Gavotte with six doubles, recording by Jean-Philippe Rameau",
+  "flatness": 0.0262,
+  "hf_db": -54.4
  },
  "115": {
   "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",

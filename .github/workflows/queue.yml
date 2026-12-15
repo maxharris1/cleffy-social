@@ -6,7 +6,7 @@ on:
       mode:
         description: "pool = measure clean recordings; images = fetch q1/items.json images; build = render q1/queue.json Reels"
         type: choice
-        options: [pool, images, imagesx, build, check321, check321a, fetch321]
+        options: [pool, images, imagesx, images321, build, check321, check321a, fetch321]
         default: pool
       only:
         description: "build: only these queue numbers, e.g. 76-96 (empty = all)"
@@ -43,7 +43,7 @@ jobs:
           name: ${{ inputs.mode }}
           path: /tmp/out
       - name: Upload images
-        if: inputs.mode == 'images' || inputs.mode == 'imagesx'
+        if: inputs.mode == 'images' || inputs.mode == 'imagesx' || inputs.mode == 'images321'
         run: |
           gh release view q1-src >/dev/null 2>&1 || gh release create q1-src --title "Queue images" --notes "Source images for the 3-month queue"
           gh release upload q1-src /tmp/src*-*.zip --clobber
@@ -75,7 +75,7 @@ jobs:
       - run: pip install requests==2.32.3 pillow==13.0.0 numpy && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: |
           gh release view q1-reels >/dev/null 2>&1 || gh release create q1-reels --title "Queued Reels" --notes "Finished Reels for the 3-month queue; post_reel.py downloads each one when it is due" || true
-          mkdir -p /tmp/src && gh release download q1-src -p 'src-*.zip' -D /tmp/src && (cd /tmp/src && for z in src-*.zip; do unzip -oq "$z"; done)
+          mkdir -p /tmp/src && gh release download q1-src -p 'src*.zip' -D /tmp/src && (cd /tmp/src && for z in src*.zip; do unzip -oq "$z"; done)
       - name: Render frames and covers
         run: |
           NS=$(python -c "import json; q=json.load(open('q1/queue.json')); import os; lo, hi = map(int, (os.environ.get('ONLY') or '0-99999').split('-')); print(' '.join(str(e['n']) for i, e in enumerate(q) if i % 4 == ${{ matrix.shard }} and lo <= e['n'] <= hi))")
