@@ -330,14 +330,14 @@
   "hf_db": -61.3
  },
  "186": {
-  "file": "File:AnandaBhairavi.wav",
-  "license": "CC BY-SA 4.0",
-  "artist": "Arunasank",
-  "mean_db": -19.5,
-  "title": "Raga Anandabhairavi (Carnatic tradition)",
-  "performer": "Raga Anandabhairavi (Carnatic tradition), recording by Arunasank",
-  "flatness": 0.0358,
-  "hf_db": -49.7
+  "file": "File:Fundación Joaquín Díaz - ATO 00722 04 - Cantigas de Santa María.ogg",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "mean_db": -18.4,
+  "title": "Cantigas de Santa María (13th century)",
+  "performer": "Fundación Joaquín Díaz (CC BY-SA 3.0)",
+  "flatness": 0.0138,
+  "hf_db": -49.3
  },
  "190": {
   "file": "File:Chaminade - Automne (Etude de Concert) Op-35 No-2 (Piano Performance by eldüendesüarez).wav",
@@ -520,14 +520,14 @@
   "hf_db": -58.0
  },
  "222": {
-  "file": "File:Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - Philip Milman - Lud and Schlatts Musical Emporium.wav",
-  "license": "CC BY 3.0",
-  "artist": "Music by Antonio Vivaldi published in 1725; Recording conducted by Philip Milman; Funded by Ludwig Ahgren and Jschlatt",
-  "mean_db": -15.9,
-  "title": "Vivaldi, Winter",
-  "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)",
-  "flatness": 0.0329,
-  "hf_db": -42.8
+  "file": "File:Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 18 Variatio 17 a 2 Clav.mp3",
+  "license": "CC0",
+  "artist": "JS Bach and Kimiko Ishizaka",
+  "mean_db": -18.8,
+  "title": "J. S. Bach, Goldberg Variations: Variation 17",
+  "performer": "J. S. Bach, Goldberg Variations: Variation 17, played by Kimiko Ishizaka",
+  "flatness": 0.01,
+  "hf_db": -53.7
  },
  "230": {
   "file": "File:\"Black Canary Rag\" (1911), by Harry Austin Tierney.mp3",
