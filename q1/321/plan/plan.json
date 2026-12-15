@@ -1496,6 +1496,84 @@
    "start": 0,
    "title": "Mendelssohn, Organ Sonata No. 6, Op. 65",
    "performer": "Mendelssohn, Organ Sonata No. 6 in D minor, Op. 65, played by Matthias Privler"
+  },
+  "smetana-from-my-life": {
+   "file": "File:Smetana - Má Vlast - Vltava (Musopen Symphony).flac",
+   "start": 30,
+   "title": "Smetana, Vltava, from Má vlast",
+   "performer": "Smetana, Vltava, played by the Musopen Symphony"
+  },
+  "kintzing-clavichord-1763": {
+   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 01 Prelude No. 1 in C major, BWV 846.flac",
+   "start": 0,
+   "title": "Bach, Prelude in C major, BWV 846",
+   "performer": "Bach, Prelude in C major, BWV 846, played by Kimiko Ishizaka"
+  },
+  "offenbach-orphee-1878-poster": {
+   "file": "File:Tournament Galop - Rampart Winds - United States Air Force Academy Band.mp3",
+   "start": 0,
+   "title": "Gottschalk, Tournament Galop",
+   "performer": "Gottschalk, Tournament Galop, played by the US Air Force Academy Band"
+  },
+  "hokusai-akoya-shell-koto-new-year": {
+   "file": "File:Do you Shakuhachi (Antti Luode).mp3",
+   "start": 0,
+   "title": "Do you Shakuhachi",
+   "performer": "Do you Shakuhachi, by Antti Luode"
+  },
+  "amati-kurtz-violin": {
+   "file": "File:Vivaldi The Four Seasons, Op. 8 - The Modena Chamber Orchestra - Violin Concerto in F major RV 293 Autumn.mp3",
+   "start": 30,
+   "title": "Vivaldi, Autumn, from The Four Seasons",
+   "performer": "Vivaldi, Autumn, played by the Modena Chamber Orchestra"
+  },
+  "todini-galleria-harpsichord": {
+   "file": "File:Domenico Scarlatti - Sonates Kk. 263 & 264 (Ralph Kirkpatrick, 1954).flac",
+   "start": 0,
+   "title": "Scarlatti, Sonata in E minor, K. 263",
+   "performer": "Scarlatti, Sonata in E minor, K. 263, played by Ralph Kirkpatrick on harpsichord"
+  },
+  "beethoven-op119-kleinigkeiten": {
+   "file": "File:Beethoven - Bagatelle Op-33 No-4 (Piano Performance by eldüendesüarez).wav",
+   "start": 0,
+   "title": "Beethoven, Bagatelle, Op. 33 No. 4",
+   "performer": "Beethoven, Bagatelle, Op. 33 No. 4, played by eldüendesüarez"
+  },
+  "italian-harpsichord-mermaids": {
+   "file": "File:Domenico Scarlatti - Sonate en sol majeur Kk.455 (Horowitz, 1947).flac",
+   "start": 0,
+   "title": "Scarlatti, Sonata in G major, K. 455",
+   "performer": "Scarlatti, Sonata in G major, K. 455, played by Vladimir Horowitz"
+  },
+  "pons-lyre-guitar": {
+   "file": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
+   "start": 0,
+   "title": "Satie, Gymnopédie No. 1",
+   "performer": "Satie, Gymnopédie No. 1, played on guitar by Michael Laucke"
+  },
+  "handy-memphis-blues-1912": {
+   "file": "File:The Jogo Blues by W.C. Handy (1913).mp3",
+   "start": 0,
+   "title": "Handy, The Jogo Blues",
+   "performer": "Handy, The Jogo Blues, 1913 recording"
+  },
+  "memling-music-making-angels": {
+   "file": "File:Dufay mon chier amy.wav",
+   "start": 0,
+   "title": "Dufay, Mon chier amy",
+   "performer": "Dufay, Mon chier amy"
+  },
+  "bohm-piano-marie-louise": {
+   "file": "File:Schubert - Piano Sonata No. 16 in A minor, D845 - II. Andante, poco mosso (Paul Pitman).flac",
+   "start": 0,
+   "title": "Schubert, Piano Sonata in A minor, D. 845, Andante",
+   "performer": "Schubert, Piano Sonata in A minor, D. 845, Andante, played by Paul Pitman"
+  },
+  "haydn-symphony-95": {
+   "file": "File:Haydn - String Quartet, Op. 64 No. 5 in D major 'The Lark' - II. Adagio. Cantabile (Musopen String Quartet).flac",
+   "start": 0,
+   "title": "Haydn, String Quartet in D major, Op. 64 No. 5, Adagio",
+   "performer": "Haydn, String Quartet in D major, Op. 64 No. 5, Adagio, played by the Musopen String Quartet"
   }
  },
  "date_hint": {
@@ -1514,7 +1592,8 @@
   "handel-king-shall-rejoice": "2027-02-16",
   "debussy-la-mer-hokusai-cover": "2026-12-27",
   "grieg-wedding-day-troldhaugen-autograph": "2027-02-18",
-  "mussorgsky-pictures-bessel-title": "2027-02-19"
+  "mussorgsky-pictures-bessel-title": "2027-02-19",
+  "strozzi-diporti-di-euterpe": "2027-02-19"
  },
  "pin": [
   "debussy-clair-de-lune-first-edition",
