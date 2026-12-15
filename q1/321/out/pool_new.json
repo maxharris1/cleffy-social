@@ -1,652 +1,126 @@
 {
-"File:Beethoven, Piano Sonata, Op 111, first movement concluding bars.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Beethoven%2C_Piano_Sonata%2C_Op_111%2C_first_movement_concluding_bars.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:Smetana Bartered Bride overture, bars 30-36.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Smetana_Bartered_Bride_overture%2C_bars_30-36.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
-"size": 5455916,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fd/Beethoven%2C_Piano_Sonata%2C_Op_111%2C_first_movement_concluding_bars.wav/Beethoven%2C_Piano_Sonata%2C_Op_111%2C_first_movement_concluding_bars.wav.mp3",
+"size": 1867820,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/19/Smetana_Bartered_Bride_overture%2C_bars_30-36.wav/Smetana_Bartered_Bride_overture%2C_bars_30-36.wav.mp3",
 "license": "Public domain",
-"artist": "Ludwig van Beethoven",
-"desc": "Piano Sonata, op. 111, first movement concluding bars",
+"artist": "Bedřich Smetana",
+"desc": "Bartered Bride overture, bars 30-36",
 "m": {
-"mean_db": -27.8,
-"hf_db": -59.1,
-"flatness": 0.0174,
+"mean_db": -33.6,
+"hf_db": -58.7,
+"flatness": 0.3044,
+"silence_at": 5.028141,
+"secs": 9.974127
+},
+"clean": false
+},
+"File:Smetana - Má Vlast - Vltava (Musopen Symphony).flac": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Smetana_-_M%C3%A1_Vlast_-_Vltava_%28Musopen_Symphony%29.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/flac",
+"size": 143713118,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/39/Smetana_-_M%C3%A1_Vlast_-_Vltava_%28Musopen_Symphony%29.flac/Smetana_-_M%C3%A1_Vlast_-_Vltava_%28Musopen_Symphony%29.flac.mp3",
+"license": "Public domain",
+"artist": "Bedřich Smetana",
+"desc": "Smetana - Má Vlast - Vltava",
+"m": {
+"mean_db": -33.5,
+"hf_db": -64.3,
+"flatness": 0.0365,
 "silence_at": null,
-"secs": 15.0
+"secs": 15.0,
+"start": 30
 },
 "clean": true
 },
-"File:Inleiding Jan Michiels & Tae-Hyung Kim (audio).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Inleiding_Jan_Michiels_%26_Tae-Hyung_Kim_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 19525582,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e1/Inleiding_Jan_Michiels_%26_Tae-Hyung_Kim_%28audio%29.mp3/Inleiding_Jan_Michiels_%26_Tae-Hyung_Kim_%28audio%29.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "A sudden illness suffered by Elisso Wirssaladze meant that this concert was unable to go ahead. Two pianists were found to replace her at the last minute: Jan Michiels and Tae-Hyung Kim (5th prize winner in the 2010 QEC and a pupil of Wirssaladze). Jan Michiels played Brahms' '3 Intermezzi, opus 117",
-"m": {
-"mean_db": -25.0,
-"hf_db": -46.5,
-"flatness": 0.1354,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Inleiding Till Fellner audio.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Inleiding_Till_Fellner_audio.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 32784372,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/12/Inleiding_Till_Fellner_audio.mp3/Inleiding_Till_Fellner_audio.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "The 32 Beethoven piano sonatas have signified a giant leap for musical mankind. It is a huge undertaking when a pianist decides to perform all of these sonatas. According to some, it is a risk that one should normally take at a more mature age, but in this case it would be a shame to have to miss ou",
-"m": {
-"mean_db": -47.1,
-"hf_db": -68.8,
-"flatness": 0.3245,
-"silence_at": 8.577052,
-"secs": 15.0
-},
-"clean": false
-},
-"File:PDP-CH - London Philharmonic Choir, Charles Kennedy Scott - Requiem in D minor, K 626, Kyrie Eleison and Dies Irae - Mozart - Hmv-d1147-04898.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/PDP-CH_-_London_Philharmonic_Choir%2C_Charles_Kennedy_Scott_-_Requiem_in_D_minor%2C_K_626%2C_Kyrie_Eleison_and_Dies_Irae_-_Mozart_-_Hmv-d1147-04898.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:PDP-CH - Czech Philharmonic, Rafael Kubelík - Ma vlast, Vltava, 2nd Movement - Smetana - Hmv-c2979-2ea5848.flac": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/6/63/PDP-CH_-_Czech_Philharmonic%2C_Rafael_Kubel%C3%ADk_-_Ma_vlast%2C_Vltava%2C_2nd_Movement_-_Smetana_-_Hmv-c2979-2ea5848.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/x-flac",
-"size": 191557072,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/PDP-CH_-_London_Philharmonic_Choir%2C_Charles_Kennedy_Scott_-_Requiem_in_D_minor%2C_K_626%2C_Kyrie_Eleison_and_Dies_Irae_-_Mozart_-_Hmv-d1147-04898.flac/PDP-CH_-_London_Philharmonic_Choir%2C_Charles_Kennedy_Scott_-_Requiem_in_D_minor%2C_K_626%2C_Kyrie_Eleison_and_Dies_Irae_-_Mozart_-_Hmv-d1147-04898.flac.mp3",
+"size": 169830788,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/63/PDP-CH_-_Czech_Philharmonic%2C_Rafael_Kubel%C3%ADk_-_Ma_vlast%2C_Vltava%2C_2nd_Movement_-_Smetana_-_Hmv-c2979-2ea5848.flac/PDP-CH_-_Czech_Philharmonic%2C_Rafael_Kubel%C3%ADk_-_Ma_vlast%2C_Vltava%2C_2nd_Movement_-_Smetana_-_Hmv-c2979-2ea5848.flac.mp3",
 "license": "Public domain",
 "artist": "",
-"desc": "Title/Work: Requiem in D minor, K 626 Content: a) Kyrie Eleison, b) Dies Irae Genre(s): Requiem Masses Author(s)/Composer(s): Wolfgang Amadeus Mozart (1756-1791) Music arranger(s): none Lyricist(s): none Performer(s): London Philharmonic Choir Conductor: Charles Kennedy Scott (1876-1965) Place of re",
+"desc": "Title/Work: Vltava (Má vlast) Content: 2nd Movement Genre(s): Symphonic poems Author(s)/Composer(s): Bedřich Smetana (1824-1884) Music arranger(s): none Lyricist(s): none Performer(s): Czech Philharmonic Conductor: Rafael Kubelík (1914-1996) Place of recording: Abbey Road Studios, London (United Kin",
 "m": {
-"mean_db": -17.8,
-"hf_db": -39.7,
-"flatness": 0.1673,
+"mean_db": -20.5,
+"hf_db": -45.4,
+"flatness": 0.1986,
 "silence_at": null,
 "secs": 15.0
 },
 "clean": false
 },
-"File:Inleiding Koor en Orkest Bach Collegium Japan (audio).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Inleiding_Koor_en_Orkest_Bach_Collegium_Japan_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 30579561,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c6/Inleiding_Koor_en_Orkest_Bach_Collegium_Japan_%28audio%29.mp3/Inleiding_Koor_en_Orkest_Bach_Collegium_Japan_%28audio%29.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "Having already been a guest artist with Collegium Vocale Gent, Masaaki Suzuki is now for the first time presenting his Bach Collegium Japan in deSingel, occupying the dreamed-of closing slot in this masterly cycle of concerts. In 1817, the Swiss critic and publisher Hans-Georg Nägeli proclaimed Bach",
-"m": {
-"mean_db": -49.2,
-"hf_db": -63.0,
-"flatness": 0.2927,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Inauguración de la exposición 'Pensar... y cuidar de sí misma', de Berenice Cortés.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Inauguraci%C3%B3n_de_la_exposici%C3%B3n_%27Pensar..._y_cuidar_de_s%C3%AD_misma%27%2C_de_Berenice_Cort%C3%A9s.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 189508652,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/Inauguraci%C3%B3n_de_la_exposici%C3%B3n_%27Pensar..._y_cuidar_de_s%C3%AD_misma%27%2C_de_Berenice_Cort%C3%A9s.wav/Inauguraci%C3%B3n_de_la_exposici%C3%B3n_%27Pensar..._y_cuidar_de_s%C3%AD_misma%27%2C_de_Berenice_Cort%C3%A9s.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Luisalvaz",
-"desc": "Palabras para la inauguración de la exposición 'Pensar... y cuidar de sí misma', de Berenice Cortés. Del principio hasta el minuto 3:06, se escucha a Pilar Ramos, coordinadora del Centro de Artes Visuales y, a partir, del 3:07 a Berenice Cortés.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Ryse93-Parc des expositions de Paris-Nord Villepinte.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/LL-Q150_%28fra%29-Ryse93-Parc_des_expositions_de_Paris-Nord_Villepinte.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 247060,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/LL-Q150_%28fra%29-Ryse93-Parc_des_expositions_de_Paris-Nord_Villepinte.wav/LL-Q150_%28fra%29-Ryse93-Parc_des_expositions_de_Paris-Nord_Villepinte.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Ryse93 Recorder: Ryse93",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -30.7,
-"hf_db": -50.6,
-"flatness": 0.1821,
-"silence_at": null,
-"secs": 2.545646
-},
-"clean": false
-},
-"File:Wikimania 2016 presentation signature sound.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Wikimania_2016_presentation_signature_sound.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 2152492,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/Wikimania_2016_presentation_signature_sound.wav/Wikimania_2016_presentation_signature_sound.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "BD2412",
-"desc": "Signature sound",
-"m": null,
-"clean": false
-},
-"File:LL-Q652 (ita)-XANA000-Memphis blues.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/44/LL-Q652_%28ita%29-XANA000-Memphis_blues.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 142124,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/LL-Q652_%28ita%29-XANA000-Memphis_blues.wav/LL-Q652_%28ita%29-XANA000-Memphis_blues.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: XANA000 Recorder: XANA000",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -24.2,
-"hf_db": -52.2,
-"flatness": 0.1978,
-"silence_at": null,
-"secs": 1.203356
-},
-"clean": false
-},
-"File:Tin Roof Blues - Victor 19170 - The Original Memphis Five.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Tin_Roof_Blues_-_Victor_19170_-_The_Original_Memphis_Five.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 7279725,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/Tin_Roof_Blues_-_Victor_19170_-_The_Original_Memphis_Five.mp3/Tin_Roof_Blues_-_Victor_19170_-_The_Original_Memphis_Five.mp3.ogg",
+"File:PDP-CH - Czech Philharmonic, Rafael Kubelík - Ma vlast, Vltava, 1st Movement - Smetana - Hmv-c2979-2ea5847.flac": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/PDP-CH_-_Czech_Philharmonic%2C_Rafael_Kubel%C3%ADk_-_Ma_vlast%2C_Vltava%2C_1st_Movement_-_Smetana_-_Hmv-c2979-2ea5847.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/x-flac",
+"size": 149777055,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8b/PDP-CH_-_Czech_Philharmonic%2C_Rafael_Kubel%C3%ADk_-_Ma_vlast%2C_Vltava%2C_1st_Movement_-_Smetana_-_Hmv-c2979-2ea5847.flac/PDP-CH_-_Czech_Philharmonic%2C_Rafael_Kubel%C3%ADk_-_Ma_vlast%2C_Vltava%2C_1st_Movement_-_Smetana_-_Hmv-c2979-2ea5847.flac.mp3",
 "license": "Public domain",
-"artist": "Leon Roppolo (composer), Ben Pollack (composer), Paul Mares (composer), G. Mares (composer), Mel Stitzel (composer); The",
-"desc": "1923 sound recording of The Original Memphis Five performing \"Tin Roof Blues\", a song by the New Orleans Rhythm Kings",
-"m": null,
+"artist": "",
+"desc": "Title/Work: Vltava (Má vlast) Content: 1st Movement Genre(s): Symphonic poems Author(s)/Composer(s): Bedřich Smetana (1824-1884) Music arranger(s): none Lyricist(s): none Performer(s): Czech Philharmonic Conductor: Rafael Kubelík (1914-1996) Place of recording: Abbey Road Studios, London (United Kin",
+"m": {
+"mean_db": -27.4,
+"hf_db": -47.4,
+"flatness": 0.2679,
+"silence_at": null,
+"secs": 15.0
+},
 "clean": false
 },
-"File:LL-Q1860 (eng)-Vealhurl-dolly.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Vealhurl-dolly.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:LL-Q1860 (eng)-Vealhurl-smetana.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q1860_%28eng%29-Vealhurl-smetana.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
-"size": 95788,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Vealhurl-dolly.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"license": "CC BY 4.0",
+"size": 89132,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4c/LL-Q1860_%28eng%29-Vealhurl-smetana.wav/LL-Q1860_%28eng%29-Vealhurl-smetana.wav.mp3",
+"license": "CC BY-SA 4.0",
 "artist": "Speaker: Vealhurl Recorder: Vealhurl",
 "desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": {
-"mean_db": -26.1,
-"hf_db": -58.5,
-"flatness": 0.2398,
+"mean_db": -27.5,
+"hf_db": -50.2,
+"flatness": 0.2501,
 "silence_at": null,
-"secs": 0.75161
+"secs": 0.882721
 },
 "clean": false
 },
-"File:Whiskey on the Mississippi (ISRC USUAN1100709).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Whiskey_on_the_Mississippi_%28ISRC_USUAN1100709%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 7817475,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Whiskey_on_the_Mississippi_%28ISRC_USUAN1100709%29.mp3/Whiskey_on_the_Mississippi_%28ISRC_USUAN1100709%29.mp3.ogg",
-"license": "CC BY 3.0",
-"artist": "Kevin MacLeod",
-"desc": "Whiskey on the Mississippi With a jumping bass and off-beat syncopation, this is straight from Memphis? Beale Street. The Hammond organ and electric guitar play together as longtime friends, while the melody changes hands from guitar to organ to electric piano.",
+"File:LL-Q9056 (ces)-Ghost4Man-smetana.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/LL-Q9056_%28ces%29-Ghost4Man-smetana.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 79404,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/LL-Q9056_%28ces%29-Ghost4Man-smetana.wav/LL-Q9056_%28ces%29-Ghost4Man-smetana.wav.mp3",
+"license": "CC0",
+"artist": "Speaker: Ghost4Man Recorder: Ghost4Man",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": null,
 "clean": false
 },
-"File:Judith Bokor plays Le Cygne by Saint-Saëns.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Judith_Bokor_plays_Le_Cygne_by_Saint-Sa%C3%ABns.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/flac",
-"size": 7495682,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6a/Judith_Bokor_plays_Le_Cygne_by_Saint-Sa%C3%ABns.flac/Judith_Bokor_plays_Le_Cygne_by_Saint-Sa%C3%ABns.flac.mp3",
-"license": "Public domain",
-"artist": "Judith Bokor",
-"desc": "Cellist Judith Bokor plays Le Cygne by Saint-Saëns (Columbia D 9768 on F 87; Polyphon 31314 1099)",
+"File:LL-Q1860 (eng)-Vealhurl-clavichord.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/LL-Q1860_%28eng%29-Vealhurl-clavichord.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 101932,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/LL-Q1860_%28eng%29-Vealhurl-clavichord.wav/LL-Q1860_%28eng%29-Vealhurl-clavichord.wav.mp3",
+"license": "CC BY-SA 4.0",
+"artist": "Speaker: Vealhurl Recorder: Vealhurl",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": {
 "mean_db": -29.5,
-"hf_db": -54.3,
-"flatness": 0.1481,
+"hf_db": -57.9,
+"flatness": 0.1931,
 "silence_at": null,
-"secs": 15.0
+"secs": 0.884218
 },
 "clean": false
 },
-"File:Le Cygne, by Charles Baudelaire, Audiocité.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Le_Cygne%2C_by_Charles_Baudelaire%2C_Audiocit%C3%A9.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 3674865,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/Le_Cygne%2C_by_Charles_Baudelaire%2C_Audiocit%C3%A9.mp3/Le_Cygne%2C_by_Charles_Baudelaire%2C_Audiocit%C3%A9.mp3.ogg",
-"license": "Public domain",
-"artist": "Charles Baudelaire",
-"desc": "Le Cygne, par Charles Baudelaire. Enregistrement par Vincent Planchon pour Audiocité.",
-"m": null,
-"clean": false
-},
-"File:Cygnus cygnus - Whooper Swan XC561008.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Cygnus_cygnus_-_Whooper_Swan_XC561008.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 1192784,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/Cygnus_cygnus_-_Whooper_Swan_XC561008.mp3/Cygnus_cygnus_-_Whooper_Swan_XC561008.mp3.ogg",
-"license": "CC BY-SA 4.0",
-"artist": "Olivier Grimm",
-"desc": ":bird-seen:yes playback-used:no Common name: Whooper Swan Type: adult, flight call, sex uncertain Genus: Cygnus Species: cygnus Location: Tammela (near Porras), Forssa sub-region, Tavastia Proper Country: Finland Elevation: 100 m",
-"m": {
-"mean_db": -22.9,
-"hf_db": -38.8,
-"flatness": 0.1011,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:LL-Q1860 (eng)-Frzzl-The Swan Hotel.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/59/LL-Q1860_%28eng%29-Frzzl-The_Swan_Hotel.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:LL-Q8752 (eus)-Xabier Cañas-Smetana.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-Smetana.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
-"size": 123948,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/LL-Q1860_%28eng%29-Frzzl-The_Swan_Hotel.wav/LL-Q1860_%28eng%29-Frzzl-The_Swan_Hotel.wav.mp3",
+"size": 99604,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0f/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-Smetana.wav/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-Smetana.wav.mp3",
 "license": "CC BY-SA 4.0",
-"artist": "Speaker: Frzzl Recorder: Frzzl",
+"artist": "Speaker: Xabier Cañas Recorder: Xabier Cañas",
 "desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Exilexi-Élisabeth Jacquet de La Guerre.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/LL-Q150_%28fra%29-Exilexi-%C3%89lisabeth_Jacquet_de_La_Guerre.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 191276,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0b/LL-Q150_%28fra%29-Exilexi-%C3%89lisabeth_Jacquet_de_La_Guerre.wav/LL-Q150_%28fra%29-Exilexi-%C3%89lisabeth_Jacquet_de_La_Guerre.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Exilexi Recorder: Exilexi",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -22.1,
-"hf_db": -45.4,
-"flatness": 0.072,
-"silence_at": null,
-"secs": 1.728027
-},
-"clean": false
-},
-"File:Beethoven Piano Sonata Op 109, 2nd movement, bars 97-112.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Beethoven_Piano_Sonata_Op_109%2C_2nd_movement%2C_bars_97-112.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 2998316,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/58/Beethoven_Piano_Sonata_Op_109%2C_2nd_movement%2C_bars_97-112.wav/Beethoven_Piano_Sonata_Op_109%2C_2nd_movement%2C_bars_97-112.wav.mp3",
-"license": "Public domain",
-"artist": "Ludwig van Beethoven",
-"desc": "Beethoven Piano Sonata Op 109, 2nd movement, bars 97-112",
-"m": null,
-"clean": false
-},
-"File:Beethoven Piano Sonata Op 22, 2nd movement, bars 30-32.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Beethoven_Piano_Sonata_Op_22%2C_2nd_movement%2C_bars_30-32.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 5947436,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/Beethoven_Piano_Sonata_Op_22%2C_2nd_movement%2C_bars_30-32.wav/Beethoven_Piano_Sonata_Op_22%2C_2nd_movement%2C_bars_30-32.wav.mp3",
-"license": "Public domain",
-"artist": "Ludwig van Beethoven",
-"desc": "Beethoven Piano Sonata Op 22, 2nd movement, bars 30-32",
-"m": {
-"mean_db": -33.7,
-"hf_db": -81.9,
-"flatness": 0.0137,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Inleiding Isabelle Faust & Alexander Melnikov (audio) 630.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Inleiding_Isabelle_Faust_%26_Alexander_Melnikov_%28audio%29_630.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 8210655,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Inleiding_Isabelle_Faust_%26_Alexander_Melnikov_%28audio%29_630.mp3/Inleiding_Isabelle_Faust_%26_Alexander_Melnikov_%28audio%29_630.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "Attendees of previous concerts are sure to be eagerly awaiting the final part of Beethoven’s complete violin sonatas with Isabelle Faust and Alexander Melnikov. Superlatives fail to describe their elegant and characterful performances. Both Faust and Melnikov pick up the advantages of the historical",
-"m": {
-"mean_db": -31.9,
-"hf_db": -50.2,
-"flatness": 0.0437,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Inleiding Richard Goode (audio) 2641.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Inleiding_Richard_Goode_%28audio%29_2641.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 34914423,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1a/Inleiding_Richard_Goode_%28audio%29_2641.mp3/Inleiding_Richard_Goode_%28audio%29_2641.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "Richard Goode is back! We had to miss him for a while, as he had taken a sabbatical. That was not to idle his time away, but to recharge and explore new repertoire. And it is with renewed energy and undoubtedly further matured insights that he returns to his great love, Beethoven, and not least to t",
-"m": null,
-"clean": false
-},
-"File:Inleiding Richard Goode (audio) 2126.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Inleiding_Richard_Goode_%28audio%29_2126.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 29111411,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/Inleiding_Richard_Goode_%28audio%29_2126.mp3/Inleiding_Richard_Goode_%28audio%29_2126.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "We simply can't say it often enough, but whenever Richard Goode takes the seat at the piano, he brings us a little closer to the greater Good, Truth and Beauty. Last season in deSingel you saw him wearing several hats: as pianist, an inspired teacher in masterclasses and as an erudite speaker who an",
-"m": {
-"mean_db": -34.1,
-"hf_db": -53.1,
-"flatness": 0.18,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Inleiding Martin Helmchen (audio).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Inleiding_Martin_Helmchen_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 27628413,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/Inleiding_Martin_Helmchen_%28audio%29.mp3/Inleiding_Martin_Helmchen_%28audio%29.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "The young German pianist Martin Helmchen doesn't let the grass grow under his feet. At the age of eleven he went to the Berlin Musikhochschule and at 19 he won the prestigious Clara Haskil Competition. Since then he has conquered the major concert stages with ease and has performed with the best art",
-"m": null,
-"clean": false
-},
-"File:Mozart Jupiter Symphony Trio.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mozart_Jupiter_Symphony_Trio.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 2277420,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8a/Mozart_Jupiter_Symphony_Trio.wav/Mozart_Jupiter_Symphony_Trio.wav.mp3",
-"license": "Public domain",
-"artist": "Mozart",
-"desc": "Mozart Jupiter Symphony Trio",
-"m": {
-"mean_db": -34.6,
-"hf_db": -65.1,
-"flatness": 0.2484,
-"silence_at": 8.217234,
-"secs": 12.884535
-},
-"clean": false
-},
-"File:PDP-CH - London Symphony Orchestra - Albert Coates - Symphony No. 41 in C major, K. 551 (Mozart) - 1st Movement - 4th Movement - Molto allegro (first record) - Hmv-d1361-5-0647.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/94/PDP-CH_-_London_Symphony_Orchestra_-_Albert_Coates_-_Symphony_No._41_in_C_major%2C_K._551_%28Mozart%29_-_1st_Movement_-_4th_Movement_-_Molto_allegro_%28first_record%29_-_Hmv-d1361-5-0647.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 143353563,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/PDP-CH_-_London_Symphony_Orchestra_-_Albert_Coates_-_Symphony_No._41_in_C_major%2C_K._551_%28Mozart%29_-_1st_Movement_-_4th_Movement_-_Molto_allegro_%28first_record%29_-_Hmv-d1361-5-0647.flac/PDP-CH_-_London_Symphony_Orchestra_-_Albert_Coates_-_Symphony_No._41_in_C_major%2C_K._551_%28Mozart%29_-_1st_Movement_-_4th_Movement_-_Molto_allegro_%28first_record%29_-_Hmv-d1361-5-0647.flac.mp3",
-"license": "Public domain",
-"artist": "",
-"desc": "1st release date: 1928 1st recording date: 25 October 1927 Place of recording: London (United Kingdom) Author(s)/Composer(s): Wolfgang Amadeus Mozart (1756-1791) Conductor: Albert Coates (1882-1953) Performer(s): London Symphony Orchestra Vocal range: instrumental Title/Work: Symphony No. 41 in C ma",
-"m": null,
-"clean": false
-},
-"File:Mozart Jupiter Finale development.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Mozart_Jupiter_Finale_development.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 3063852,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Mozart_Jupiter_Finale_development.wav/Mozart_Jupiter_Finale_development.wav.mp3",
-"license": "Public domain",
-"artist": "Mozart",
-"desc": "Mozart, Symphony 41, finale, bars 190-199Mozart, Symphony 41, finale, bars 190-199",
-"m": {
-"mean_db": -34.5,
-"hf_db": -58.2,
-"flatness": 0.1518,
-"silence_at": 12.782086,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Mozart Jupiter Finale final section, bars 389-397 all five themes together.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Mozart_Jupiter_Finale_final_section%2C_bars_389-397_all_five_themes_together.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 2375724,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/89/Mozart_Jupiter_Finale_final_section%2C_bars_389-397_all_five_themes_together.wav/Mozart_Jupiter_Finale_final_section%2C_bars_389-397_all_five_themes_together.wav.mp3",
-"license": "Public domain",
-"artist": "Mozart",
-"desc": "Mozart: Jupiter Symphony, finale, bars 389–396",
-"m": null,
-"clean": false
-},
-"File:Bach 3-part Invention BWV 795, bars 7-9.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bach_3-part_Invention_BWV_795%2C_bars_7-9.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 3407916,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Bach_3-part_Invention_BWV_795%2C_bars_7-9.wav/Bach_3-part_Invention_BWV_795%2C_bars_7-9.wav.mp3",
-"license": "Public domain",
-"artist": "J.S.Bach",
-"desc": "Symphony No. 41 (Mozart)",
-"m": {
-"mean_db": -35.5,
-"hf_db": -62.5,
-"flatness": 0.1841,
-"silence_at": 10.623696,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Inleiding La Petite Bande (audio).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Inleiding_La_Petite_Bande_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 27016761,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/92/Inleiding_La_Petite_Bande_%28audio%29.mp3/Inleiding_La_Petite_Bande_%28audio%29.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "In its early years, La Petite Bande limited itself to the French and German baroque repertoire. In the meantime, the orchestra has become comfortable with the classic Viennese repertoire. And whoever deals with Vienna, deals with Mozart. The Salzburg genius established himself in the Austrian capita",
-"m": null,
-"clean": false
-},
-"File:Inleiding Irish Chamber Orchestra (audio).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Inleiding_Irish_Chamber_Orchestra_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 33130819,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f9/Inleiding_Irish_Chamber_Orchestra_%28audio%29.mp3/Inleiding_Irish_Chamber_Orchestra_%28audio%29.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "Besides a dual career as a successful composer and clarinet virtuoso, Jörg Widmann has for some time now being making his way as a conductor. And the results are there for all to see, witness the Irish Chamber Orchestra's straining at the leash to appoint this German musician as principal guest cond",
-"m": {
-"mean_db": -56.8,
-"hf_db": -65.9,
-"flatness": 0.3881,
-"silence_at": 5.902177,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Inleiding Barokorkest B'Rock olv. Rene´ Jacobs (audio).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Inleiding_Barokorkest_B%27Rock_olv._Rene%C2%B4_Jacobs_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 14981653,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/69/Inleiding_Barokorkest_B%27Rock_olv._Rene%C2%B4_Jacobs_%28audio%29.mp3/Inleiding_Barokorkest_B%27Rock_olv._Rene%C2%B4_Jacobs_%28audio%29.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "In the summer of 1788, Mozart wrote no less than three symphonies. They make up a compendium of instrumental mastery and together form a portrait of life as it is. Mankind, dissected in major and minor.René Jacobs interweaves movements from these symphonies with arias from the three Da Ponte operas ",
-"m": {
-"mean_db": -33.6,
-"hf_db": -53.6,
-"flatness": 0.12,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Mozart Symphony 41, finale, fugal passage.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mozart_Symphony_41%2C_finale%2C_fugal_passage.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 3276844,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Mozart_Symphony_41%2C_finale%2C_fugal_passage.wav/Mozart_Symphony_41%2C_finale%2C_fugal_passage.wav.mp3",
-"license": "Public domain",
-"artist": "Wolfgang Amadeus Mozart",
-"desc": "Mozart Symphony 41, finale, fugal passage",
-"m": null,
-"clean": false
-},
-"File:Mozart Piano Concerto 22 first movement opening.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Mozart_Piano_Concerto_22_first_movement_opening.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 5111852,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bf/Mozart_Piano_Concerto_22_first_movement_opening.wav/Mozart_Piano_Concerto_22_first_movement_opening.wav.mp3",
-"license": "Public domain",
-"artist": "Mozart",
-"desc": "Mozart Piano Concerto 22 first movement opening",
-"m": {
-"mean_db": -26.5,
-"hf_db": -53.3,
-"flatness": 0.0233,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Chopin Ballade no. 1 in G minor, Op. 23 Frank Lévy.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Chopin_Ballade_no._1_in_G_minor%2C_Op._23_Frank_L%C3%A9vy.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 10649881,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/Chopin_Ballade_no._1_in_G_minor%2C_Op._23_Frank_L%C3%A9vy.mp3/Chopin_Ballade_no._1_in_G_minor%2C_Op._23_Frank_L%C3%A9vy.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "Frédéric Chopin",
-"desc": "Chopin's Ballade No. 1 in G minor, Op. 23, performed by Frank Lévy",
-"m": null,
-"clean": false
-},
-"File:Chopin - Ballade No-1 in G Op-23 (Piano Performance by eldüendesüarez).wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Chopin_-_Ballade_No-1_in_G_Op-23_%28Piano_Performance_by_eld%C3%BCendes%C3%BCarez%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 95889276,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Chopin_-_Ballade_No-1_in_G_Op-23_%28Piano_Performance_by_eld%C3%BCendes%C3%BCarez%29.wav/Chopin_-_Ballade_No-1_in_G_Op-23_%28Piano_Performance_by_eld%C3%BCendes%C3%BCarez%29.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Chopin",
-"desc": "Chopin - Ballade No-1 in G Op-23 (Piano Performance by eldüendesüarez)",
-"m": {
-"mean_db": -27.5,
-"hf_db": -59.0,
-"flatness": 0.0493,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Ballade no. 3 - Op. 47.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Ballade_no._3_-_Op._47.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 10301440,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Ballade_no._3_-_Op._47.mp3/Ballade_no._3_-_Op._47.mp3.ogg",
-"license": "CC0",
-"artist": "Frederic Chopin",
-"desc": "Recording of music written by Frederic Chopin",
-"m": {
-"mean_db": -28.4,
-"hf_db": -67.6,
-"flatness": 0.0226,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Ballade no. 2 - Op. 38.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ballade_no._2_-_Op._38.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 10072576,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/46/Ballade_no._2_-_Op._38.mp3/Ballade_no._2_-_Op._38.mp3.ogg",
-"license": "CC0",
-"artist": "Frederic Chopin",
-"desc": "Recording of music written by Frederic Chopin",
-"m": null,
-"clean": false
-},
-"File:Ballade no. 1 - Op. 23.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ballade_no._1_-_Op._23.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 12382720,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1b/Ballade_no._1_-_Op._23.mp3/Ballade_no._1_-_Op._23.mp3.ogg",
-"license": "CC0",
-"artist": "Frederic Chopin",
-"desc": "Recording of music written by Frederic Chopin",
-"m": {
-"mean_db": -26.0,
-"hf_db": -57.3,
-"flatness": 0.0669,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Sheridan Square - Airmen of Note - United States Air Force Band.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Sheridan_Square_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 4010064,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/45/Sheridan_Square_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3/Sheridan_Square_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3.ogg",
-"license": "Public domain",
-"artist": "Composition: Master Sgt. Kevin Cerovich; Arrangement: Master Sgt. Kevin Cerovich; Performance: United States Air Force B",
-"desc": "\"Sheridan Square\" performed by the Airmen of Note of the United States Air Force Band. Track 7 from Air Power! (2019). Recorded at Bias Studios, September 30 – October 4, 2019. Credits: Alto Saxophone, Flute – Technical Sgt. Kristian Baarsvik*, Technical Sgt. Mike Cemprola* Baritone Saxophone, Bass ",
-"m": null,
-"clean": false
-},
-"File:LL-Q7026 (cat)-Marvives-virginal.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/LL-Q7026_%28cat%29-Marvives-virginal.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 133932,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6e/LL-Q7026_%28cat%29-Marvives-virginal.wav/LL-Q7026_%28cat%29-Marvives-virginal.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Marvives Recorder: Marvives",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -24.7,
-"hf_db": -46.3,
-"flatness": 0.1913,
-"silence_at": null,
-"secs": 1.069297
-},
-"clean": false
-},
-"File:Farnaby - His Humour 01.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Farnaby_-_His_Humour_01.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 11141164,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Farnaby_-_His_Humour_01.wav/Farnaby_-_His_Humour_01.wav.mp3",
-"license": "Public domain",
-"artist": "Giles Farnaby",
-"desc": "Farnaby - His Humour",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Mathieu Kappler-virginal.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/12/LL-Q150_%28fra%29-Mathieu_Kappler-virginal.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 107796,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/12/LL-Q150_%28fra%29-Mathieu_Kappler-virginal.wav/LL-Q150_%28fra%29-Mathieu_Kappler-virginal.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Mathieu Kappler Recorder: Mathieu Kappler",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -29.2,
-"hf_db": -54.1,
-"flatness": 0.1025,
-"silence_at": null,
-"secs": 1.052812
-},
-"clean": false
-},
-"File:LL-Q1860 (eng)-VCcortex-virginal.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/13/LL-Q1860_%28eng%29-VCcortex-virginal.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 92972,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/13/LL-Q1860_%28eng%29-VCcortex-virginal.wav/LL-Q1860_%28eng%29-VCcortex-virginal.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: VCcortex Recorder: VCcortex",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-VictorDtmtc-virginal.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/3/32/LL-Q150_%28fra%29-VictorDtmtc-virginal.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 124180,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/LL-Q150_%28fra%29-VictorDtmtc-virginal.wav/LL-Q150_%28fra%29-VictorDtmtc-virginal.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: VictorDtmtc Recorder: VictorDtmtc",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -23.5,
-"hf_db": -41.1,
-"flatness": 0.1917,
-"silence_at": null,
-"secs": 1.132268
-},
-"clean": false
-},
-"File:Rameau- Nouvelles Suites de pièces de clavecin- Suite en la mineur - I. Allemande.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Rameau-_Nouvelles_Suites_de_pi%C3%A8ces_de_clavecin-_Suite_en_la_mineur_-_I._Allemande.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 18133927,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/60/Rameau-_Nouvelles_Suites_de_pi%C3%A8ces_de_clavecin-_Suite_en_la_mineur_-_I._Allemande.flac/Rameau-_Nouvelles_Suites_de_pi%C3%A8ces_de_clavecin-_Suite_en_la_mineur_-_I._Allemande.flac.mp3",
-"license": "Public domain",
-"artist": "Jean-Philippe Rameau",
-"desc": "Rameau- Nouvelles Suites de pièces de clavecin- Suite en la mineur - I. Allemande",
 "m": null,
 "clean": false
 },
@@ -667,15 +141,32 @@
 },
 "clean": false
 },
-"File:Grasshop them.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Grasshop_them.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:LL-Q1860 (eng)-Fae7-clavichord.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/LL-Q1860_%28eng%29-Fae7-clavichord.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
-"size": 14536782,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/Grasshop_them.wav/Grasshop_them.wav.mp3",
+"size": 109356,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/LL-Q1860_%28eng%29-Fae7-clavichord.wav/LL-Q1860_%28eng%29-Fae7-clavichord.wav.mp3",
 "license": "CC0",
-"artist": "EHXmerui",
-"desc": "an music that i made also its loud",
+"artist": "Speaker: Fae7 Recorder: Fae7",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": null,
+"clean": false
+},
+"File:Tape 840, Conversation 009 (840-009) - DPLA - 4e4efb4e3a336a62d62dac99d42de889.mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Tape_840%2C_Conversation_009_%28840-009%29_-_DPLA_-_4e4efb4e3a336a62d62dac99d42de889.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/mpeg",
+"size": 148102579,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Tape_840%2C_Conversation_009_%28840-009%29_-_DPLA_-_4e4efb4e3a336a62d62dac99d42de889.mp3/Tape_840%2C_Conversation_009_%28840-009%29_-_DPLA_-_4e4efb4e3a336a62d62dac99d42de889.mp3.ogg",
+"license": "Public domain",
+"artist": "President (1969-1974 : Nixon). Office of the President. (01/20/1969 - 08/1974)",
+"desc": "On February 3, 1973, President Richard M. Nixon, Charles W. Colson, Marjorie P. Acker, and Stephen B. Bull met in the Oval Office of the White House from 11:05 am to 12:08 pm. The Oval Office taping system captured this recording, which is known as Conversation 840-009 of the White House Tapes. Topi",
+"m": {
+"mean_db": -26.4,
+"hf_db": -43.8,
+"flatness": 0.052,
+"silence_at": null,
+"secs": 15.0
+},
 "clean": false
 },
 "File:Tape 482, Conversation 010 (482-010) - DPLA - 959a31acc07fc2dda07c557803e9bfc3.mp3": {
@@ -686,1673 +177,467 @@
 "license": "Public domain",
 "artist": "President (1969-1974 : Nixon). Office of the President. (01/20/1969 - 08/1974)",
 "desc": "On April 19, 1971, President Richard M. Nixon, Henry A. Kissinger, and Stephen B. Bull met in the Oval Office of the White House from 9:58 am to 10:13 am. The Oval Office taping system captured this recording, which is known as Conversation 482-010 of the White House Tapes. Topics include: The Presi",
-"m": {
-"mean_db": -25.5,
-"hf_db": -47.0,
-"flatness": 0.0376,
-"silence_at": null,
-"secs": 15.0
+"m": null,
+"clean": false
 },
-"clean": true
-},
-"File:Tape 840, Conversation 009 (840-009) - DPLA - 4e4efb4e3a336a62d62dac99d42de889.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Tape_840%2C_Conversation_009_%28840-009%29_-_DPLA_-_4e4efb4e3a336a62d62dac99d42de889.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:Inleiding Rotterdams Philharmonisch Orkest - Yannick Nézet-Séguin (audio).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Inleiding_Rotterdams_Philharmonisch_Orkest_-_Yannick_N%C3%A9zet-S%C3%A9guin_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/mpeg",
-"size": 148102579,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Tape_840%2C_Conversation_009_%28840-009%29_-_DPLA_-_4e4efb4e3a336a62d62dac99d42de889.mp3/Tape_840%2C_Conversation_009_%28840-009%29_-_DPLA_-_4e4efb4e3a336a62d62dac99d42de889.mp3.ogg",
-"license": "Public domain",
-"artist": "President (1969-1974 : Nixon). Office of the President. (01/20/1969 - 08/1974)",
-"desc": "On February 3, 1973, President Richard M. Nixon, Charles W. Colson, Marjorie P. Acker, and Stephen B. Bull met in the Oval Office of the White House from 11:05 am to 12:08 pm. The Oval Office taping system captured this recording, which is known as Conversation 840-009 of the White House Tapes. Topi",
-"m": null,
-"clean": false
-},
-"File:Beethoven - Violin Sonata No. 1 in D major, Op. 12 - I. Allegro con brio (Menuhin, Baller).flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Beethoven_-_Violin_Sonata_No._1_in_D_major%2C_Op._12_-_I._Allegro_con_brio_%28Menuhin%2C_Baller%29.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/flac",
-"size": 12491825,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c7/Beethoven_-_Violin_Sonata_No._1_in_D_major%2C_Op._12_-_I._Allegro_con_brio_%28Menuhin%2C_Baller%29.flac/Beethoven_-_Violin_Sonata_No._1_in_D_major%2C_Op._12_-_I._Allegro_con_brio_%28Menuhin%2C_Baller%29.flac.mp3",
-"license": "Public domain",
-"artist": "Concert Films Corporation/Paul Gordon",
-"desc": "Beethoven - Violin Sonata No. 1 in D major, Op. 12 - I. Allegro con brio (Menuhin, Baller)",
-"m": {
-"mean_db": -30.7,
-"hf_db": -60.8,
-"flatness": 0.1063,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Beethoven Violin Sonata Op 96, first movement, bars 1-22.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Beethoven_Violin_Sonata_Op_96%2C_first_movement%2C_bars_1-22.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 7962668,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Beethoven_Violin_Sonata_Op_96%2C_first_movement%2C_bars_1-22.wav/Beethoven_Violin_Sonata_Op_96%2C_first_movement%2C_bars_1-22.wav.mp3",
-"license": "Public domain",
-"artist": "Ludwig van Beethoven",
-"desc": "Violin Sonata, Op. 96, first movement, bars 1-22",
-"m": {
-"mean_db": -29.8,
-"hf_db": -58.3,
-"flatness": 0.0354,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Franck Violin Sonata first movement, bars 1-8.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Franck_Violin_Sonata_first_movement%2C_bars_1-8.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 4685868,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cd/Franck_Violin_Sonata_first_movement%2C_bars_1-8.wav/Franck_Violin_Sonata_first_movement%2C_bars_1-8.wav.mp3",
-"license": "Public domain",
-"artist": "Cesar Franck",
-"desc": "Franck Violin Sonata first movement, bars 1-8",
-"m": null,
-"clean": false
-},
-"File:PDP-CH - Adolf Busch, violin and Rudolf Serkin, piano - Violin Sonata in G major, BWV 1021 - Bach - Hmv-db1434-32-1415.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/0/03/PDP-CH_-_Adolf_Busch%2C_violin_and_Rudolf_Serkin%2C_piano_-_Violin_Sonata_in_G_major%2C_BWV_1021_-_Bach_-_Hmv-db1434-32-1415.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 146793287,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/PDP-CH_-_Adolf_Busch%2C_violin_and_Rudolf_Serkin%2C_piano_-_Violin_Sonata_in_G_major%2C_BWV_1021_-_Bach_-_Hmv-db1434-32-1415.flac/PDP-CH_-_Adolf_Busch%2C_violin_and_Rudolf_Serkin%2C_piano_-_Violin_Sonata_in_G_major%2C_BWV_1021_-_Bach_-_Hmv-db1434-32-1415.flac.mp3",
-"license": "Public domain",
-"artist": "",
-"desc": "1st release date: 1930 1st recording date: 24 October 1929 Place of recording: unknown Author(s)/Composer(s): Johann Sebastian Bach (1685-1750) Lyricist(s): none Conductor: none Performer(s): Adolf Busch, violin (1891-1952), Rudolf Serkin, piano (1903-1991) Vocal range: instrumental Title/Work: Viol",
-"m": {
-"mean_db": -29.9,
-"hf_db": -48.8,
-"flatness": 0.2912,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Brahms Violin Sonata in G, 1, bars 235ff.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Brahms_Violin_Sonata_in_G%2C_1%2C_bars_235ff.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 1933356,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/38/Brahms_Violin_Sonata_in_G%2C_1%2C_bars_235ff.wav/Brahms_Violin_Sonata_in_G%2C_1%2C_bars_235ff.wav.mp3",
-"license": "Public domain",
-"artist": "Mozart",
-"desc": "Brahms Violin Sonata in G, 1, bars 235ff",
-"m": null,
-"clean": false
-},
-"File:PDP-CH - Suzanne Gyr - Piano Sonata No. 23 in F minor, Op. 57 - Allegro ma non troppo - Part 1 - Presto - Beethoven - Hmv-db10083-oza1265.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/de/PDP-CH_-_Suzanne_Gyr_-_Piano_Sonata_No._23_in_F_minor%2C_Op._57_-_Allegro_ma_non_troppo_-_Part_1_-_Presto_-_Beethoven_-_Hmv-db10083-oza1265.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 80488721,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/de/PDP-CH_-_Suzanne_Gyr_-_Piano_Sonata_No._23_in_F_minor%2C_Op._57_-_Allegro_ma_non_troppo_-_Part_1_-_Presto_-_Beethoven_-_Hmv-db10083-oza1265.flac/PDP-CH_-_Suzanne_Gyr_-_Piano_Sonata_No._23_in_F_minor%2C_Op._57_-_Allegro_ma_non_troppo_-_Part_1_-_Presto_-_Beethoven_-_Hmv-db10083-oza1265.flac.mp3",
-"license": "Public domain",
-"artist": "",
-"desc": "Label: His Master's Voice Cat. no.: DB 10083 Order number: OZA 12665 Matrix/StamperID: OZA1265-1 1st release date: 1945? 1st recording date: 1945? Place of recording: Switzerland Author(s)/Composer(s): Ludwig van Beethoven (1770-1827) Performer(s): Suzanne Gyr, Piano (1899-1974) Vocal range: Instrum",
-"m": {
-"mean_db": -34.8,
-"hf_db": -57.2,
-"flatness": 0.2522,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:PDP-CH - Suzanne Gyr - Piano Sonata No. 23 in F minor, Op. 57 - Allegro ma non troppo - Part 2 - Presto - Beethoven - Hmv-db10083-oza1266.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/14/PDP-CH_-_Suzanne_Gyr_-_Piano_Sonata_No._23_in_F_minor%2C_Op._57_-_Allegro_ma_non_troppo_-_Part_2_-_Presto_-_Beethoven_-_Hmv-db10083-oza1266.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 121601087,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/PDP-CH_-_Suzanne_Gyr_-_Piano_Sonata_No._23_in_F_minor%2C_Op._57_-_Allegro_ma_non_troppo_-_Part_2_-_Presto_-_Beethoven_-_Hmv-db10083-oza1266.flac/PDP-CH_-_Suzanne_Gyr_-_Piano_Sonata_No._23_in_F_minor%2C_Op._57_-_Allegro_ma_non_troppo_-_Part_2_-_Presto_-_Beethoven_-_Hmv-db10083-oza1266.flac.mp3",
-"license": "Public domain",
-"artist": "",
-"desc": "Label: His Master's Voice Cat. no.: DB 10083 Order number: OZA 1266 Matrix/StamperID: OZA1266-1 1st release date: 1945? 1st recording date: 1945? Place of recording: Switzerland Author(s)/Composer(s): Ludwig van Beethoven (1770-1827) Performer(s): Suzanne Gyr, Piano (1899-1974) Vocal range: Instrume",
-"m": null,
-"clean": false
-},
-"File:Beethoven Appassionata Sonata 3 final bars of Andante.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Beethoven_Appassionata_Sonata_3_final_bars_of_Andante.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 3768364,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/Beethoven_Appassionata_Sonata_3_final_bars_of_Andante.wav/Beethoven_Appassionata_Sonata_3_final_bars_of_Andante.wav.mp3",
-"license": "Public domain",
-"artist": "Ludwig van Beethoven",
-"desc": "Beethoven Appassionata Sonata 3, final bars of andante",
-"m": {
-"mean_db": -33.5,
-"hf_db": -64.4,
-"flatness": 0.071,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-WikiLucas00-serpent.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/LL-Q150_%28fra%29-WikiLucas00-serpent.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 109356,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/LL-Q150_%28fra%29-WikiLucas00-serpent.wav/LL-Q150_%28fra%29-WikiLucas00-serpent.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: WikiLucas00 Recorder: WikiLucas00",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:Crested Serpent eagle.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Crested_Serpent_eagle.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 565804,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e4/Crested_Serpent_eagle.wav/Crested_Serpent_eagle.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Vinay bhat",
-"desc": "Crested serpent eagle (Spilornis cheela) calling out.",
-"m": {
-"mean_db": -44.7,
-"hf_db": -63.7,
-"flatness": 0.1284,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Mecanautes-serpent.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/LL-Q150_%28fra%29-Mecanautes-serpent.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 92972,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b1/LL-Q150_%28fra%29-Mecanautes-serpent.wav/LL-Q150_%28fra%29-Mecanautes-serpent.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Mecanautes Recorder: Mecanautes",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -29.6,
-"hf_db": -41.2,
-"flatness": 0.2317,
-"silence_at": null,
-"secs": 0.720317
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Eihel-serpent.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/LL-Q150_%28fra%29-Eihel-serpent.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 117548,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/LL-Q150_%28fra%29-Eihel-serpent.wav/LL-Q150_%28fra%29-Eihel-serpent.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Eihel Recorder: Eihel",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Aemines2-serpent.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/LL-Q150_%28fra%29-Aemines2-serpent.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 91412,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/LL-Q150_%28fra%29-Aemines2-serpent.wav/LL-Q150_%28fra%29-Aemines2-serpent.wav.mp3",
-"license": "CC BY 4.0",
-"artist": "Speaker: Aemines2 Recorder: Aemines2",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -28.2,
-"hf_db": -47.2,
-"flatness": 0.2099,
-"silence_at": null,
-"secs": 0.853197
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Yug-serpent.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/LL-Q150_%28fra%29-Yug-serpent.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 99604,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8e/LL-Q150_%28fra%29-Yug-serpent.wav/LL-Q150_%28fra%29-Yug-serpent.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Yug Recorder: Yug",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Poslovitch-serpent.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/LL-Q150_%28fra%29-Poslovitch-serpent.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 93938,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/LL-Q150_%28fra%29-Poslovitch-serpent.wav/LL-Q150_%28fra%29-Poslovitch-serpent.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Poslovitch Recorder: Poslovitch",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -25.1,
-"hf_db": -44.6,
-"flatness": 0.2061,
-"silence_at": null,
-"secs": 0.911542
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Loizbec-serpent.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/LL-Q150_%28fra%29-Loizbec-serpent.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 109356,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/LL-Q150_%28fra%29-Loizbec-serpent.wav/LL-Q150_%28fra%29-Loizbec-serpent.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Loizbec Recorder: Loizbec",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:Prelude Op. 28 no. 5.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Prelude_Op._28_no._5.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 816456,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/60/Prelude_Op._28_no._5.mp3/Prelude_Op._28_no._5.mp3.ogg",
-"license": "CC0",
-"artist": "Frederic Chopin",
-"desc": "Recording of music written by Frederic Chopin",
-"m": {
-"mean_db": -19.1,
-"hf_db": -55.5,
-"flatness": 0.0086,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Gershwin - Three Preludes - 1. Allegro ben ritmato e deciso (María Cueva Méndez).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Gershwin_-_Three_Preludes_-_1._Allegro_ben_ritmato_e_deciso_%28Mar%C3%ADa_Cueva_M%C3%A9ndez%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 2562800,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a1/Gershwin_-_Three_Preludes_-_1._Allegro_ben_ritmato_e_deciso_%28Mar%C3%ADa_Cueva_M%C3%A9ndez%29.mp3/Gershwin_-_Three_Preludes_-_1._Allegro_ben_ritmato_e_deciso_%28Mar%C3%ADa_Cueva_M%C3%A9ndez%29.mp3.ogg",
-"license": "Public domain",
-"artist": "María Cueva Méndez",
-"desc": "The first of Gershwin's Three Preludes, played by María Cueva Méndez.",
-"m": null,
-"clean": false
-},
-"File:Prelude Op. 28 no. 22.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Prelude_Op._28_no._22.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 1383720,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a0/Prelude_Op._28_no._22.mp3/Prelude_Op._28_no._22.mp3.ogg",
-"license": "CC0",
-"artist": "Frederic Chopin",
-"desc": "Recording of music written by Frederic Chopin",
-"m": {
-"mean_db": -14.3,
-"hf_db": -48.0,
-"flatness": 0.0066,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Prelude Op. 28 no. 7.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Prelude_Op._28_no._7.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 3254544,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d6/Prelude_Op._28_no._7.mp3/Prelude_Op._28_no._7.mp3.ogg",
-"license": "CC0",
-"artist": "Frederic Chopin",
-"desc": "Recording of music written by Frederic Chopin",
-"m": null,
-"clean": false
-},
-"File:Prelude Op. 28 no. 9.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Prelude_Op._28_no._9.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 1599336,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4b/Prelude_Op._28_no._9.mp3/Prelude_Op._28_no._9.mp3.ogg",
-"license": "CC0",
-"artist": "Frederic Chopin",
-"desc": "Recording of music written by Frederic Chopin",
-"m": {
-"mean_db": -18.9,
-"hf_db": -57.2,
-"flatness": 0.006,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Prelude Op. 28 no. 12.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Prelude_Op._28_no._12.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 1704264,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/Prelude_Op._28_no._12.mp3/Prelude_Op._28_no._12.mp3.ogg",
-"license": "CC0",
-"artist": "Frederic Chopin",
-"desc": "Recording of music written by Frederic Chopin",
-"m": null,
-"clean": false
-},
-"File:Inleiding Quatuor Danel (audio) 3272.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Inleiding_Quatuor_Danel_%28audio%29_3272.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 14602080,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/Inleiding_Quatuor_Danel_%28audio%29_3272.mp3/Inleiding_Quatuor_Danel_%28audio%29_3272.mp3.ogg",
+"size": 27795575,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/Inleiding_Rotterdams_Philharmonisch_Orkest_-_Yannick_N%C3%A9zet-S%C3%A9guin_%28audio%29.mp3/Inleiding_Rotterdams_Philharmonisch_Orkest_-_Yannick_N%C3%A9zet-S%C3%A9guin_%28audio%29.mp3.ogg",
 "license": "CC BY 4.0",
 "artist": "deSingel",
-"desc": "The French pianist Jean-Efflam Bavouzet has won a whole raft of prizes for his recording of Debussy's complete works for solo piano. He shares his heightened awareness of timbre and his rich, transparent sound with Quatuor Danel. That's why we've asked precisely these two performers to play a series",
+"desc": "It has been two years since the young Canadian, Yannick Nézet-Séguin, took over as head conductor from Valery Gergiev in Rotterdam; a position that stirred a lot of expectations. Expectations, which, right from the start, were fuelled with the anticipation of a varied repertoire. Also, the combinati",
 "m": {
-"mean_db": -47.4,
-"hf_db": -67.3,
-"flatness": 0.1851,
+"mean_db": -29.2,
+"hf_db": -50.4,
+"flatness": 0.1588,
 "silence_at": null,
 "secs": 15.0
 },
 "clean": false
 },
-"File:Inleiding Baerten - Zemskov - Bouskova (audio).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Inleiding_Baerten_-_Zemskov_-_Bouskova_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:Beethoven canon from op 101.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Beethoven_canon_from_op_101.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 2998316,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/Beethoven_canon_from_op_101.wav/Beethoven_canon_from_op_101.wav.mp3",
+"license": "Public domain",
+"artist": "Ludwig van Beethoven",
+"desc": "Beethoven canon from piano sonata in A, Op. 101",
+"m": null,
+"clean": false
+},
+"File:Inleiding Hofkapelle München olv Rüdiger Lotter (audio).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Inleiding_Hofkapelle_M%C3%BCnchen_olv_R%C3%BCdiger_Lotter_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/mpeg",
-"size": 35533092,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/Inleiding_Baerten_-_Zemskov_-_Bouskova_%28audio%29.mp3/Inleiding_Baerten_-_Zemskov_-_Bouskova_%28audio%29.mp3.ogg",
+"size": 12464925,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ca/Inleiding_Hofkapelle_M%C3%BCnchen_olv_R%C3%BCdiger_Lotter_%28audio%29.mp3/Inleiding_Hofkapelle_M%C3%BCnchen_olv_R%C3%BCdiger_Lotter_%28audio%29.mp3.ogg",
 "license": "CC BY 4.0",
 "artist": "deSingel",
-"desc": "The use of the harp in chamber music is unusual to say the least. A pity, because this instrument adds invariably delightful sound colours and a touch of the exotic. Prepare to be immediately charmed at this concert. The Czech Jana Bouskova is the grand lady of the harp and has played alongside such",
+"desc": "For the ‘Angel, Devil, Priest’ programme, Rüdiger Lotter and his Hofkapelle München will present a brilliant soloist, the violin player Chouchane Siranossian.We start in Italy with the ‘Devil’: Pietro Antonio Locatelli, the first Italian violinist who, as he illustrated in his Concerto Grosso ‘Il Pi",
+"m": {
+"mean_db": -33.2,
+"hf_db": -42.3,
+"flatness": 0.091,
+"silence_at": null,
+"secs": 15.0
+},
+"clean": false
+},
+"File:Inleiding Juho Pohjonen (audio).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Inleiding_Juho_Pohjonen_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/mpeg",
+"size": 19863226,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5d/Inleiding_Juho_Pohjonen_%28audio%29.mp3/Inleiding_Juho_Pohjonen_%28audio%29.mp3.ogg",
+"license": "CC BY 4.0",
+"artist": "deSingel",
+"desc": "Juho Pohjonen, who is only in his early thirties, is currently one of Scandinavia's leading pianists. His career started early: as an eight-year-old he was already admitted to the talent class at the Sibelius Conservatory. No less a figure than András Schiff described him as one of his favourite stu",
 "m": null,
 "clean": false
 },
-"File:LL-Q150 (fra)-Mecanautes-viol collectif.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/LL-Q150_%28fra%29-Mecanautes-viol_collectif.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 150892,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0c/LL-Q150_%28fra%29-Mecanautes-viol_collectif.wav/LL-Q150_%28fra%29-Mecanautes-viol_collectif.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Mecanautes Recorder: Mecanautes",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
+"File:Inleiding Lautten Compagney Berlin (audio).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Inleiding_Lautten_Compagney_Berlin_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/mpeg",
+"size": 20409516,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Inleiding_Lautten_Compagney_Berlin_%28audio%29.mp3/Inleiding_Lautten_Compagney_Berlin_%28audio%29.mp3.ogg",
+"license": "CC BY 4.0",
+"artist": "deSingel",
+"desc": "Over the past few years, the world-famous violinist Giuliano Carmignola, along with the Venice Baroque Orchestra, has displayed an exceptional talent for performing Vivaldi and Pergolesi: CDs like 'Concerto Veneziano' and 'Concerto Italiano' have sold like hot cakes. In the meantime, the Italian mas",
 "m": {
-"mean_db": -23.7,
-"hf_db": -47.5,
-"flatness": 0.2013,
+"mean_db": -36.7,
+"hf_db": -47.3,
+"flatness": 0.1457,
 "silence_at": null,
-"secs": 1.344694
+"secs": 15.0
 },
 "clean": false
 },
-"File:LL-Q150 (fra)-Mecanautes-viol aggravé.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/LL-Q150_%28fra%29-Mecanautes-viol_aggrav%C3%A9.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 142124,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e7/LL-Q150_%28fra%29-Mecanautes-viol_aggrav%C3%A9.wav/LL-Q150_%28fra%29-Mecanautes-viol_aggrav%C3%A9.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Mecanautes Recorder: Mecanautes",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -22.4,
-"hf_db": -43.1,
-"flatness": 0.1916,
-"silence_at": null,
-"secs": 1.23229
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Mecanautes-viol conjugal.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q150_%28fra%29-Mecanautes-viol_conjugal.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 142700,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4c/LL-Q150_%28fra%29-Mecanautes-viol_conjugal.wav/LL-Q150_%28fra%29-Mecanautes-viol_conjugal.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Mecanautes Recorder: Mecanautes",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
+"File:Inleiding Café Zimmermann (audio).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Inleiding_Caf%C3%A9_Zimmermann_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/mpeg",
+"size": 21694654,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/Inleiding_Caf%C3%A9_Zimmermann_%28audio%29.mp3/Inleiding_Caf%C3%A9_Zimmermann_%28audio%29.mp3.ogg",
+"license": "CC BY 4.0",
+"artist": "deSingel",
+"desc": "The publication of Vivaldi's 'Estro Armonico' in 1711 was a cluster bomb that caused a revolution in baroque instrumental music. Bach was so impressed by it that he reworked six of his twelve concerti. The excitement it caused at the time is still understandable to this day. Although some sections a",
 "m": null,
 "clean": false
 },
-"File:LL-Q1860 (eng)-Vealhurl-violist (viol).wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/67/LL-Q1860_%28eng%29-Vealhurl-violist_%28viol%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 125740,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/67/LL-Q1860_%28eng%29-Vealhurl-violist_%28viol%29.wav/LL-Q1860_%28eng%29-Vealhurl-violist_%28viol%29.wav.mp3",
+"File:Biber Sonata XI 1 as written.flac": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Biber_Sonata_XI_1_as_written.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/x-flac",
+"size": 307861,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Biber_Sonata_XI_1_as_written.flac/Biber_Sonata_XI_1_as_written.flac.mp3",
 "license": "CC BY-SA 4.0",
-"artist": "Speaker: Vealhurl Recorder: Vealhurl",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
+"artist": "Flopinot2012",
+"desc": "Three bars of Biber's \"Rosenkrantzsonata\" n°11, as written, reconstructed for solo violin through a software by the user",
 "m": {
-"mean_db": -23.2,
-"hf_db": -50.1,
-"flatness": 0.1219,
+"mean_db": -35.6,
+"hf_db": -55.9,
+"flatness": 0.1973,
 "silence_at": null,
-"secs": 0.990136
+"secs": 5.553424
 },
 "clean": false
 },
-"File:LL-Q150 (fra)-Lepticed7-viol conjugal.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/82/LL-Q150_%28fra%29-Lepticed7-viol_conjugal.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 125740,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/LL-Q150_%28fra%29-Lepticed7-viol_conjugal.wav/LL-Q150_%28fra%29-Lepticed7-viol_conjugal.wav.mp3",
+"File:Biber Sonata XI 1 as heard.flac": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Biber_Sonata_XI_1_as_heard.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/x-flac",
+"size": 307202,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1a/Biber_Sonata_XI_1_as_heard.flac/Biber_Sonata_XI_1_as_heard.flac.mp3",
 "license": "CC BY-SA 4.0",
-"artist": "Speaker: Lepticed7 Recorder: Lepticed7",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
+"artist": "Flopinot2012",
+"desc": "Three bars of Biber's \"Rosenkrantzsonata\" n°XI, as heard, reconstructed for solo violin through a software, by the user",
 "m": null,
 "clean": false
 },
-"File:LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-viol conjugal.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-viol_conjugal.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 131116,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-viol_conjugal.wav/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-viol_conjugal.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Jérémy-Günther-Heinz Jähnick Recorder: Jérémy-Günther-Heinz Jähnick",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
+"File:\"Jail Harmonica Blues\" from the America's Army 3 soundtrack.mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%22Jail_Harmonica_Blues%22_from_the_America%27s_Army_3_soundtrack.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/mpeg",
+"size": 2117216,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cf/%22Jail_Harmonica_Blues%22_from_the_America%27s_Army_3_soundtrack.mp3/%22Jail_Harmonica_Blues%22_from_the_America%27s_Army_3_soundtrack.mp3.ogg",
+"license": "Public domain",
+"artist": "US Army",
+"desc": "America's Army 3 - Jail Harmonica Blues",
 "m": {
-"mean_db": -25.1,
-"hf_db": -55.0,
-"flatness": 0.115,
+"mean_db": -20.4,
+"hf_db": -45.9,
+"flatness": 0.0475,
 "silence_at": null,
-"secs": 1.200544
+"secs": 15.0
 },
-"clean": false
+"clean": true
 },
-"File:LL-Q150 (fra)-Mecanautes-viol en réunion.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/LL-Q150_%28fra%29-Mecanautes-viol_en_r%C3%A9union.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 126316,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/LL-Q150_%28fra%29-Mecanautes-viol_en_r%C3%A9union.wav/LL-Q150_%28fra%29-Mecanautes-viol_en_r%C3%A9union.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Mecanautes Recorder: Mecanautes",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
+"File:Inleiding Ensemble Vintage Köln & Ariadne Daskalakis (audio).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Inleiding_Ensemble_Vintage_K%C3%B6ln_%26_Ariadne_Daskalakis_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/mpeg",
+"size": 11788252,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Inleiding_Ensemble_Vintage_K%C3%B6ln_%26_Ariadne_Daskalakis_%28audio%29.mp3/Inleiding_Ensemble_Vintage_K%C3%B6ln_%26_Ariadne_Daskalakis_%28audio%29.mp3.ogg",
+"license": "CC BY 4.0",
+"artist": "deSingel",
+"desc": "The skilled violin playing of Heinrich Ignaz Franz Biber was unprecedented for his time, but also for ours. He combined this talent with an experimental drive that is equally remarkable. An anthology of his ‘Rosary Sonatas’ is the perfect opener for a series on violin virtuosity in the Baroque era. ",
 "m": null,
 "clean": false
 },
-"File:LL-Q1860 (eng)-Flame, not lame-chesterfield.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/0/01/LL-Q1860_%28eng%29-Flame%2C_not_lame-chesterfield.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:LL-Q1860 (eng)-Flame, not lame-harpoon gun.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/LL-Q1860_%28eng%29-Flame%2C_not_lame-harpoon_gun.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
-"size": 125228,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/LL-Q1860_%28eng%29-Flame%2C_not_lame-chesterfield.wav/LL-Q1860_%28eng%29-Flame%2C_not_lame-chesterfield.wav.mp3",
+"size": 111660,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/LL-Q1860_%28eng%29-Flame%2C_not_lame-harpoon_gun.wav/LL-Q1860_%28eng%29-Flame%2C_not_lame-harpoon_gun.wav.mp3",
 "license": "CC0",
 "artist": "Speaker: Flame, not lame Recorder: Flame, not lame",
 "desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": {
-"mean_db": -25.9,
-"hf_db": -36.9,
-"flatness": 0.2394,
+"mean_db": -29.5,
+"hf_db": -57.4,
+"flatness": 0.1663,
 "silence_at": null,
-"secs": 1.058934
+"secs": 0.953061
 },
 "clean": false
 },
-"File:LL-Q150 (fra)-Mecanautes-chesterfield.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q150_%28fra%29-Mecanautes-chesterfield.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 133932,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/23/LL-Q150_%28fra%29-Mecanautes-chesterfield.wav/LL-Q150_%28fra%29-Mecanautes-chesterfield.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Mecanautes Recorder: Mecanautes",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-WikiLucas00-vielle à roue.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/LL-Q150_%28fra%29-WikiLucas00-vielle_%C3%A0_roue.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 109356,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dc/LL-Q150_%28fra%29-WikiLucas00-vielle_%C3%A0_roue.wav/LL-Q150_%28fra%29-WikiLucas00-vielle_%C3%A0_roue.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: WikiLucas00 Recorder: WikiLucas00",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -20.3,
-"hf_db": -43.7,
-"flatness": 0.1391,
-"silence_at": null,
-"secs": 0.900385
-},
-"clean": false
-},
-"File:Orgeln i fest och glädje I - SMV - MMG7 0051.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Orgeln_i_fest_och_gl%C3%A4dje_I_-_SMV_-_MMG7_0051.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 526464044,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e6/Orgeln_i_fest_och_gl%C3%A4dje_I_-_SMV_-_MMG7_0051.wav/Orgeln_i_fest_och_gl%C3%A4dje_I_-_SMV_-_MMG7_0051.wav.mp3",
-"license": "Public domain",
-"artist": "",
-"desc": "Två visor (Walther von der Vogelwiede ca 1165-ca 1230); Balata \"Angelica beltá\" (Francesco Landino); Lonc le rieu de la fontaine (Anonymus 1200-talet); Hymn \"Verbum bonum\" (Anonymus 1200-talet); Tvåstämmiga danser (Anonymus 1200-talet); Ductia e estampie (Anonymus 1200-talet); Tre danser: A) Lamento",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Jules78120-Vieille-Église-en-Yvelines.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/LL-Q150_%28fra%29-Jules78120-Vieille-%C3%89glise-en-Yvelines.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 133932,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ca/LL-Q150_%28fra%29-Jules78120-Vieille-%C3%89glise-en-Yvelines.wav/LL-Q150_%28fra%29-Jules78120-Vieille-%C3%89glise-en-Yvelines.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Jules78120 Recorder: Jules78120",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -36.5,
-"hf_db": -52.1,
-"flatness": 0.082,
-"silence_at": null,
-"secs": 1.21229
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-vielle à roue.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/95/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-vielle_%C3%A0_roue.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 100908,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/95/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-vielle_%C3%A0_roue.wav/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-vielle_%C3%A0_roue.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Jérémy-Günther-Heinz Jähnick Recorder: Jérémy-Günther-Heinz Jähnick",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Poslovitch-Vieille-Castille.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/2/25/LL-Q150_%28fra%29-Poslovitch-Vieille-Castille.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 115988,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/LL-Q150_%28fra%29-Poslovitch-Vieille-Castille.wav/LL-Q150_%28fra%29-Poslovitch-Vieille-Castille.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Poslovitch Recorder: Poslovitch",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -27.7,
-"hf_db": -44.5,
-"flatness": 0.2533,
-"silence_at": null,
-"secs": 1.109342
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Jules78120-église Saint-Gilles de Vieille-église-en-Yvelines.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/LL-Q150_%28fra%29-Jules78120-%C3%A9glise_Saint-Gilles_de_Vieille-%C3%A9glise-en-Yvelines.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 289580,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/LL-Q150_%28fra%29-Jules78120-%C3%A9glise_Saint-Gilles_de_Vieille-%C3%A9glise-en-Yvelines.wav/LL-Q150_%28fra%29-Jules78120-%C3%A9glise_Saint-Gilles_de_Vieille-%C3%A9glise-en-Yvelines.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Jules78120 Recorder: Jules78120",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Jules78120-vieille France.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/LL-Q150_%28fra%29-Jules78120-vieille_France.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 117548,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8e/LL-Q150_%28fra%29-Jules78120-vieille_France.wav/LL-Q150_%28fra%29-Jules78120-vieille_France.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Jules78120 Recorder: Jules78120",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -28.9,
-"hf_db": -38.2,
-"flatness": 0.2533,
-"silence_at": null,
-"secs": 0.982109
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Baidax-Vieille Capitale.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/10/LL-Q150_%28fra%29-Baidax-Vieille_Capitale.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 103980,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/LL-Q150_%28fra%29-Baidax-Vieille_Capitale.wav/LL-Q150_%28fra%29-Baidax-Vieille_Capitale.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Baidax Recorder: Baidax",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:Pingsha Luoyan.ogg": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Pingsha_Luoyan.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "application/ogg",
-"size": 4292137,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5a/Pingsha_Luoyan.ogg/Pingsha_Luoyan.ogg.mp3",
-"license": "CC BY 2.5",
-"artist": "No machine-readable author provided. CharlieHuang~commonswiki assumed (based on copyright claims).",
-"desc": "Name of piece: 《平沙落鴈》 Pingsha Luoyan [Wild Geese Descending on the Sandbank] Original source of score: 【蕉庵琴譜】 Jiao'an Qinpu (1868) Instrument: Guqin Musician: Charlie Huang Recording location: Shaoyun Xuan, Birmingham, United Kingdom Recording time: 23rd April 2006",
-"m": {
-"mean_db": -25.1,
-"hf_db": -58.5,
-"flatness": 0.0464,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:LL-Q150 (fra)-Lyokoï-vieille chouette.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/52/LL-Q150_%28fra%29-Lyoko%C3%AF-vieille_chouette.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 115988,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/LL-Q150_%28fra%29-Lyoko%C3%AF-vieille_chouette.wav/LL-Q150_%28fra%29-Lyoko%C3%AF-vieille_chouette.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Lyokoï Recorder: Lyokoï",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:Remarks by South Korean President Chun Doo-hwan during White House Departure Ceremony (February 2, 1981).wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Remarks_by_South_Korean_President_Chun_Doo-hwan_during_White_House_Departure_Ceremony_%28February_2%2C_1981%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 15793004,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/21/Remarks_by_South_Korean_President_Chun_Doo-hwan_during_White_House_Departure_Ceremony_%28February_2%2C_1981%29.wav/Remarks_by_South_Korean_President_Chun_Doo-hwan_during_White_House_Departure_Ceremony_%28February_2%2C_1981%29.wav.mp3",
-"license": "Public domain",
-"artist": "Ronald Reagan Presidential Library",
-"desc": "This item was produced or created on February 2, 1981. The creator compiled or maintained the parent series, Presidential Audio Recordings, between January 20, 1981–January 20, 1989.",
-"m": {
-"mean_db": -25.6,
-"hf_db": -49.4,
-"flatness": 0.0619,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Remarks by President Ronald Reagan during departure ceremony for President Chun Doo Hwan of Korea (February 2, 1981).wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Remarks_by_President_Ronald_Reagan_during_departure_ceremony_for_President_Chun_Doo_Hwan_of_Korea_%28February_2%2C_1981%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 72751548,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/Remarks_by_President_Ronald_Reagan_during_departure_ceremony_for_President_Chun_Doo_Hwan_of_Korea_%28February_2%2C_1981%29.wav/Remarks_by_President_Ronald_Reagan_during_departure_ceremony_for_President_Chun_Doo_Hwan_of_Korea_%28February_2%2C_1981%29.wav.mp3",
-"license": "Public domain",
-"artist": "Ronald Reagan Presidential Library",
-"desc": "This item was produced or created on February 2, 1981. The creator compiled or maintained the parent series, Presidential Audio Recordings, between January 20, 1981–January 20, 1989.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Assassas77-qin.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/49/LL-Q150_%28fra%29-Assassas77-qin.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 76588,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/49/LL-Q150_%28fra%29-Assassas77-qin.wav/LL-Q150_%28fra%29-Assassas77-qin.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Assassas77 Recorder: Assassas77",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -34.4,
-"hf_db": -46.6,
-"flatness": 0.3026,
-"silence_at": null,
-"secs": 0.560068
-},
-"clean": false
-},
-"File:LL-Q1860 (eng)-Typheuss-Qin.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/2/24/LL-Q1860_%28eng%29-Typheuss-Qin.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 84780,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/LL-Q1860_%28eng%29-Typheuss-Qin.wav/LL-Q1860_%28eng%29-Typheuss-Qin.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Typheuss Recorder: Typheuss",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -35.3,
-"hf_db": -56.5,
-"flatness": 0.321,
-"silence_at": null,
-"secs": 0.721927
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-Assassas77-Qin.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q150_%28fra%29-Assassas77-Qin.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 84780,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8d/LL-Q150_%28fra%29-Assassas77-Qin.wav/LL-Q150_%28fra%29-Assassas77-Qin.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Assassas77 Recorder: Assassas77",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:Remarks by President Ronald Reagan during departure ceremony for President Chun Doo Hwan of Korea. South Lawn. - DPLA - 805489bdda1ca6dcd2fb2ce309e88d26.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Remarks_by_President_Ronald_Reagan_during_departure_ceremony_for_President_Chun_Doo_Hwan_of_Korea._South_Lawn._-_DPLA_-_805489bdda1ca6dcd2fb2ce309e88d26.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:Sonatina Harp (Antti Luode).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sonatina_Harp_%28Antti_Luode%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/mpeg",
-"size": 6739678,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Remarks_by_President_Ronald_Reagan_during_departure_ceremony_for_President_Chun_Doo_Hwan_of_Korea._South_Lawn._-_DPLA_-_805489bdda1ca6dcd2fb2ce309e88d26.mp3/Remarks_by_President_Ronald_Reagan_during_departure_ceremony_for_President_Chun_Doo_Hwan_of_Korea._South_Lawn._-_DPLA_-_805489bdda1ca6dcd2fb2ce309e88d26.mp3.ogg",
-"license": "Public domain",
-"artist": "Department of Defense. Defense Communications Agency. White House Communications Agency. 1962-6/25/1991",
-"desc": "",
-"m": {
-"mean_db": -32.6,
-"hf_db": -51.3,
-"flatness": 0.111,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:LL-Q9292 (aze)-Allahverdi Verdizade-qın.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/LL-Q9292_%28aze%29-Allahverdi_Verdizade-q%C4%B1n.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 76588,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c5/LL-Q9292_%28aze%29-Allahverdi_Verdizade-q%C4%B1n.wav/LL-Q9292_%28aze%29-Allahverdi_Verdizade-q%C4%B1n.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Allahverdi Verdizade Recorder: Allahverdi Verdizade",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:Remarks by President Ronald Reagan at photo op session with President Chun Doo Hwan of Korea. Oval Office. - DPLA - 864e51fc9b6010842aa89e57415ed034.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Remarks_by_President_Ronald_Reagan_at_photo_op_session_with_President_Chun_Doo_Hwan_of_Korea._Oval_Office._-_DPLA_-_864e51fc9b6010842aa89e57415ed034.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 4378209,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6f/Remarks_by_President_Ronald_Reagan_at_photo_op_session_with_President_Chun_Doo_Hwan_of_Korea._Oval_Office._-_DPLA_-_864e51fc9b6010842aa89e57415ed034.mp3/Remarks_by_President_Ronald_Reagan_at_photo_op_session_with_President_Chun_Doo_Hwan_of_Korea._Oval_Office._-_DPLA_-_864e51fc9b6010842aa89e57415ed034.mp3.ogg",
-"license": "Public domain",
-"artist": "Department of Defense. Defense Communications Agency. White House Communications Agency. 1962-6/25/1991",
-"desc": "",
-"m": {
-"mean_db": -26.0,
-"hf_db": -61.2,
-"flatness": 0.0458,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:CC0-CH - London Brass Players - A Trumpet Voluntary - Jeremiah Clarke - Columbia-dx1536-cax10357.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/75/CC0-CH_-_London_Brass_Players_-_A_Trumpet_Voluntary_-_Jeremiah_Clarke_-_Columbia-dx1536-cax10357.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 53445574,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/75/CC0-CH_-_London_Brass_Players_-_A_Trumpet_Voluntary_-_Jeremiah_Clarke_-_Columbia-dx1536-cax10357.flac/CC0-CH_-_London_Brass_Players_-_A_Trumpet_Voluntary_-_Jeremiah_Clarke_-_Columbia-dx1536-cax10357.flac.mp3",
-"license": "Public domain",
-"artist": "",
-"desc": "Title/Work: A Trumpet Voluntary Content: - Genre(s): Chamber music Author(s)/(Composer(s): Henry Purcell (1659-1695) (in fact the work of Jeremiah Clarke (1674-1707)) Music arranger(s): none Lyricist(s): none Performer(s): London Brass Players; Trumpet: Harry Mortimer (1902-1992); Organ: Reginald Fo",
-"m": null,
-"clean": false
-},
-"File:Good King Wenceslas and His Merry Band - Airmen of Note - United States Air Force Band.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Good_King_Wenceslas_and_His_Merry_Band_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 11433547,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Good_King_Wenceslas_and_His_Merry_Band_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3/Good_King_Wenceslas_and_His_Merry_Band_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3.ogg",
-"license": "Public domain",
-"artist": "Composition: traditional; Arrangement: SMSgt Mike Crotty; Performance: United States Air Force Band, Airmen of Note; Rec",
-"desc": "\"Good King Wenceslas and His Merry Band\" performed by the Airmen of Note of the United States Air Force Band. Track 1 from Christmas Time is Here (1998). Recorded at the Center For The Arts, George Mason University, January 24-27, 1998. Credits: Alto Saxophone – Technical Sergeant Andy Axelrad* Alto",
-"m": {
-"mean_db": -26.5,
-"hf_db": -41.3,
-"flatness": 0.1099,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:December Makes Me Feel This Way - Airmen of Note - United States Air Force Band.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/December_Makes_Me_Feel_This_Way_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 22259794,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/December_Makes_Me_Feel_This_Way_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3/December_Makes_Me_Feel_This_Way_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3.ogg",
-"license": "Public domain",
-"artist": "Composition: George Frederick Handel; Arrangement: TSgt Alan Baylock; Performance: United States Air Force Band, Airmen ",
-"desc": "\"December Makes Me Feel This Way\" (\"Joy to the World\") performed by the Airmen of Note of the United States Air Force Band. Track 6 from Christmas Time is Here (1998). Recorded at the Center For The Arts, George Mason University, January 24-27, 1998. Credits: Alto Saxophone – Technical Sergeant Andy",
-"m": {
-"mean_db": -28.6,
-"hf_db": -40.1,
-"flatness": 0.1208,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Away in a Manger - Airmen of Note - United States Air Force Band.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Away_in_a_Manger_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 15222172,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6c/Away_in_a_Manger_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3/Away_in_a_Manger_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3.ogg",
-"license": "Public domain",
-"artist": "Composition: James Murray; Arrangement: TSgt Alan Baylock; Performance: United States Air Force Band, Airmen of Note; Re",
-"desc": "\"Away in a Manger\" (jazz rendition) performed by the Airmen of Note of the United States Air Force Band. Track 10 from Christmas Time is Here (1998). Recorded at the Center For The Arts, George Mason University, January 24-27, 1998. Credits: Alto Saxophone – Technical Sergeant Andy Axelrad* Alto Sax",
-"m": null,
-"clean": false
-},
-"File:Siegfried's Horn Call.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Siegfried%27s_Horn_Call.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 1507372,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cd/Siegfried%27s_Horn_Call.wav/Siegfried%27s_Horn_Call.wav.mp3",
-"license": "Public domain",
-"artist": "Wagner",
-"desc": "Siegfried's Horn Call",
-"m": {
-"mean_db": -36.9,
-"hf_db": -78.5,
-"flatness": 0.2835,
-"silence_at": 3.827551,
-"secs": 8.540363
-},
-"clean": false
-},
-"File:Siegfried's Horn Call E flat version 01.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Siegfried%27s_Horn_Call_E_flat_version_01.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 2146348,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/Siegfried%27s_Horn_Call_E_flat_version_01.wav/Siegfried%27s_Horn_Call_E_flat_version_01.wav.mp3",
-"license": "Public domain",
-"artist": "Wagner",
-"desc": "Siegfried's Horn Call E flat version",
-"m": null,
-"clean": false
-},
-"File:Call to Adventure (ISRC USUAN1300022).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Call_to_Adventure_%28ISRC_USUAN1300022%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 9894055,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Call_to_Adventure_%28ISRC_USUAN1300022%29.mp3/Call_to_Adventure_%28ISRC_USUAN1300022%29.mp3.ogg",
+"size": 4451932,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/72/Sonatina_Harp_%28Antti_Luode%29.mp3/Sonatina_Harp_%28Antti_Luode%29.mp3.ogg",
 "license": "CC BY 3.0",
-"artist": "Kevin MacLeod",
-"desc": "Call to Adventure Call to Adventure Kevin MacLeod (incompetech.com)Licensed under Creative Commons: By Attribution 3.0 Licensehttps://creativecommons.org/licenses/by/3.0/",
-"m": {
-"mean_db": -23.3,
-"hf_db": -46.6,
-"flatness": 0.0379,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Trent Horn - Catholicism and science.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Trent_Horn_-_Catholicism_and_science.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 16440560,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Trent_Horn_-_Catholicism_and_science.wav/Trent_Horn_-_Catholicism_and_science.wav.mp3",
-"license": "CC BY 3.0",
-"artist": "ReasonTV",
-"desc": "Christian apologist Trent Horn on catholicism and science, and how religion could encourage discovery.",
+"artist": "Antti Luode",
+"desc": "\"Sonatina Harp\" by Antti Luode",
 "m": null,
 "clean": false
 },
-"File:Pararira v1 - Horn 2 No Mute (G).wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Pararira_v1_-_Horn_2_No_Mute_%28G%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 1062776,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2c/Pararira_v1_-_Horn_2_No_Mute_%28G%29.wav/Pararira_v1_-_Horn_2_No_Mute_%28G%29.wav.mp3",
-"license": "CC0",
-"artist": "AdamYawe",
-"desc": "Horn 2 On the Pararira Matatu horn musical instrument designed by Adam Yawe. Recording Engineer - Kimina",
-"m": {
-"mean_db": -17.8,
-"hf_db": -42.4,
-"flatness": 0.1735,
-"silence_at": null,
-"secs": 5.534875
-},
-"clean": false
-},
-"File:Pararira v1 - Horn 3 No Mute (F-).wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Pararira_v1_-_Horn_3_No_Mute_%28F-%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 1267004,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Pararira_v1_-_Horn_3_No_Mute_%28F-%29.wav/Pararira_v1_-_Horn_3_No_Mute_%28F-%29.wav.mp3",
-"license": "CC0",
-"artist": "AdamYawe",
-"desc": "Horn 3 On the Pararira Matatu horn musical instrument designed by Adam Yawe. Recording Engineer - Kimina",
-"m": {
-"mean_db": -23.4,
-"hf_db": -41.0,
-"flatness": 0.1786,
-"silence_at": null,
-"secs": 6.596621
-},
-"clean": false
-},
-"File:LL-Q1860 (eng)-N0tc0unting-tibetan buddhism.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q1860_%28eng%29-N0tc0unting-tibetan_buddhism.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 105492,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/LL-Q1860_%28eng%29-N0tc0unting-tibetan_buddhism.wav/LL-Q1860_%28eng%29-N0tc0unting-tibetan_buddhism.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: N0tc0unting Recorder: N0tc0unting",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:274316 the-very-real-horst ghanta-leather-mallet-2015-05-16.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/274316_the-very-real-horst_ghanta-leather-mallet-2015-05-16.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 8702690,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cf/274316_the-very-real-horst_ghanta-leather-mallet-2015-05-16.wav/274316_the-very-real-horst_ghanta-leather-mallet-2015-05-16.wav.mp3",
-"license": "CC0",
-"artist": "the_very_Real_Horst",
-"desc": "Ganta or ghanta is an Indian bell used in Hindu rituals. The same term is also used to describe Buddhist bells. The bell is generally made out of brass. Together with the Dorje it is used in Buddhist ceremonies. The Ghanta and Dorje are the principle ritual objects of Tantric Buddhism. As with all o",
-"m": {
-"mean_db": -10.5,
-"hf_db": -35.1,
-"flatness": 0.0865,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:LL-Q1860 (eng)-Vealhurl-Tibetan Buddhism.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/LL-Q1860_%28eng%29-Vealhurl-Tibetan_Buddhism.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 143916,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cd/LL-Q1860_%28eng%29-Vealhurl-Tibetan_Buddhism.wav/LL-Q1860_%28eng%29-Vealhurl-Tibetan_Buddhism.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Vealhurl Recorder: Vealhurl",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Benoît Prieur-Concertina, rencontres estivales autour des enfermements.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/91/LL-Q150_%28fra%29-Beno%C3%AEt_Prieur-Concertina%2C_rencontres_estivales_autour_des_enfermements.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 394516,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/LL-Q150_%28fra%29-Beno%C3%AEt_Prieur-Concertina%2C_rencontres_estivales_autour_des_enfermements.wav/LL-Q150_%28fra%29-Beno%C3%AEt_Prieur-Concertina%2C_rencontres_estivales_autour_des_enfermements.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Benoît Prieur Recorder: Benoît Prieur",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -31.0,
-"hf_db": -45.8,
-"flatness": 0.1992,
-"silence_at": null,
-"secs": 4.242744
-},
-"clean": false
-},
-"File:Scotch reels (Prince, 1909).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Scotch_reels_%28Prince%2C_1909%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:Evening Fall (Harp) (ISRC USUAN1100236).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Evening_Fall_%28Harp%29_%28ISRC_USUAN1100236%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/mpeg",
-"size": 2220032,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Scotch_reels_%28Prince%2C_1909%29.mp3/Scotch_reels_%28Prince%2C_1909%29.mp3.ogg",
-"license": "Public domain",
-"artist": "Alexander Prince",
-"desc": "Notes: Edison Standard Record: 10200. Year of release from \"The Edison Phonograph Monthly,\" v.7 (1909). Concertina solo with piano accompaniment. Collection: Todd collection.",
-"m": null,
-"clean": false
-},
-"File:251756 drewhulva cta-redline-pass.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/54/251756_drewhulva_cta-redline-pass.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 2084918,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/251756_drewhulva_cta-redline-pass.wav/251756_drewhulva_cta-redline-pass.wav.mp3",
-"license": "CC0",
-"artist": "DrewHulva",
-"desc": "The CTA (Chicago Transit Authority) elevated \"el\" Red Line passing north bound after the Addison stop. Recorded with a CAD M179 into a Marantz PMD661 MK II field recorder.",
+"size": 4759305,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e2/Evening_Fall_%28Harp%29_%28ISRC_USUAN1100236%29.mp3/Evening_Fall_%28Harp%29_%28ISRC_USUAN1100236%29.mp3.ogg",
+"license": "CC BY 3.0",
+"artist": "Evening Fall (Harp) Kevin MacLeod",
+"desc": "Evening Fall (Harp) Harp \"duet\"... where the harps never actually play together. Impromptu",
 "m": {
-"mean_db": -22.2,
-"hf_db": -50.6,
-"flatness": 0.0393,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:LL-Q150 (fra)-Sagnamadr-concertina.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/54/LL-Q150_%28fra%29-Sagnamadr-concertina.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 97556,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/LL-Q150_%28fra%29-Sagnamadr-concertina.wav/LL-Q150_%28fra%29-Sagnamadr-concertina.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Sagnamadr Recorder: Sagnamadr",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -29.0,
-"hf_db": -43.6,
-"flatness": 0.2164,
-"silence_at": null,
-"secs": 0.904354
-},
-"clean": false
-},
-"File:LL-Q1860 (eng)-Vealhurl-concertina.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q1860_%28eng%29-Vealhurl-concertina.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 133932,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/98/LL-Q1860_%28eng%29-Vealhurl-concertina.wav/LL-Q1860_%28eng%29-Vealhurl-concertina.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Vealhurl Recorder: Vealhurl",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q1860 (eng)-Liyah26-CTA Holiday Train.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/LL-Q1860_%28eng%29-Liyah26-CTA_Holiday_Train.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 170028,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/LL-Q1860_%28eng%29-Liyah26-CTA_Holiday_Train.wav/LL-Q1860_%28eng%29-Liyah26-CTA_Holiday_Train.wav.mp3",
-"license": "CC BY 4.0",
-"artist": "Speaker: Liyah26 Recorder: Liyah26",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -28.2,
-"hf_db": -44.0,
-"flatness": 0.0876,
-"silence_at": null,
-"secs": 1.597891
-},
-"clean": false
-},
-"File:LL-Q7026 (cat)-Marvives-concertina.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/LL-Q7026_%28cat%29-Marvives-concertina.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 142124,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/LL-Q7026_%28cat%29-Marvives-concertina.wav/LL-Q7026_%28cat%29-Marvives-concertina.wav.mp3",
-"license": "CC0",
-"artist": "Speaker: Marvives Recorder: Marvives",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:LL-Q1860 (eng)-Vealhurl-Tower of Babel.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/LL-Q1860_%28eng%29-Vealhurl-Tower_of_Babel.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 129836,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/LL-Q1860_%28eng%29-Vealhurl-Tower_of_Babel.wav/LL-Q1860_%28eng%29-Vealhurl-Tower_of_Babel.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: Vealhurl Recorder: Vealhurl",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -27.1,
-"hf_db": -61.7,
-"flatness": 0.1675,
-"silence_at": null,
-"secs": 1.166372
-},
-"clean": false
-},
-"File:Dizzy Accordion - SMV - 78F 0678A.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Dizzy_Accordion_-_SMV_-_78F_0678A.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 47564956,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fb/Dizzy_Accordion_-_SMV_-_78F_0678A.wav/Dizzy_Accordion_-_SMV_-_78F_0678A.wav.mp3",
-"license": "CC0",
-"artist": "",
-"desc": "Medverkande: Ragnar Sundquist och Sven Hylén Matrisnummer: £ Sto 5105-2 Samling: Stig Petterssons samling (Svenskt visarkiv)",
-"m": null,
-"clean": false
-},
-"File:Oroitz Maiz - Praeludium XIV.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Oroitz_Maiz_-_Praeludium_XIV.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 56998762,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6b/Oroitz_Maiz_-_Praeludium_XIV.wav/Oroitz_Maiz_-_Praeludium_XIV.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Xumariroca",
-"desc": "L'acordionista Oroitz Maiz interpretant Prelude & Fugue XIV in F-sharp minor de J. S. Bach.",
-"m": {
-"mean_db": -31.8,
-"hf_db": -60.1,
-"flatness": 0.0591,
+"mean_db": -23.7,
+"hf_db": -57.0,
+"flatness": 0.0168,
 "silence_at": null,
 "secs": 15.0,
 "start": 30
 },
 "clean": true
 },
-"File:Suara Akordeon Melayu 1.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Suara_Akordeon_Melayu_1.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 10701678,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c1/Suara_Akordeon_Melayu_1.wav/Suara_Akordeon_Melayu_1.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "TRyo11",
-"desc": "Suara Akordeon Melayu",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-WikiLucas00-accordions.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/LL-Q150_%28fra%29-WikiLucas00-accordions.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 101164,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/LL-Q150_%28fra%29-WikiLucas00-accordions.wav/LL-Q150_%28fra%29-WikiLucas00-accordions.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: WikiLucas00 Recorder: WikiLucas00",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -23.4,
-"hf_db": -56.7,
-"flatness": 0.2252,
-"silence_at": null,
-"secs": 0.801066
-},
-"clean": false
-},
-"File:Amalgamated Meat Cutters and Butcher Workmen of North America, Local No. 427, AFL, et al. v. Fairlawn Meats, Inc. (Case 41) - San Diego Building Trades Coucil et al. v. J. S. Garmon - DPLA - 74d58bca2c74191a94663ee9814c46f0.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Amalgamated_Meat_Cutters_and_Butcher_Workmen_of_North_America%2C_Local_No._427%2C_AFL%2C_et_al._v._Fairlawn_Meats%2C_Inc._%28Case_41%29_-_San_Diego_Building_Trades_Coucil_et_al._v._J._S._Garmon_-_DPLA_-_74d58bca2c74191a94663ee9814c46f0.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:Tin Roof Blues - Victor 19170 - The Original Memphis Five.mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Tin_Roof_Blues_-_Victor_19170_-_The_Original_Memphis_Five.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/mpeg",
-"size": 21455934,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d5/Amalgamated_Meat_Cutters_and_Butcher_Workmen_of_North_America%2C_Local_No._427%2C_AFL%2C_et_al._v._Fairlawn_Meats%2C_Inc._%28Case_41%29_-_San_Diego_Building_Trades_Coucil_et_al._v._J._S._Garmon_-_DPLA_-_74d58bca2c74191a94663ee9814c46f0.mp3/Amalgamated_Meat_Cutters_and_Butcher_Workmen_of_North_America%2C_Local_No._427%2C_AFL%2C_et_al._v._Fairlawn_Meats%2C_Inc._%28Case_41%29_-_San_Diego_Building_Trades_Coucil_et_al._v._J._S._Garmon_-_DPLA_-_74d58bca2c74191a94663ee9814c46f0.mp3.ogg",
+"size": 7279725,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/Tin_Roof_Blues_-_Victor_19170_-_The_Original_Memphis_Five.mp3/Tin_Roof_Blues_-_Victor_19170_-_The_Original_Memphis_Five.mp3.ogg",
 "license": "Public domain",
-"artist": "Supreme Court of the United States. Office of the Marshal. 1867",
-"desc": "",
-"m": null,
-"clean": false
-},
-"File:Potpurri av bröllopsdanser från Rågö - SMV - SVA BB 7811 01.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Potpurri_av_br%C3%B6llopsdanser_fr%C3%A5n_R%C3%A5g%C3%B6_-_SMV_-_SVA_BB_7811_01.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 106869088,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1c/Potpurri_av_br%C3%B6llopsdanser_fr%C3%A5n_R%C3%A5g%C3%B6_-_SMV_-_SVA_BB_7811_01.wav/Potpurri_av_br%C3%B6llopsdanser_fr%C3%A5n_R%C3%A5g%C3%B6_-_SMV_-_SVA_BB_7811_01.wav.mp3",
-"license": "CC0",
-"artist": "",
-"desc": "Kopia från lackskiva inspelad hos Svala & Söderlund, Stockholm.",
+"artist": "Leon Roppolo (composer), Ben Pollack (composer), Paul Mares (composer), G. Mares (composer), Mel Stitzel (composer); The",
+"desc": "1923 sound recording of The Original Memphis Five performing \"Tin Roof Blues\", a song by the New Orleans Rhythm Kings",
 "m": {
-"mean_db": -28.0,
-"hf_db": -49.3,
-"flatness": 0.2009,
+"mean_db": -20.0,
+"hf_db": -37.4,
+"flatness": 0.1621,
 "silence_at": null,
 "secs": 15.0
 },
 "clean": false
 },
-"File:Kattajanka (dansades som sällskapsdans på Rågö) - SMV - SVA BB 7812 01.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Kattajanka_%28dansades_som_s%C3%A4llskapsdans_p%C3%A5_R%C3%A5g%C3%B6%29_-_SMV_-_SVA_BB_7812_01.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:LL-Q1860 (eng)-Vealhurl-harp seal.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/LL-Q1860_%28eng%29-Vealhurl-harp_seal.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
-"size": 107860252,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/Kattajanka_%28dansades_som_s%C3%A4llskapsdans_p%C3%A5_R%C3%A5g%C3%B6%29_-_SMV_-_SVA_BB_7812_01.wav/Kattajanka_%28dansades_som_s%C3%A4llskapsdans_p%C3%A5_R%C3%A5g%C3%B6%29_-_SMV_-_SVA_BB_7812_01.wav.mp3",
-"license": "CC0",
-"artist": "",
-"desc": "Kopia från lackskiva inspelad hos Svala & Söderlund, Stockholm.",
-"m": null,
-"clean": false
-},
-"File:LL-Q150 (fra)-Aemines5-serpent.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/LL-Q150_%28fra%29-Aemines5-serpent.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 91412,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bf/LL-Q150_%28fra%29-Aemines5-serpent.wav/LL-Q150_%28fra%29-Aemines5-serpent.wav.mp3",
+"size": 105260,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/LL-Q1860_%28eng%29-Vealhurl-harp_seal.wav/LL-Q1860_%28eng%29-Vealhurl-harp_seal.wav.mp3",
 "license": "CC BY 4.0",
-"artist": "Speaker: Aemines5 Recorder: Aemines5",
+"artist": "Speaker: Vealhurl Recorder: Vealhurl",
 "desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -30.0,
-"hf_db": -45.2,
-"flatness": 0.2018,
-"silence_at": null,
-"secs": 0.811247
-},
-"clean": false
-},
-"File:Americana (ISRC USUAN1200092).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Americana_%28ISRC_USUAN1200092%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 8090770,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f1/Americana_%28ISRC_USUAN1200092%29.mp3/Americana_%28ISRC_USUAN1200092%29.mp3.ogg",
-"license": "CC BY 3.0",
-"artist": "Kevin MacLeod",
-"desc": "Americana Americana Kevin MacLeod (incompetech.com)Licensed under Creative Commons: By Attribution 3.0 Licensehttps://creativecommons.org/licenses/by/3.0/",
 "m": null,
 "clean": false
 },
-"File:Style Funk (ISRC USUAN1100058).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Style_Funk_%28ISRC_USUAN1100058%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:Whiskey on the Mississippi (ISRC USUAN1100709).mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Whiskey_on_the_Mississippi_%28ISRC_USUAN1100709%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/mpeg",
-"size": 7483619,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/45/Style_Funk_%28ISRC_USUAN1100058%29.mp3/Style_Funk_%28ISRC_USUAN1100058%29.mp3.ogg",
+"size": 7817475,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Whiskey_on_the_Mississippi_%28ISRC_USUAN1100709%29.mp3/Whiskey_on_the_Mississippi_%28ISRC_USUAN1100709%29.mp3.ogg",
 "license": "CC BY 3.0",
 "artist": "Kevin MacLeod",
-"desc": "Style Funk Cool, cool funk. Some horns for punctuation.",
+"desc": "Whiskey on the Mississippi With a jumping bass and off-beat syncopation, this is straight from Memphis? Beale Street. The Hammond organ and electric guitar play together as longtime friends, while the melody changes hands from guitar to organ to electric piano.",
 "m": {
-"mean_db": -21.9,
-"hf_db": -40.7,
-"flatness": 0.0898,
+"mean_db": -21.4,
+"hf_db": -40.5,
+"flatness": 0.0676,
 "silence_at": null,
 "secs": 15.0
 },
 "clean": false
 },
-"File:Curse of the Scarab (ISRC USUAN1600014).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Curse_of_the_Scarab_%28ISRC_USUAN1600014%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 10473824,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b2/Curse_of_the_Scarab_%28ISRC_USUAN1600014%29.mp3/Curse_of_the_Scarab_%28ISRC_USUAN1600014%29.mp3.ogg",
-"license": "CC BY 3.0",
-"artist": "Kevin MacLeod",
-"desc": "Curse of the Scarab Five! Five full minutes of battle fighting action bits with a bit of an Egyptian flair! For some reason I associate English horn with desert nomads. There must have been some cultural reference in my youth to that effect. Super crazy awesome brass is super crazy awesome... wait f",
+"File:LL-Q652 (ita)-XANA000-Memphis blues.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/4/44/LL-Q652_%28ita%29-XANA000-Memphis_blues.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 142124,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/LL-Q652_%28ita%29-XANA000-Memphis_blues.wav/LL-Q652_%28ita%29-XANA000-Memphis_blues.wav.mp3",
+"license": "CC0",
+"artist": "Speaker: XANA000 Recorder: XANA000",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": null,
 "clean": false
 },
-"File:Scheming Weasel (slower version) (ISRC USUAN1100084).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Scheming_Weasel_%28slower_version%29_%28ISRC_USUAN1100084%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 4540234,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fb/Scheming_Weasel_%28slower_version%29_%28ISRC_USUAN1100084%29.mp3/Scheming_Weasel_%28slower_version%29_%28ISRC_USUAN1100084%29.mp3.ogg",
-"license": "CC BY 3.0",
-"artist": "Scheming Weasel (slower version) Kevin MacLeod",
-"desc": "Scheming Weasel (slower version) Sort of cartoonish, and yet sort of dark. I couldn't decide the tempo, so I posted a slower and faster version of the piece.",
+"File:Dufay mon chier amy.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dufay_mon_chier_amy.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 5324844,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e9/Dufay_mon_chier_amy.wav/Dufay_mon_chier_amy.wav.mp3",
+"license": "Public domain",
+"artist": "Guillaume Dufay (1397-1474)",
+"desc": "Guillaume Dufay: ballade \"Mon chier amy\" (manuscript: Can. misc. 213, Oxford). Sheet music, with lyrics in Old French.",
 "m": {
-"mean_db": -27.3,
-"hf_db": -66.2,
-"flatness": 0.0411,
+"mean_db": -30.8,
+"hf_db": -63.8,
+"flatness": 0.0394,
 "silence_at": null,
 "secs": 15.0
 },
 "clean": true
 },
-"File:Scheming Weasel (faster version) (ISRC USUAN1100085).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Scheming_Weasel_%28faster_version%29_%28ISRC_USUAN1100085%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 3664410,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Scheming_Weasel_%28faster_version%29_%28ISRC_USUAN1100085%29.mp3/Scheming_Weasel_%28faster_version%29_%28ISRC_USUAN1100085%29.mp3.ogg",
-"license": "CC BY 3.0",
-"artist": "Scheming Weasel (faster version) Kevin MacLeod",
-"desc": "Scheming Weasel (faster version) Sort of cartoonish, and yet sort of dark. I couldn't decide the tempo, so I posted a slower and faster version of the piece.",
+"File:Dufay Resvelons nous.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dufay_Resvelons_nous.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 3784748,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ca/Dufay_Resvelons_nous.wav/Dufay_Resvelons_nous.wav.mp3",
+"license": "Public domain",
+"artist": "Dufay",
+"desc": "Dufay Resvelons nous",
+"m": {
+"mean_db": -32.7,
+"hf_db": -70.7,
+"flatness": 0.0301,
+"silence_at": null,
+"secs": 15.0
+},
+"clean": true
+},
+"File:Dufay mon chier amy 02.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dufay_mon_chier_amy_02.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 5324844,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/63/Dufay_mon_chier_amy_02.wav/Dufay_mon_chier_amy_02.wav.mp3",
+"license": "Public domain",
+"artist": "Guillaume Dufay (1397-1474)",
+"desc": "Guillaume Dufay: ballade \"Mon chier amy\" (manuscript: Can. misc. 213, Oxford). Sheet music, with lyrics in Old French.",
 "m": null,
 "clean": false
 },
-"File:Eternal Terminal (ISRC USUAN1700047).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Eternal_Terminal_%28ISRC_USUAN1700047%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 6322640,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/Eternal_Terminal_%28ISRC_USUAN1700047%29.mp3/Eternal_Terminal_%28ISRC_USUAN1700047%29.mp3.ogg",
-"license": "CC BY 3.0",
-"artist": "Kevin MacLeod",
-"desc": "Eternal Terminal I like the waterphone in this piece. It is a bunch of metal tubes welded together, and played with a bow. It is that creepy high-pitched thing you hear in horror movies all the time.",
+"File:Dufay Resvelons nous 01.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Dufay_Resvelons_nous_01.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 5537836,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/84/Dufay_Resvelons_nous_01.wav/Dufay_Resvelons_nous_01.wav.mp3",
+"license": "Public domain",
+"artist": "Dufay",
+"desc": "Dufay Resvelons nous",
 "m": {
-"mean_db": -19.0,
-"hf_db": -37.8,
-"flatness": 0.0996,
+"mean_db": -35.7,
+"hf_db": -65.5,
+"flatness": 0.0246,
+"silence_at": null,
+"secs": 15.0
+},
+"clean": true
+},
+"File:LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-François Dufay.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-Fran%C3%A7ois_Dufay.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 120620,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a3/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-Fran%C3%A7ois_Dufay.wav/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-Fran%C3%A7ois_Dufay.wav.mp3",
+"license": "CC BY-SA 4.0",
+"artist": "Speaker: Jérémy-Günther-Heinz Jähnick Recorder: Jérémy-Günther-Heinz Jähnick",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
+"m": null,
+"clean": false
+},
+"File:Studio des frühen Musik I - SMV - MMG7 0023.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Studio_des_fr%C3%BChen_Musik_I_-_SMV_-_MMG7_0023.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 454798452,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cf/Studio_des_fr%C3%BChen_Musik_I_-_SMV_-_MMG7_0023.wav/Studio_des_fr%C3%BChen_Musik_I_-_SMV_-_MMG7_0023.wav.mp3",
+"license": "Public domain",
+"artist": "",
+"desc": "01. Chancon fas non pas villaine (Pierrekin de la Coupele, 1200-talet); 02. Bryd on brere (anonym, 1300-talet); 03. Souvent souspire (anonym trouvére, ca 1300); 04. Hie vor do wir kynder waren (Meister Alexander, ca 1300); 05. Saltarello (anonym, 1300-talet); 06. Fenice fu (Jacopo da Bologna, 1310-1",
+"m": {
+"mean_db": -21.1,
+"hf_db": -41.9,
+"flatness": 0.0741,
 "silence_at": null,
 "secs": 15.0
 },
 "clean": false
 },
-"File:Rm-sursilv-lur bab.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Rm-sursilv-lur_bab.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 36859,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8a/Rm-sursilv-lur_bab.flac/Rm-sursilv-lur_bab.flac.mp3",
-"license": "CC0",
-"artist": "Speaker: Erwin Ardüser",
-"desc": "Sursilvan pronunciation for \"lur bab\" .",
-"m": {
-"mean_db": -28.5,
-"hf_db": -60.9,
-"flatness": 0.0769,
-"silence_at": null,
-"secs": 0.998594
-},
-"clean": false
-},
-"File:Rm-sursilv-lur casa.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Rm-sursilv-lur_casa.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 40896,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a7/Rm-sursilv-lur_casa.flac/Rm-sursilv-lur_casa.flac.mp3",
-"license": "CC0",
-"artist": "Speaker: Erwin Ardüser",
-"desc": "Sursilvan pronunciation for \"lur casa\" .",
+"File:Studio des frühen Musik I - SMV - MMG7 0023 (2).wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Studio_des_fr%C3%BChen_Musik_I_-_SMV_-_MMG7_0023_%282%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 1081107986,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/Studio_des_fr%C3%BChen_Musik_I_-_SMV_-_MMG7_0023_%282%29.wav/Studio_des_fr%C3%BChen_Musik_I_-_SMV_-_MMG7_0023_%282%29.wav.mp3",
+"license": "Public domain",
+"artist": "",
+"desc": "01. Chancon fas non pas villaine (Pierrekin de la Coupele, 1200-talet); 02. Bryd on brere (anonym, 1300-talet); 03. Souvent souspire (anonym trouvére, ca 1300); 04. Hie vor do wir kynder waren (Meister Alexander, ca 1300); 05. Saltarello (anonym, 1300-talet); 06. Fenice fu (Jacopo da Bologna, 1310-1",
 "m": null,
 "clean": false
 },
-"File:Rm-sursilv-lur geniturs.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rm-sursilv-lur_geniturs.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 57733,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f5/Rm-sursilv-lur_geniturs.flac/Rm-sursilv-lur_geniturs.flac.mp3",
-"license": "CC0",
-"artist": "Speaker: Erwin Ardüser",
-"desc": "Sursilvan pronunciation for \"lur geniturs\" .",
+"File:Audionautix-com-ccby-furelise.mp3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Audionautix-com-ccby-furelise.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/mpeg",
+"size": 5339473,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3e/Audionautix-com-ccby-furelise.mp3/Audionautix-com-ccby-furelise.mp3.ogg",
+"license": "CC BY 3.0",
+"artist": "Created by Jason Shaw. Released under Creative Commons Attribution License 3.0. Required credit: \"music by audionautix.c",
+"desc": "Fur Elise Genre: Soundtrack Tempo: Slow Mood: Bright, Relaxing",
 "m": {
-"mean_db": -28.5,
-"hf_db": -46.8,
-"flatness": 0.0812,
+"mean_db": -16.9,
+"hf_db": -58.7,
+"flatness": 0.0053,
 "silence_at": null,
-"secs": 1.665828
+"secs": 15.0
+},
+"clean": true
+},
+"File:LL-Q1860 (eng)-Vealhurl-pavane.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/4/44/LL-Q1860_%28eng%29-Vealhurl-pavane.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 109356,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/LL-Q1860_%28eng%29-Vealhurl-pavane.wav/LL-Q1860_%28eng%29-Vealhurl-pavane.wav.mp3",
+"license": "CC BY-SA 4.0",
+"artist": "Speaker: Vealhurl Recorder: Vealhurl",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
+"m": {
+"mean_db": -29.4,
+"hf_db": -58.6,
+"flatness": 0.2069,
+"silence_at": null,
+"secs": 0.922336
 },
 "clean": false
 },
-"File:LL-Q150 (fra)-LurKin-agenre.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/LL-Q150_%28fra%29-LurKin-agenre.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:LL-Q1860 (eng)-Vealhurl-dolly.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Vealhurl-dolly.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 95788,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Vealhurl-dolly.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"license": "CC BY 4.0",
+"artist": "Speaker: Vealhurl Recorder: Vealhurl",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
+"m": null,
+"clean": false
+},
+"File:LL-Q150 (fra)-Lyokoï-se pavaner.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/09/LL-Q150_%28fra%29-Lyoko%C3%AF-se_pavaner.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
 "size": 115988,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/LL-Q150_%28fra%29-LurKin-agenre.wav/LL-Q150_%28fra%29-LurKin-agenre.wav.mp3",
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/09/LL-Q150_%28fra%29-Lyoko%C3%AF-se_pavaner.wav/LL-Q150_%28fra%29-Lyoko%C3%AF-se_pavaner.wav.mp3",
 "license": "CC BY-SA 4.0",
-"artist": "Speaker: LurKin Recorder: LurKin",
+"artist": "Speaker: Lyokoï Recorder: Lyokoï",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
+"m": {
+"mean_db": -23.9,
+"hf_db": -37.2,
+"flatness": 0.0738,
+"silence_at": null,
+"secs": 1.035329
+},
+"clean": false
+},
+"File:LL-Q150 (fra)-Lyokoï-pavaner.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/LL-Q150_%28fra%29-Lyoko%C3%AF-pavaner.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 99604,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b8/LL-Q150_%28fra%29-Lyoko%C3%AF-pavaner.wav/LL-Q150_%28fra%29-Lyoko%C3%AF-pavaner.wav.mp3",
+"license": "CC BY-SA 4.0",
+"artist": "Speaker: Lyokoï Recorder: Lyokoï",
 "desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": null,
 "clean": false
 },
-"File:LL-Q150 (fra)-LurKin-se coucher.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/7/76/LL-Q150_%28fra%29-LurKin-se_coucher.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:LL-Q150 (fra)-Seshiru (Ltrlg)-pavane.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q150_%28fra%29-Seshiru_%28Ltrlg%29-pavane.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
-"size": 132372,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/LL-Q150_%28fra%29-LurKin-se_coucher.wav/LL-Q150_%28fra%29-LurKin-se_coucher.wav.mp3",
+"size": 109356,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/23/LL-Q150_%28fra%29-Seshiru_%28Ltrlg%29-pavane.wav/LL-Q150_%28fra%29-Seshiru_%28Ltrlg%29-pavane.wav.mp3",
 "license": "CC BY-SA 4.0",
-"artist": "Speaker: LurKin Recorder: LurKin",
+"artist": "Speaker: Seshiru Recorder: Ltrlg",
 "desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": {
-"mean_db": -26.8,
-"hf_db": -32.3,
-"flatness": 0.1712,
+"mean_db": -19.2,
+"hf_db": -47.3,
+"flatness": 0.0942,
 "silence_at": null,
-"secs": 1.42483
+"secs": 0.856508
 },
 "clean": false
 },
-"File:LL-Q150 (fra)-LurKin-somnoler.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/46/LL-Q150_%28fra%29-LurKin-somnoler.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"File:LL-Q150 (fra)-LoquaxFR-pavaner.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/LL-Q150_%28fra%29-LoquaxFR-pavaner.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "mime": "audio/wav",
-"size": 132372,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/46/LL-Q150_%28fra%29-LurKin-somnoler.wav/LL-Q150_%28fra%29-LurKin-somnoler.wav.mp3",
+"size": 81516,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/LL-Q150_%28fra%29-LoquaxFR-pavaner.wav/LL-Q150_%28fra%29-LoquaxFR-pavaner.wav.mp3",
 "license": "CC BY-SA 4.0",
-"artist": "Speaker: LurKin Recorder: LurKin",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": {
-"mean_db": -22.2,
-"hf_db": -31.6,
-"flatness": 0.1238,
-"silence_at": null,
-"secs": 1.212789
-},
-"clean": false
-},
-"File:LL-Q150 (fra)-LurKin-dormeur.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q150_%28fra%29-LurKin-dormeur.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 107796,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/98/LL-Q150_%28fra%29-LurKin-dormeur.wav/LL-Q150_%28fra%29-LurKin-dormeur.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: LurKin Recorder: LurKin",
+"artist": "Speaker: LoquaxFR Recorder: LoquaxFR",
 "desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": null,
 "clean": false
 },
-"File:Sumer Is Icumen In (13th century English round).ogg": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sumer_Is_Icumen_In_%2813th_century_English_round%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "application/ogg",
-"size": 797401,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/06/Sumer_Is_Icumen_In_%2813th_century_English_round%29.ogg/Sumer_Is_Icumen_In_%2813th_century_English_round%29.ogg.mp3",
+"File:LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-pavaner.wav": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-pavaner.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"mime": "audio/wav",
+"size": 101932,
+"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-pavaner.wav/LL-Q150_%28fra%29-J%C3%A9r%C3%A9my-G%C3%BCnther-Heinz_J%C3%A4hnick-pavaner.wav.mp3",
 "license": "CC BY-SA 4.0",
-"artist": "Brandtnight2000",
-"desc": "A 13th century English round, the earliest known copy of which was found at Reading Abbey and dates to 1261-1264. The earliest known musical composition with six part polyphony.",
+"artist": "Speaker: Jérémy-Günther-Heinz Jähnick Recorder: Jérémy-Günther-Heinz Jähnick",
+"desc": "Audio pronunciation file from the Lingua Libre project.",
 "m": {
-"mean_db": -17.2,
+"mean_db": -26.2,
 "hf_db": -48.0,
-"flatness": 0.0362,
+"flatness": 0.1478,
 "silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:LL-Q150 (fra)-LurKin-sieste.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/LL-Q150_%28fra%29-LurKin-sieste.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 124180,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/LL-Q150_%28fra%29-LurKin-sieste.wav/LL-Q150_%28fra%29-LurKin-sieste.wav.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Speaker: LurKin Recorder: LurKin",
-"desc": "Audio pronunciation file from the Lingua Libre project.",
-"m": null,
-"clean": false
-},
-"File:Kimiko Ishizaka - J.S. Bach, The Art of Fugue, BWV 1080 - 15 Contrapunctus Inversus A3.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kimiko_Ishizaka_-_J.S._Bach%2C_The_Art_of_Fugue%2C_BWV_1080_-_15_Contrapunctus_Inversus_A3.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 38523321,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e3/Kimiko_Ishizaka_-_J.S._Bach%2C_The_Art_of_Fugue%2C_BWV_1080_-_15_Contrapunctus_Inversus_A3.flac/Kimiko_Ishizaka_-_J.S._Bach%2C_The_Art_of_Fugue%2C_BWV_1080_-_15_Contrapunctus_Inversus_A3.flac.mp3",
-"license": "CC0",
-"artist": "Johann Sebastian Bach (composer), Kimiko Ishizaka (performer)",
-"desc": "Kimiko Ishizaka - J.S. Bach, The Art of Fugue, BWV 1080 - 15 Contrapunctus Inversus A3",
-"m": {
-"mean_db": -23.8,
-"hf_db": -60.8,
-"flatness": 0.0156,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Kimiko Ishizaka - J.S. Bach, The Art of Fugue, BWV 1080 - 08 Contrapunctus 8 a 3.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Kimiko_Ishizaka_-_J.S._Bach%2C_The_Art_of_Fugue%2C_BWV_1080_-_08_Contrapunctus_8_a_3.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 71341520,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/Kimiko_Ishizaka_-_J.S._Bach%2C_The_Art_of_Fugue%2C_BWV_1080_-_08_Contrapunctus_8_a_3.flac/Kimiko_Ishizaka_-_J.S._Bach%2C_The_Art_of_Fugue%2C_BWV_1080_-_08_Contrapunctus_8_a_3.flac.mp3",
-"license": "CC0",
-"artist": "Johann Sebastian Bach (composer), Kimiko Ishizaka (performer)",
-"desc": "Kimiko Ishizaka - J.S. Bach, The Art of Fugue, BWV 1080 - 08 Contrapunctus 8 a 3",
-"m": null,
-"clean": false
-},
-"File:Prelude and Fugue in E minor BWV 555 Robert Köbler Silbermann-Organ.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Prelude_and_Fugue_in_E_minor_BWV_555_Robert_K%C3%B6bler_Silbermann-Organ.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 8686664,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/Prelude_and_Fugue_in_E_minor_BWV_555_Robert_K%C3%B6bler_Silbermann-Organ.mp3/Prelude_and_Fugue_in_E_minor_BWV_555_Robert_K%C3%B6bler_Silbermann-Organ.mp3.ogg",
-"license": "CC BY 1.0",
-"artist": "Robert Köbler, organist",
-"desc": "MP3 of Prelude and Fugue in E minor, BWV 555, formerly attributed to Johann Sebastian Bach, recorded on a Silbermann organ.",
-"m": {
-"mean_db": -20.6,
-"hf_db": -62.2,
-"flatness": 0.0239,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:1001-Bach-Praeludium und Fuge c-moll 549.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/44/1001-Bach-Praeludium_und_Fuge_c-moll_549.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 6713583,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/1001-Bach-Praeludium_und_Fuge_c-moll_549.mp3/1001-Bach-Praeludium_und_Fuge_c-moll_549.mp3.ogg",
-"license": "CC BY-SA 4.0",
-"artist": "Andreas Arand",
-"desc": "Andreas Arand an der Klais-Orgel (II/P/26, 1969) der Kreuzbergkirche BonnAus einem Konzertmitschnitt aus dem Jahr 1985",
-"m": {
-"mean_db": -27.7,
-"hf_db": -62.9,
-"flatness": 0.0387,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:J.S. Bach： Präludium e-Moll BWV 533 ｜ Annette Herr ｜ Hildebrandt-Orgel Störmthal.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/J.S._Bach%EF%BC%9A_Pr%C3%A4ludium_e-Moll_BWV_533_%EF%BD%9C_Annette_Herr_%EF%BD%9C_Hildebrandt-Orgel_St%C3%B6rmthal.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 6294919,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/J.S._Bach%EF%BC%9A_Pr%C3%A4ludium_e-Moll_BWV_533_%EF%BD%9C_Annette_Herr_%EF%BD%9C_Hildebrandt-Orgel_St%C3%B6rmthal.mp3/J.S._Bach%EF%BC%9A_Pr%C3%A4ludium_e-Moll_BWV_533_%EF%BD%9C_Annette_Herr_%EF%BD%9C_Hildebrandt-Orgel_St%C3%B6rmthal.mp3.ogg",
-"license": "CC BY-SA 4.0",
-"artist": "Annette Herr",
-"desc": "J.S. Bach: Präludium e-Moll BWV 533Annette Herr an der Hildebrandt-Orgel der Kreuzkirche Störmthal",
-"m": null,
-"clean": false
-},
-"File:JSBach BWV 548, Dorfkirche Schlöben, Walter Börner, Orgel.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/JSBach_BWV_548%2C_Dorfkirche_Schl%C3%B6ben%2C_Walter_B%C3%B6rner%2C_Orgel.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 40529152,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f8/JSBach_BWV_548%2C_Dorfkirche_Schl%C3%B6ben%2C_Walter_B%C3%B6rner%2C_Orgel.flac/JSBach_BWV_548%2C_Dorfkirche_Schl%C3%B6ben%2C_Walter_B%C3%B6rner%2C_Orgel.flac.mp3",
-"license": "CC BY-SA 4.0",
-"artist": "Dr. Walter Börner",
-"desc": "Johann Sebastian Bach (um 1685–1750): Fuge e-Moll BWV 548, gespielt von Walter Börner auf der Gerhard-Orgel (erbaut 1750) der Dorfkirche Schlöben, Saale-Holzland-Kreis, Thüringen.",
-"m": {
-"mean_db": -22.8,
-"hf_db": -44.2,
-"flatness": 0.0434,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Glyphorynchus spirurus - Wedge-billed Woodcreeper XC249015.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC249015.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 313330,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC249015.mp3/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC249015.mp3.ogg",
-"license": "CC BY-SA 4.0",
-"artist": "Niels Krabbe",
-"desc": ":Tall, humid primary hill forest admixed with smaller patches of \"várzea\" in valleys. Reference: XCB 310-313 (Glyspi10). Krabbe & Nilsson (2003) (ISBN 90-75838-06-9). bird-seen:yes playback-used:no Common name: Wedge-billed Woodcreeper Type: call Genus: Glyphorynchus Species: spirurus Location: Orel",
-"m": null,
-"clean": false
-},
-"File:Glyphorynchus spirurus - Wedge-billed Woodcreeper XC249899.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC249899.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 1421428,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC249899.mp3/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC249899.mp3.ogg",
-"license": "CC BY-SA 4.0",
-"artist": "Niels Krabbe",
-"desc": ":Same as Glyspix1. Humid forest. Reference: A: 2-20 (Glyspix2). Krabbe & Nilsson (2003) (ISBN 90-75838-06-9). bird-seen:yes playback-used:no Common name: Wedge-billed Woodcreeper Type: song Genus: Glyphorynchus Species: spirurus Location: Morona-Santiago: e-slope Cord. de Cutucú: Unnsuants Country: ",
-"m": {
-"mean_db": -34.2,
-"hf_db": -42.0,
-"flatness": 0.114,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": false
-},
-"File:Glyphorynchus spirurus - Wedge-billed Woodcreeper XC248300.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC248300.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 234709,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC248300.mp3/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC248300.mp3.ogg",
-"license": "CC BY-SA 4.0",
-"artist": "Niels Krabbe",
-"desc": ":Wet primary forest. Reference: CXCB 390-394 (Glyspi12). Krabbe & Nilsson (2003) (ISBN 90-75838-06-9). bird-seen:yes playback-used:no Common name: Wedge-billed Woodcreeper Type: song Genus: Glyphorynchus Species: spirurus Location: Esmeraldas: right bank Rio Santiago, above Estero Pote 7 km E Playa ",
-"m": {
-"mean_db": -24.1,
-"hf_db": -26.5,
-"flatness": 0.0815,
-"silence_at": null,
-"secs": 14.293401
-},
-"clean": false
-},
-"File:Glyphorynchus spirurus - Wedge-billed Woodcreeper XC250202.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC250202.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 355465,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/58/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC250202.mp3/Glyphorynchus_spirurus_-_Wedge-billed_Woodcreeper_XC250202.mp3.ogg",
-"license": "CC BY-SA 4.0",
-"artist": "Niels Krabbe",
-"desc": ":Humid forest. Reference: VIIB 52-56 (Glyspi3). Krabbe & Nilsson (2003) (ISBN 90-75838-06-9). bird-seen:yes playback-used:no Common name: Wedge-billed Woodcreeper Type: song Genus: Glyphorynchus Species: spirurus Location: El Oro: Reserva Buenaventura 9 km WNW Piñas Country: Ecuador Elevation: 900 m",
-"m": null,
-"clean": false
-},
-"File:Schubert's Impromptu no. 1 in C minor, D.899 - Chiara Bertoglio.ogg": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Schubert%27s_Impromptu_no._1_in_C_minor%2C_D.899_-_Chiara_Bertoglio.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "application/ogg",
-"size": 6222655,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Schubert%27s_Impromptu_no._1_in_C_minor%2C_D.899_-_Chiara_Bertoglio.ogg/Schubert%27s_Impromptu_no._1_in_C_minor%2C_D.899_-_Chiara_Bertoglio.ogg.mp3",
-"license": "CC BY 3.0",
-"artist": "Chiara Bertoglio",
-"desc": "Schubert's Impromptu no. 1 in C minor, D.899",
-"m": {
-"mean_db": -29.5,
-"hf_db": -65.7,
-"flatness": 0.0558,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Inleiding Elias String Quartet & Jonathan Biss (audio).mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Inleiding_Elias_String_Quartet_%26_Jonathan_Biss_%28audio%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 27900652,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/47/Inleiding_Elias_String_Quartet_%26_Jonathan_Biss_%28audio%29.mp3/Inleiding_Elias_String_Quartet_%26_Jonathan_Biss_%28audio%29.mp3.ogg",
-"license": "CC BY 4.0",
-"artist": "deSingel",
-"desc": "The future of the string quartet is secure, that's for sure. There is an astonishing collection of young, promising quartets who successfully endure those early difficult years and fight their way to the top. The Elias String Quartet is one of the most striking discoveries of the last few years. The",
-"m": null,
-"clean": false
-},
-"File:Schubert's Impromptu no. 2 in A-flat major, D.935 - Chiara Bertoglio.ogg": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Schubert%27s_Impromptu_no._2_in_A-flat_major%2C_D.935_-_Chiara_Bertoglio.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "application/ogg",
-"size": 5415918,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Schubert%27s_Impromptu_no._2_in_A-flat_major%2C_D.935_-_Chiara_Bertoglio.ogg/Schubert%27s_Impromptu_no._2_in_A-flat_major%2C_D.935_-_Chiara_Bertoglio.ogg.mp3",
-"license": "CC BY 3.0",
-"artist": "Chiara Bertoglio",
-"desc": "Schubert's Impromptu no. 2 in A-flat major, D.935",
-"m": {
-"mean_db": -32.6,
-"hf_db": -76.0,
-"flatness": 0.0281,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Klaviersonate Nr. 27 e-moll op. 90 - I. Mit Lebhaftigkeit.ogg": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Klaviersonate_Nr._27_e-moll_op._90_-_I._Mit_Lebhaftigkeit.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "application/ogg",
-"size": 8362835,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1e/Klaviersonate_Nr._27_e-moll_op._90_-_I._Mit_Lebhaftigkeit.ogg/Klaviersonate_Nr._27_e-moll_op._90_-_I._Mit_Lebhaftigkeit.ogg.mp3",
-"license": "Public domain",
-"artist": "Ludwig van Beethoven",
-"desc": "Klaviersonate Nr. 27 e-moll, op. 90 - I. Mit Lebhaftigkeit...",
-"m": null,
-"clean": false
-},
-"File:Maurice Ravel, Sonatine - I. Modéré (Robert Casadesus, 1951).flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Maurice_Ravel%2C_Sonatine_-_I._Mod%C3%A9r%C3%A9_%28Robert_Casadesus%2C_1951%29.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/flac",
-"size": 10631669,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f0/Maurice_Ravel%2C_Sonatine_-_I._Mod%C3%A9r%C3%A9_%28Robert_Casadesus%2C_1951%29.flac/Maurice_Ravel%2C_Sonatine_-_I._Mod%C3%A9r%C3%A9_%28Robert_Casadesus%2C_1951%29.flac.mp3",
-"license": "Public domain",
-"artist": "Maurice Ravel",
-"desc": "Maurice Ravel, Sonatine I. Modéré, par Robert Casadesus (1951).",
-"m": {
-"mean_db": -22.2,
-"hf_db": -57.6,
-"flatness": 0.0359,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Chopin, Prelude in D flat Major, Op. 28, No. 15, bars 20-31.wav": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Chopin%2C_Prelude_in_D_flat_Major%2C_Op._28%2C_No._15%2C_bars_20-31.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/wav",
-"size": 5636140,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/Chopin%2C_Prelude_in_D_flat_Major%2C_Op._28%2C_No._15%2C_bars_20-31.wav/Chopin%2C_Prelude_in_D_flat_Major%2C_Op._28%2C_No._15%2C_bars_20-31.wav.mp3",
-"license": "Public domain",
-"artist": "Chopin",
-"desc": "Chopin, Prelude in D flat Major, Op. 28, No. 15, bars 20-31",
-"m": {
-"mean_db": -32.9,
-"hf_db": -74.5,
-"flatness": 0.0162,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Maurice Ravel, Sonatine - III. Animé (Robert Casadesus, 1951).flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Maurice_Ravel%2C_Sonatine_-_III._Anim%C3%A9_%28Robert_Casadesus%2C_1951%29.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/flac",
-"size": 9709712,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/12/Maurice_Ravel%2C_Sonatine_-_III._Anim%C3%A9_%28Robert_Casadesus%2C_1951%29.flac/Maurice_Ravel%2C_Sonatine_-_III._Anim%C3%A9_%28Robert_Casadesus%2C_1951%29.flac.mp3",
-"license": "Public domain",
-"artist": "Maurice Ravel",
-"desc": "Maurice Ravel, Sonatine III. Animé, par Robert Casadesus (1951).",
-"m": null,
-"clean": false
-},
-"File:\"Soave Sia Il Vento\" from Cosi Fan Tutte - Singing Sergeants - United States Air Force Band.mp3": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/91/%22Soave_Sia_Il_Vento%22_from_Cosi_Fan_Tutte_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/mpeg",
-"size": 6316232,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/%22Soave_Sia_Il_Vento%22_from_Cosi_Fan_Tutte_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3/%22Soave_Sia_Il_Vento%22_from_Cosi_Fan_Tutte_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3.ogg",
-"license": "Public domain",
-"artist": "Wolfgang Amadeus Mozart",
-"desc": "\"Soave Sia Il Vento\" from Cosi Fan Tutte performed by the Singing Sergeants and Concert Band of the United States Air Force Band. Track 9 from Fire Dance (2012). Recorded October 24-27, 2011 at Holland Performing Arts Center, Peter Kiewit Concert Hall, Omaha, NE. Credits: Alto Saxophone – MSgt Jerem",
-"m": {
-"mean_db": -33.7,
-"hf_db": -62.9,
-"flatness": 0.041,
-"silence_at": null,
-"secs": 15.0
-},
-"clean": true
-},
-"File:Chopin - Grande valse brillante in E flat major, Op. 18.ogg": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Chopin_-_Grande_valse_brillante_in_E_flat_major%2C_Op._18.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "application/ogg",
-"size": 5272411,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/Chopin_-_Grande_valse_brillante_in_E_flat_major%2C_Op._18.ogg/Chopin_-_Grande_valse_brillante_in_E_flat_major%2C_Op._18.ogg.mp3",
-"license": "CC0",
-"artist": "Frédéric Chopin",
-"desc": "Chopin - Grande valse brillante in E flat major, Op. 18",
-"m": null,
-"clean": false
-},
-"File:BioAcoustica 372-7 Conocephalus semivittatus vittatus 299.flac": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/52/BioAcoustica_372-7_Conocephalus_semivittatus_vittatus_299.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"mime": "audio/x-flac",
-"size": 19520056,
-"listen": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/BioAcoustica_372-7_Conocephalus_semivittatus_vittatus_299.flac/BioAcoustica_372-7_Conocephalus_semivittatus_vittatus_299.flac.mp3",
-"license": "CC BY 3.0",
-"artist": "",
-"desc": "Sound recording of Conocephalus semivittatus vittatus",
-"m": {
-"mean_db": -38.5,
-"hf_db": -56.0,
-"flatness": 0.3371,
-"silence_at": null,
-"secs": 15.0
+"secs": 1.061338
 },
 "clean": false
 }
