@@ -1918,7 +1918,8 @@
    "file": "File:Vivaldi The Four Seasons, Op. 8 - The Modena Chamber Orchestra - Violin Concerto in F major RV 293 Autumn.mp3",
    "start": 30,
    "title": "Vivaldi, Autumn, from The Four Seasons",
-   "performer": "Vivaldi, Autumn, played by the Modena Chamber Orchestra"
+   "performer": "Vivaldi, Autumn, played by the Modena Chamber Orchestra",
+   "max_hf": -40
   },
   "head": "One of the oldest violins, maybe made for a royal wedding.",
   "sub": "Andrea Amati made the 'Kurtz' violin around 1560. It may come from a set for Philip II's 1559 marriage to Elisabeth of Valois.",
@@ -2359,7 +2360,8 @@
    "file": "File:Mendelssohn Wedding March 01.wav",
    "start": 0,
    "title": "Mendelssohn, Wedding March",
-   "performer": "Mendelssohn, Wedding March from A Midsummer Night's Dream"
+   "performer": "Mendelssohn, Wedding March from A Midsummer Night's Dream",
+   "max_hf": -40
   },
   "head": "A serpent with keys: the ophicleide.",
   "sub": "The ophicleide, patented in 1821, gave 19th-century bands and orchestras their bass. This one was made by Bartsch in France, 1837 to 1854.",
@@ -2793,7 +2795,8 @@
    "file": "File:Bach Brandenburg 4 coda to the 3rd movement.wav",
    "start": 0,
    "title": "Bach, Brandenburg Concerto No. 4",
-   "performer": "Bach, Brandenburg Concerto No. 4, coda of the finale"
+   "performer": "Bach, Brandenburg Concerto No. 4, coda of the finale",
+   "max_hf": -40
   },
   "head": "Six concertos for a margrave, dated March 24, 1721.",
   "sub": "Bach dedicated these 'Six Concerts avec plusieurs instruments' to Christian Ludwig, Margrave of Brandenburg. We know them as the Brandenburg Concertos.",
@@ -2817,7 +2820,8 @@
    "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
    "start": 0,
    "title": "Scarlatti, Sonatas K. 119 and 120",
-   "performer": "Scarlatti, Sonatas K. 119 and 120, played on harpsichord by Ralph Kirkpatrick, 1954"
+   "performer": "Scarlatti, Sonatas K. 119 and 120, played on harpsichord by Ralph Kirkpatrick, 1954",
+   "max_hf": -40
   },
   "head": "A harpsichord from Naples, made around the time Scarlatti was born.",
   "sub": "It was made around 1690 in the circle of Onofrio Antonio Guarracino, in Naples. Domenico Scarlatti was born in that city in 1685.",
@@ -3211,7 +3215,8 @@
    "file": "File:Dikt och ton i drottning Elisabeths England I - SMV - MMG7 0049.wav",
    "start": 30,
    "title": "Ferrabosco, Fantasia",
-   "performer": "Alfonso Ferrabosco the younger, Fantasia, from Dikt och ton i drottning Elisabeths England (Statens musikverk, public domain)"
+   "performer": "Alfonso Ferrabosco the younger, Fantasia, from Dikt och ton i drottning Elisabeths England (Statens musikverk, public domain)",
+   "max_hf": -40
   },
   "head": "Is she tuning up, or about to play?",
   "sub": "Orazio Gentileschi's lute player bends over her instrument. On the table wait a violin, recorders, a cornetto and two open music books.",
@@ -3260,7 +3265,8 @@
    "file": "File:Vivaldi - Four Seasons 4 Winter Air Force Strings - United States Air Force Band.mp3",
    "start": 30,
    "title": "Vivaldi, Winter",
-   "performer": "Vivaldi, The Four Seasons, Winter, played by the Air Force Strings, U.S. Air Force Band"
+   "performer": "Vivaldi, The Four Seasons, Winter, played by the Air Force Strings, U.S. Air Force Band",
+   "max_hf": -40
   },
   "head": "A Stradivari from 1694, nicknamed Francesca.",
   "sub": "More than 600 instruments survive from Antonio Stradivari's Cremona workshop. This violin dates from the years he was testing a longer, narrower body.",
@@ -3311,7 +3317,8 @@
    "file": "File:Mozart - String Quartet No. 15 in D minor, K421 - I. Allegro moderato (Musopen String Quartet).flac",
    "start": 0,
    "title": "Mozart, String Quartet in D minor, K. 421",
-   "performer": "Mozart, String Quartet in D minor, K. 421, Allegro moderato, played by the Musopen String Quartet"
+   "performer": "Mozart, String Quartet in D minor, K. 421, Allegro moderato, played by the Musopen String Quartet",
+   "max_hf": -40
   },
   "head": "Norway's fiddle has four strings nobody touches.",
   "sub": "Under the fingerboard of a Hardanger fiddle run four extra strings that ring in sympathy with the bowed ones. A father and son made this one in 1756.",
@@ -3412,7 +3419,8 @@
    "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
    "start": 30,
    "title": "Mudarra, Si me llaman a mí",
-   "performer": "Mudarra, Si me llaman a mí (1546), Studio der frühen Musik (Statens musikverk, public domain)"
+   "performer": "Mudarra, Si me llaman a mí (1546), Studio der frühen Musik (Statens musikverk, public domain)",
+   "max_hf": -40
   },
   "head": "A guitar from Venice, when Venice made the best.",
   "sub": "Matteo Sellas, born in Füssen and working in Venice, built this guitar around 1630 to 1650, with scalloped snakewood ribs and engraved bone plaques.",
@@ -3587,7 +3595,8 @@
    "file": "File:Purcell TheFairyQueen ActI Overture Z629 Esmuc.flac",
    "start": 0,
    "title": "Purcell, The Fairy Queen, Overture",
-   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)"
+   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)",
+   "max_hf": -40
   },
   "head": "Purcell's Chacony in G minor.",
   "sub": "Chacony is the old English word for chaconne: variations over a short harmonic pattern that repeats again and again, often in the bass.",
@@ -3912,7 +3921,8 @@
    "file": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - III. Allegretto (Musopen String Quartet).flac",
    "start": 0,
    "title": "Mozart, String Quartet in C major, K. 465",
-   "performer": "Mozart, String Quartet in C major, K. 465, Allegretto, played by the Musopen String Quartet"
+   "performer": "Mozart, String Quartet in C major, K. 465, Allegretto, played by the Musopen String Quartet",
+   "max_hf": -40
   },
   "head": "Sixteen strings and a blindfolded Cupid on top.",
   "sub": "Paulus Alletsee of Munich made this English violet, a kind of viola d'amore, in 1726: seven bowed strings and nine more that ring in sympathy.",
@@ -4060,7 +4070,8 @@
    "file": "File:Purcell TheFairyQueen ActI Overture Z629 Esmuc.flac",
    "start": 0,
    "title": "Purcell, The Fairy Queen, Overture",
-   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)"
+   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)",
+   "max_hf": -40
   },
   "head": "A viola d'amore from before the extra strings.",
   "sub": "Giovanni Grancino made it in Milan in 1701. It may be an early viola d'amore, strung with metal but without the sympathetic strings later ones had.",
@@ -4563,7 +4574,8 @@
    "file": "File:Vivaldi The Four Seasons, Op. 8 - The Modena Chamber Orchestra - Violin Concerto in F major RV 293 Autumn.mp3",
    "start": 30,
    "title": "Vivaldi, Autumn",
-   "performer": "Vivaldi, The Four Seasons, Autumn, played by the Modena Chamber Orchestra"
+   "performer": "Vivaldi, The Four Seasons, Autumn, played by the Modena Chamber Orchestra",
+   "max_hf": -40
   },
   "head": "Venice puts on a concert for Russia's future tsar.",
   "sub": "Guardi was commissioned by the Venetian senate to record the visit of the Russian Grand Duke and Duchess in January 1782.",
@@ -4613,7 +4625,8 @@
    "file": "File:Purcell Fantazia upon One Note.wav",
    "start": 0,
    "title": "Purcell, Fantazia upon One Note",
-   "performer": "Purcell, Fantazia upon One Note, for viols"
+   "performer": "Purcell, Fantazia upon One Note, for viols",
+   "max_hf": -40
   },
   "head": "A London viol with a famous label and a hidden maker.",
   "sub": "It carries Richard Meares's label, but its style points to the workshop of Edward Lewis. Tree rings in its top date to 1672 and 1673.",
@@ -4768,7 +4781,8 @@
    "file": "File:Hungarian Dance No. 4 - Strolling Strings - United States Air Force Band.mp3",
    "start": 0,
    "title": "Brahms, Hungarian Dance No. 4",
-   "performer": "Brahms, Hungarian Dance No. 4, played by the Strolling Strings, U.S. Air Force Band"
+   "performer": "Brahms, Hungarian Dance No. 4, played by the Strolling Strings, U.S. Air Force Band",
+   "max_hf": -40
   },
   "head": "The dance teacher's pocket fiddle.",
   "sub": "A visiting dancing master played a slim fiddle like this at lessons. Its shape fit a coat pocket, which gave it the name pochette.",
@@ -4794,7 +4808,8 @@
    "file": "File:Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - Philip Milman - Lud and Schlatts Musical Emporium.wav",
    "start": 0,
    "title": "Vivaldi, Winter",
-   "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)"
+   "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)",
+   "max_hf": -40
   },
   "head": "Vivaldi's Credo, saved in the Turin manuscripts.",
   "sub": "His Credo in E minor, RV 591, is the only choral setting of the Creed by Vivaldi that survives. The manuscript is in Turin.",
@@ -5184,7 +5199,8 @@
    "file": "File:Wagner, Tristan, Liebestod closing bars 01.wav",
    "start": 0,
    "title": "Wagner, Tristan und Isolde, Liebestod",
-   "performer": "Wagner, Tristan und Isolde, closing bars of the Liebestod"
+   "performer": "Wagner, Tristan und Isolde, closing bars of the Liebestod",
+   "max_hf": -40
   },
   "head": "The last bars of Tristan und Isolde, in Wagner's hand.",
   "sub": "Wagner composed Tristan und Isolde between 1857 and 1859. It premiered in Munich in 1865 with Hans von Bülow conducting.",

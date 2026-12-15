@@ -1525,7 +1525,8 @@
    "file": "File:Vivaldi The Four Seasons, Op. 8 - The Modena Chamber Orchestra - Violin Concerto in F major RV 293 Autumn.mp3",
    "start": 30,
    "title": "Vivaldi, Autumn, from The Four Seasons",
-   "performer": "Vivaldi, Autumn, played by the Modena Chamber Orchestra"
+   "performer": "Vivaldi, Autumn, played by the Modena Chamber Orchestra",
+   "max_hf": -40
   },
   "todini-galleria-harpsichord": {
    "file": "File:Domenico Scarlatti - Sonates Kk. 263 & 264 (Ralph Kirkpatrick, 1954).flac",
@@ -1591,7 +1592,8 @@
    "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
    "start": 0,
    "title": "Scarlatti, Sonatas K. 119 and 120",
-   "performer": "Scarlatti, Sonatas K. 119 and 120, played on harpsichord by Ralph Kirkpatrick, 1954"
+   "performer": "Scarlatti, Sonatas K. 119 and 120, played on harpsichord by Ralph Kirkpatrick, 1954",
+   "max_hf": -40
   },
   "grabner-school-clavichord": {
    "file": "File:Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 01 Aria.mp3",
@@ -1609,13 +1611,15 @@
    "file": "File:Vivaldi - Four Seasons 4 Winter Air Force Strings - United States Air Force Band.mp3",
    "start": 30,
    "title": "Vivaldi, Winter",
-   "performer": "Vivaldi, The Four Seasons, Winter, played by the Air Force Strings, U.S. Air Force Band"
+   "performer": "Vivaldi, The Four Seasons, Winter, played by the Air Force Strings, U.S. Air Force Band",
+   "max_hf": -40
   },
   "botnen-hardanger-fiddle-1756": {
    "file": "File:Mozart - String Quartet No. 15 in D minor, K421 - I. Allegro moderato (Musopen String Quartet).flac",
    "start": 0,
    "title": "Mozart, String Quartet in D minor, K. 421",
-   "performer": "Mozart, String Quartet in D minor, K. 421, Allegro moderato, played by the Musopen String Quartet"
+   "performer": "Mozart, String Quartet in D minor, K. 421, Allegro moderato, played by the Musopen String Quartet",
+   "max_hf": -40
   },
   "sumer-is-icumen-in-harley-978": {
    "file": "File:Sumer Is Icumen In (13th century English round).ogg",
@@ -1633,7 +1637,8 @@
    "file": "File:Purcell TheFairyQueen ActI Overture Z629 Esmuc.flac",
    "start": 0,
    "title": "Purcell, The Fairy Queen, Overture",
-   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)"
+   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)",
+   "max_hf": -40
   },
   "clementi-keyed-bugle": {
    "file": "File:Mozart's Serenade No. 10 \"Grand Partita\" - II. Menuetto - United States Marine Band.mp3",
@@ -1681,7 +1686,8 @@
    "file": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - III. Allegretto (Musopen String Quartet).flac",
    "start": 0,
    "title": "Mozart, String Quartet in C major, K. 465",
-   "performer": "Mozart, String Quartet in C major, K. 465, Allegretto, played by the Musopen String Quartet"
+   "performer": "Mozart, String Quartet in C major, K. 465, Allegretto, played by the Musopen String Quartet",
+   "max_hf": -40
   },
   "bach-inventions-autograph-1723": {
    "file": "File:Kimiko Ishizaka - J.S. Bach- -Open- Goldberg Variations, BWV 988 (Piano) - 09 Variatio 8 a 2 Clav.mp3",
@@ -1693,7 +1699,8 @@
    "file": "File:Purcell TheFairyQueen ActI Overture Z629 Esmuc.flac",
    "start": 0,
    "title": "Purcell, The Fairy Queen, Overture",
-   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)"
+   "performer": "Purcell, The Fairy Queen, Act I Overture, played by ESMUC (CC BY-SA 4.0)",
+   "max_hf": -40
   },
   "debussy-canope-prelude": {
    "file": "File:Claude Debussy - Préludes (Livre II) - III. La Puerta del vino (Marcelle Meyer, 1956).flac",
@@ -1789,13 +1796,15 @@
    "file": "File:Hungarian Dance No. 4 - Strolling Strings - United States Air Force Band.mp3",
    "start": 0,
    "title": "Brahms, Hungarian Dance No. 4",
-   "performer": "Brahms, Hungarian Dance No. 4, played by the Strolling Strings, U.S. Air Force Band"
+   "performer": "Brahms, Hungarian Dance No. 4, played by the Strolling Strings, U.S. Air Force Band",
+   "max_hf": -40
   },
   "vivaldi-credo-rv591": {
    "file": "File:Vivaldi - Four Seasons 4 Winter mvt 1 Allegro non molto - Philip Milman - Lud and Schlatts Musical Emporium.wav",
    "start": 0,
    "title": "Vivaldi, Winter",
-   "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)"
+   "performer": "Vivaldi, The Four Seasons, Winter, Allegro non molto, by Philip Milman (CC BY 3.0)",
+   "max_hf": -40
   },
   "debussy-feux-dartifice": {
    "file": "File:Claude Debussy - Préludes (Livre II) - XI. Les Tierces alternées (Marcelle Meyer, 1956).flac",
@@ -1813,7 +1822,8 @@
    "file": "File:Purcell Fantazia upon One Note.wav",
    "start": 0,
    "title": "Purcell, Fantazia upon One Note",
-   "performer": "Purcell, Fantazia upon One Note, for viols"
+   "performer": "Purcell, Fantazia upon One Note, for viols",
+   "max_hf": -40
   },
   "chappuy-pardessus-de-viole": {
    "file": "File:Harmonica artificiosa II - SMV - MMG7 0030.wav",
@@ -1825,13 +1835,15 @@
    "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
    "start": 30,
    "title": "Mudarra, Si me llaman a mí",
-   "performer": "Mudarra, Si me llaman a mí (1546), Studio der frühen Musik (Statens musikverk, public domain)"
+   "performer": "Mudarra, Si me llaman a mí (1546), Studio der frühen Musik (Statens musikverk, public domain)",
+   "max_hf": -40
   },
   "orazio-gentileschi-lute-player": {
    "file": "File:Dikt och ton i drottning Elisabeths England I - SMV - MMG7 0049.wav",
    "start": 30,
    "title": "Ferrabosco, Fantasia",
-   "performer": "Alfonso Ferrabosco the younger, Fantasia, from Dikt och ton i drottning Elisabeths England (Statens musikverk, public domain)"
+   "performer": "Alfonso Ferrabosco the younger, Fantasia, from Dikt och ton i drottning Elisabeths England (Statens musikverk, public domain)",
+   "max_hf": -40
   },
   "egyptian-shoulder-harp-1350bce": {
    "file": "File:Chopin - 12 Études, Op. 25 - No. 1 in A-Flat major 'Harp Study' (Edward Neeman).flac",
@@ -1873,13 +1885,15 @@
    "file": "File:Mendelssohn Wedding March 01.wav",
    "start": 0,
    "title": "Mendelssohn, Wedding March",
-   "performer": "Mendelssohn, Wedding March from A Midsummer Night's Dream"
+   "performer": "Mendelssohn, Wedding March from A Midsummer Night's Dream",
+   "max_hf": -40
   },
   "bach-brandenburg-dedication": {
    "file": "File:Bach Brandenburg 4 coda to the 3rd movement.wav",
    "start": 0,
    "title": "Bach, Brandenburg Concerto No. 4",
-   "performer": "Bach, Brandenburg Concerto No. 4, coda of the finale"
+   "performer": "Bach, Brandenburg Concerto No. 4, coda of the finale",
+   "max_hf": -40
   },
   "squarcialupi-codex-landini": {
    "file": "File:Landini - Ecco la primavera.ogg",
@@ -1903,7 +1917,8 @@
    "file": "File:Vivaldi The Four Seasons, Op. 8 - The Modena Chamber Orchestra - Violin Concerto in F major RV 293 Autumn.mp3",
    "start": 30,
    "title": "Vivaldi, Autumn",
-   "performer": "Vivaldi, The Four Seasons, Autumn, played by the Modena Chamber Orchestra"
+   "performer": "Vivaldi, The Four Seasons, Autumn, played by the Modena Chamber Orchestra",
+   "max_hf": -40
   },
   "bach-mass-b-minor-kyrie": {
    "file": "File:Bach Quoniam from Mass in B minor - instrumental introduction.wav",
@@ -1915,7 +1930,8 @@
    "file": "File:Wagner, Tristan, Liebestod closing bars 01.wav",
    "start": 0,
    "title": "Wagner, Tristan und Isolde, Liebestod",
-   "performer": "Wagner, Tristan und Isolde, closing bars of the Liebestod"
+   "performer": "Wagner, Tristan und Isolde, closing bars of the Liebestod",
+   "max_hf": -40
   },
   "handel-king-shall-rejoice": {
    "file": "File:Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir, Giromella).oga",
