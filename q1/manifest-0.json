@@ -260,14 +260,14 @@
   "hf_db": -47.6
  },
  "151": {
-  "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+  "file": "File:Andrea Gabrieli Ricercare del 12o tono.wav",
   "license": "Public domain",
-  "artist": "",
-  "mean_db": -18.4,
-  "title": "Mudarra, Si me llaman a mi (1546)",
-  "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
-  "flatness": 0.0459,
-  "hf_db": -43.6
+  "artist": "Andrea Gabrieli (ca. 1533 - 1585)",
+  "mean_db": -19.1,
+  "title": "Andrea Gabrieli, Ricercare del 12° tono (Venice, 1500s)",
+  "performer": "Wikimedia Commons (public domain)",
+  "flatness": 0.0125,
+  "hf_db": -53.4
  },
  "155": {
   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 18 Fugue No. 9 in E major, BWV 854.flac",
@@ -420,24 +420,24 @@
   "hf_db": -41.1
  },
  "227": {
-  "file": "File:Missa Papae Marcelli - III. Credo.flac",
-  "license": "CC0",
-  "artist": "European Archive Music / Giovanni Pierluigi da Palestrina",
-  "mean_db": -19.6,
-  "title": "Palestrina, Missa Papae Marcelli: Credo",
-  "performer": "Palestrina, Missa Papae Marcelli: Credo, recording by European Archive Music / Giovanni Pierluigi da Palestrina",
-  "flatness": 0.0444,
-  "hf_db": -49.1
+  "file": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
+  "license": "Public domain",
+  "artist": "Felix Mendelssohn",
+  "mean_db": -17.3,
+  "title": "Mendelssohn, The Hebrides Overture",
+  "performer": "Mendelssohn, The Hebrides Overture, performed by the Musopen Symphony",
+  "flatness": 0.0125,
+  "hf_db": -48.3
  },
  "231": {
-  "file": "File:Missa Papae Marcelli - IV. Sanctus.flac",
-  "license": "CC0",
-  "artist": "European Archive / Giovanni Pierluigi da Palestrina",
-  "mean_db": -17.4,
-  "title": "Palestrina, Missa Papae Marcelli: Sanctus",
-  "performer": "Palestrina, Missa Papae Marcelli: Sanctus, recording by European Archive / Giovanni Pierluigi da Palestrina",
-  "flatness": 0.036,
-  "hf_db": -46.4
+  "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
+  "license": "Public domain",
+  "artist": "",
+  "mean_db": -18.4,
+  "title": "Mudarra, Si me llaman a mi (1546)",
+  "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
+  "flatness": 0.0459,
+  "hf_db": -43.6
  },
  "243": {
   "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 40 Fugue No. 20 in A minor, BWV 865.flac",
@@ -560,14 +560,14 @@
   "hf_db": -47.8
  },
  "239": {
-  "file": "File:Schubert - Piano Sonata No. 13 in A major, D664 - III. Allegro (Paul Pitman).flac",
+  "file": "File:Mozart's Serenade No. 10 \"Grand Partita\" - II. Menuetto - United States Marine Band.mp3",
   "license": "Public domain",
-  "artist": "Franz Schubert",
-  "mean_db": -18.4,
-  "title": "Schubert, Sonata in A, D. 664, finale",
-  "performer": "Schubert, Sonata in A, D. 664, finale, played by Paul Pitman",
-  "flatness": 0.01,
-  "hf_db": -53.4
+  "artist": "",
+  "mean_db": -20.3,
+  "title": "Mozart, Serenade No. 10 \"Gran Partita\": Menuetto",
+  "performer": "United States Marine Band (public domain)",
+  "flatness": 0.0173,
+  "hf_db": -49.2
  },
  "47": {
   "file": "File:\"Black Canary Rag\" (1911), by Harry Austin Tierney.mp3",
