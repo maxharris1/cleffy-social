@@ -170,14 +170,14 @@
   "hf_db": -51.5
  },
  "107": {
-  "file": "File:Ludwig van Beethoven - Concerto for Piano and Orchestra no. 4 in G major - 1. Allegro moderato (Wilhelm Kempff, Ferdinand Leitner, Berliner Philharmoniker, 1962).flac",
-  "license": "Public domain",
-  "artist": "Ludwig van Beethoven",
-  "mean_db": -17.5,
-  "title": "Beethoven, Piano Concerto No. 4, first movement",
-  "performer": "Beethoven, Piano Concerto No. 4, first movement, recording by Ludwig van Beethoven",
-  "flatness": 0.0273,
-  "hf_db": -52.0
+  "file": "File:Vivaldi The Four Seasons, Op. 8 - The Modena Chamber Orchestra - Violin Concerto in F major RV 293 Autumn.mp3",
+  "license": "PDM-owner",
+  "artist": "The Modena Chamber Orchestra",
+  "mean_db": -20.4,
+  "title": "Vivaldi, Autumn, from The Four Seasons",
+  "performer": "Vivaldi, Autumn, played by the Modena Chamber Orchestra",
+  "flatness": 0.0548,
+  "hf_db": -40.6
  },
  "111": {
   "file": "File:\"An der schönen, blauen Donau\" performed by the U.S. Marine Band.flac",
@@ -280,24 +280,24 @@
   "hf_db": -54.4
  },
  "159": {
-  "file": "File:Caprice on Danish and Russian Airs, Op.79 (Saint-Saëns, Camille).mp3",
-  "license": "CC BY-SA 3.0",
-  "artist": "Score: Saint-Saëns, Camille Recording: Pandora Records/Al Goldstein Archive",
-  "mean_db": -18.9,
-  "title": "Saint-Saëns, Caprice on Danish and Russian Airs, Op. 79",
-  "performer": "Saint-Saëns, Caprice on Danish and Russian Airs, Op. 79, recording via Wikimedia Commons",
-  "flatness": 0.0318,
-  "hf_db": -45.6
+  "file": "File:Dikt och ton i drottning Elisabeths England I - SMV - MMG7 0049.wav",
+  "license": "Public domain",
+  "artist": "",
+  "mean_db": -20.0,
+  "title": "Ferrabosco, Fantasia",
+  "performer": "Alfonso Ferrabosco the younger, Fantasia, from Dikt och ton i drottning Elisabeths England (Statens musikverk, public domain)",
+  "flatness": 0.0405,
+  "hf_db": -43.6
  },
  "163": {
-  "file": "File:Kimiko Ishizaka - Bach- Well-Tempered Clavier, Book 1 - 18 Fugue No. 9 in E major, BWV 854.flac",
+  "file": "File:Mozart - String Quartet No. 15 in D minor, K421 - I. Allegro moderato (Musopen String Quartet).flac",
   "license": "Public domain",
-  "artist": "Johann Sebastian Bach",
-  "mean_db": -18.1,
-  "title": "J. S. Bach, Fugue No. 9 in E major, BWV 854",
-  "performer": "J. S. Bach, Fugue No. 9 in E major, BWV 854, played by Kimiko Ishizaka",
-  "flatness": 0.0115,
-  "hf_db": -54.4
+  "artist": "Wolfgang Amadeus Mozart",
+  "mean_db": -18.3,
+  "title": "Mozart, String Quartet in D minor, K. 421",
+  "performer": "Mozart, String Quartet in D minor, K. 421, Allegro moderato, played by the Musopen String Quartet",
+  "flatness": 0.0153,
+  "hf_db": -44.8
  },
  "175": {
   "file": "File:Mozart's Serenade No. 10 \"Grand Partita\" - II. Menuetto - United States Marine Band.mp3",
@@ -330,14 +330,14 @@
   "hf_db": -55.3
  },
  "187": {
-  "file": "File:Mozart, Wolfgang Amadeus — Piano Sonata No. 10 in C major, K. 330, 3rd movement — Vadim Chaimovich — Musopen -8825.mp3",
+  "file": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - III. Allegretto (Musopen String Quartet).flac",
   "license": "Public domain",
   "artist": "Wolfgang Amadeus Mozart",
-  "mean_db": -18.5,
-  "title": "Mozart, Piano Sonata in C, K. 330, finale",
-  "performer": "Mozart, Piano Sonata in C, K. 330, finale, recording by Wolfgang Amadeus Mozart",
-  "flatness": 0.0128,
-  "hf_db": -50.9
+  "mean_db": -17.4,
+  "title": "Mozart, String Quartet in C major, K. 465",
+  "performer": "Mozart, String Quartet in C major, K. 465, Allegretto, played by the Musopen String Quartet",
+  "flatness": 0.0202,
+  "hf_db": -41.9
  },
  "191": {
   "file": "File:Chaminade - Automne (Etude de Concert) Op-35 No-2 (Piano Performance by eldüendesüarez).wav",
@@ -400,14 +400,14 @@
   "hf_db": -50.4
  },
  "215": {
-  "file": "File:François Couperin - Les barricades mysterieuses (Marcelle Meyer, 1954).flac",
+  "file": "File:Purcell Fantazia upon One Note.wav",
   "license": "Public domain",
-  "artist": "François Couperin, Marcelle Meyer (Paris, Salle Adyar, late 1953 or January 1954)",
-  "mean_db": -17.8,
-  "title": "Couperin, Les barricades mystérieuses",
-  "performer": "Couperin, Les barricades mystérieuses, played by Marcelle Meyer",
-  "flatness": 0.0412,
-  "hf_db": -55.3
+  "artist": "Purcell",
+  "mean_db": -18.5,
+  "title": "Purcell, Fantazia upon One Note",
+  "performer": "Purcell, Fantazia upon One Note, for viols",
+  "flatness": 0.0336,
+  "hf_db": -42.4
  },
  "223": {
   "file": "File:\"Leola (Two-Step)\" (1905), by Scott Joplin.mp3",
@@ -510,24 +510,24 @@
   "hf_db": -46.2
  },
  "143": {
-  "file": "File:Mozart - String Quartet No. 15 in D minor, K421 - II. Andante (Musopen String Quartet).flac",
+  "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
   "license": "Public domain",
-  "artist": "Wolfgang Amadeus Mozart",
-  "mean_db": -18.7,
-  "title": "Mozart, String Quartet in D minor, K. 421, Andante",
-  "performer": "Mozart, String Quartet in D minor, K. 421, Andante, performed by the Musopen String Quartet",
-  "flatness": 0.0174,
-  "hf_db": -47.6
+  "artist": "Domenico Scarlatti",
+  "mean_db": -19.5,
+  "title": "Scarlatti, Sonatas K. 119 and 120",
+  "performer": "Scarlatti, Sonatas K. 119 and 120, played on harpsichord by Ralph Kirkpatrick, 1954",
+  "flatness": 0.0419,
+  "hf_db": -44.5
  },
  "167": {
-  "file": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - II. Andante cantabile (Musopen String Quartet).flac",
+  "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
   "license": "Public domain",
-  "artist": "Wolfgang Amadeus Mozart",
-  "mean_db": -18.8,
-  "title": "Mozart, 'Dissonance' Quartet, K. 465, Andante cantabile",
-  "performer": "Mozart, 'Dissonance' Quartet, K. 465, Andante cantabile, performed by the Musopen String Quartet",
-  "flatness": 0.0183,
-  "hf_db": -45.6
+  "artist": "",
+  "mean_db": -18.4,
+  "title": "Mudarra, Si me llaman a mí",
+  "performer": "Mudarra, Si me llaman a mí (1546), Studio der frühen Musik (Statens musikverk, public domain)",
+  "flatness": 0.0459,
+  "hf_db": -43.6
  },
  "171": {
   "file": "File:Chopin - 12 Études, Op. 10 - No. 12 in C minor 'Revolutionary' (Edward Neeman).flac",
