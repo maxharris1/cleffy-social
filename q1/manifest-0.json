@@ -150,14 +150,14 @@
   "hf_db": -47.5
  },
  "99": {
-  "file": "File:Haydn from C minor Sonata finale 01.wav",
+  "file": "File:Domenico Scarlatti - Sonates Kk. 119 & 120 (Ralph Kirkpatrick, 1954).flac",
   "license": "Public domain",
-  "artist": "Joseph Haydn",
-  "mean_db": -19.4,
-  "title": "Haydn, Sonata in C minor, finale",
-  "performer": "Haydn, Sonata in C minor, finale, recording by Joseph Haydn",
-  "flatness": 0.0084,
-  "hf_db": -54.3
+  "artist": "Domenico Scarlatti",
+  "mean_db": -19.5,
+  "title": "Scarlatti, Sonata in D major, K. 119",
+  "performer": "Scarlatti, Sonata in D major, K. 119, played by Ralph Kirkpatrick on harpsichord",
+  "flatness": 0.0419,
+  "hf_db": -44.5
  },
  "103": {
   "file": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
