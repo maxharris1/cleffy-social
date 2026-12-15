@@ -1563,9 +1563,5 @@
  "n0": 58,
  "d0": "2026-12-15",
  "ndays": 68,
- "fix": {
-  "dvorak-new-world-title-page": {
-   "head": "The New World Symphony gets its name."
-  }
- }
+ "fix": {}
 }
