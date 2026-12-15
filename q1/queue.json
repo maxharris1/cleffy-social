@@ -3024,7 +3024,8 @@
    "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
    "start": 30,
    "title": "Mudarra, Si me llaman a mi (1546)",
-   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)"
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
+   "max_hf": -40
   },
   "head": "Ordered for the Duchess of Urbino in 1540.",
   "sub": "An inscription inside says this Venetian virginal cost 250 Roman scudi. Nearly five centuries on, it can still be played.",
@@ -3429,7 +3430,8 @@
    "file": "File:Fancies for viols II - SMV - MMG7 0039.wav",
    "start": 30,
    "title": "Fantasia for viols, 17th-century England",
-   "performer": "Statens musikverk, Sweden (public domain)"
+   "performer": "Statens musikverk, Sweden (public domain)",
+   "max_hf": -40
   },
   "head": "A guitar from Venice, when Venice made the best.",
   "sub": "Matteo Sellas, born in Füssen and working in Venice, built this guitar around 1630 to 1650, with scalloped snakewood ribs and engraved bone plaques.",
@@ -3790,7 +3792,8 @@
    "file": "File:Polska - SMV - MMF7 0692 06.wav",
    "start": 30,
    "title": "Swedish polska on nyckelharpa, a keyed cousin of the hurdy-gurdy",
-   "performer": "Recorded for Jan Ling, Statens musikverk (CC0)"
+   "performer": "Recorded for Jan Ling, Statens musikverk (CC0)",
+   "max_hf": -40
   },
   "head": "You play this one by turning a crank.",
   "sub": "In a hurdy-gurdy a rosined wheel bows the strings, keys press the melody, drone strings hum below, and a buzzing bridge called the chien adds rhythm.",
@@ -4047,7 +4050,8 @@
    "file": "File:Tarantella - Air Force Strings - United States Air Force Band.mp3",
    "start": 0,
    "title": "Tarantella (traditional Neapolitan dance)",
-   "performer": "U.S. Air Force Strings (public domain)"
+   "performer": "U.S. Air Force Strings (public domain)",
+   "max_hf": -40
   },
   "head": "A Naples mandolin dressed in tortoiseshell and pearl.",
   "sub": "Antonio Vinaccia built it in 1781: eight strings in four pairs, tuned like a violin, over a bowl of 23 tortoiseshell ribs.",

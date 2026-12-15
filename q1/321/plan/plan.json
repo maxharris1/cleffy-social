@@ -1835,7 +1835,8 @@
    "file": "File:Fancies for viols II - SMV - MMG7 0039.wav",
    "start": 30,
    "title": "Fantasia for viols, 17th-century England",
-   "performer": "Statens musikverk, Sweden (public domain)"
+   "performer": "Statens musikverk, Sweden (public domain)",
+   "max_hf": -40
   },
   "orazio-gentileschi-lute-player": {
    "file": "File:Dikt och ton i drottning Elisabeths England I - SMV - MMG7 0049.wav",
@@ -1966,7 +1967,8 @@
    "file": "File:Studio des frühen Musik II - SMV - MMG7 0024.wav",
    "start": 30,
    "title": "Mudarra, Si me llaman a mi (1546)",
-   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)"
+   "performer": "Studio der frühen Musik, via Statens musikverk (public domain)",
+   "max_hf": -40
   },
   "untermyer-rebecchino-1420": {
    "file": "File:Studio des frühen Musik I - SMV - MMG7 0023.wav",
@@ -1984,13 +1986,15 @@
    "file": "File:Polska - SMV - MMF7 0692 06.wav",
    "start": 30,
    "title": "Swedish polska on nyckelharpa, a keyed cousin of the hurdy-gurdy",
-   "performer": "Recorded for Jan Ling, Statens musikverk (CC0)"
+   "performer": "Recorded for Jan Ling, Statens musikverk (CC0)",
+   "max_hf": -40
   },
   "vinaccia-mandolin-1781": {
    "file": "File:Tarantella - Air Force Strings - United States Air Force Band.mp3",
    "start": 0,
    "title": "Tarantella (traditional Neapolitan dance)",
-   "performer": "U.S. Air Force Strings (public domain)"
+   "performer": "U.S. Air Force Strings (public domain)",
+   "max_hf": -40
   },
   "martin-new-york-guitar-1838": {
    "file": "File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
