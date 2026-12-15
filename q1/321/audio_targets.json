@@ -1,271 +1,147 @@
 {
- "lyon-healy-style-23-harp": [
-  "harp",
-  "harpist",
-  "Debussy Danses sacrée et profane"
- ],
- "burmese-saung-gauk-ramayana": [
-  "saung",
-  "Burmese music",
-  "Myanmar harp"
- ],
- "sellas-venetian-guitar": [
-  "baroque guitar",
-  "guitarra barroca",
-  "Gaspar Sanz"
- ],
- "untermyer-rebecchino-1420": [
-  "rebec",
-  "estampie",
-  "medieval"
- ],
- "nigout-jenzat-hurdy-gurdy": [
-  "hurdy-gurdy",
-  "hurdy gurdy",
-  "vielle"
- ],
- "boucher-gourd-banjo": [
-  "banjo",
-  "Vess L. Ossman",
-  "Fred Van Eps"
- ],
- "llibre-vermell-stella-splendens": [
-  "Llibre Vermell",
-  "Stella splendens",
-  "Ad mortem festinamus"
- ],
- "vinaccia-mandolin-1781": [
-  "mandolin",
-  "mandoline",
-  "Beethoven mandolin"
- ],
- "martin-new-york-guitar-1838": [
-  "Fernando Sor",
-  "Giuliani",
-  "Carcassi"
- ],
- "tibetan-rnga-temple-drum": [
-  "Tibetan",
-  "Tibet",
-  "Buddhist chant"
- ],
- "leclerc-melophone": [
-  "accordion",
-  "harmonium",
-  "concertina"
- ],
- "met-viola-da-gamba": [
-  "viola da gamba",
-  "viol",
-  "Marin Marais"
- ],
- "chappuy-pardessus-de-viole": [
-  "pardessus",
-  "viol consort",
-  "Marin Marais"
- ],
- "kuriyama-suzu-1699": [
-  "gagaku",
-  "Etenraku",
-  "shakuhachi"
- ],
- "wheatstone-symphonium": [
-  "concertina",
-  "English concertina",
-  "harmonica"
- ],
- "peacock-taus-mayuri": [
-  "dilruba",
-  "esraj",
-  "sarangi"
- ],
- "egyptian-shoulder-harp-1350bce": [
-  "harp",
-  "harpist",
-  "Hymn to Nikkal"
- ],
- "richards-welsh-triple-harp": [
-  "Welsh harp",
-  "triple harp",
-  "harp"
- ],
- "met-serinette": [
-  "serinette",
-  "bird organ",
-  "music box"
- ],
- "kim-hongdo-dancing-boy": [
-  "Korean traditional music",
-  "gayageum",
-  "haegeum"
- ],
- "beale-harp-piano-1843": [
-  "Mendelssohn Song without Words",
-  "Lieder ohne Worte Mendelssohn"
- ],
- "bartsch-ophicleide": [
-  "Midsummer Night's Dream overture",
-  "Mendelssohn Midsummer",
-  "ophicleide"
- ],
  "purcell-orpheus-britannicus": [
-  "Purcell Music for a while",
-  "Purcell song",
-  "Henry Purcell"
- ],
- "huizong-listening-to-the-qin": [
-  "guqin",
-  "qin zither",
-  "Chinese guqin"
+  "Purcell Dido",
+  "Purcell Abdelazer",
+  "Purcell song"
  ],
  "saint-saens-carnival-autograph": [
-  "Carnival of the Animals",
-  "Le Cygne Saint-Saëns",
-  "The Swan Saint-Saens"
- ],
- "machaut-remede-de-fortune": [
-  "Machaut",
-  "Guillaume de Machaut",
-  "Ars nova"
+  "Le Cygne",
+  "Saint-Saëns Swan cello",
+  "Carnaval des animaux"
  ],
  "zoffany-sharp-family-barge": [
+  "Water Music",
   "Handel Water Music",
-  "Handel"
+  "Händel"
  ],
- "bach-brandenburg-dedication": [
-  "Brandenburg Concerto",
-  "Bach Brandenburg"
+ "burmese-saung-gauk-ramayana": [
+  "Burma",
+  "Myanmar",
+  "Burmese"
  ],
  "jacquet-de-la-guerre-dedication": [
-  "Jacquet de La Guerre",
-  "Elisabeth Jacquet de La Guerre"
+  "Jacquet",
+  "MMG7 cembalo",
+  "harpsichord suite"
  ],
  "anguissola-self-portrait-clavichord": [
-  "virginal",
-  "Byrd keyboard",
-  "Cabezon"
+  "MMG7 cembalo",
+  "MMG7 klavikord",
+  "Renaissance dance"
  ],
  "liszt-liebestraum-2-copy": [
   "Liebestraum",
-  "Liszt Liebesträume"
+  "Liszt Consolation",
+  "Liszt"
  ],
- "squarcialupi-codex-landini": [
-  "Landini",
-  "Francesco Landini",
-  "Trecento music"
- ],
- "perotin-alleluia-nativitas": [
-  "Perotin",
-  "Viderunt omnes",
-  "organum"
- ],
- "orazio-gentileschi-lute-player": [
-  "lute",
-  "Dowland",
-  "lute solo"
- ],
- "beethoven-op109-autograph": [
-  "Beethoven Op. 109",
-  "Beethoven Sonata No. 30"
+ "grouwels-mother-and-child-virginal": [
+  "MMG7 virginal",
+  "William Byrd",
+  "Giles Farnaby"
  ],
  "schubert-an-die-musik": [
-  "An die Musik",
-  "Schubert Lied"
+  "Schubert Lied",
+  "Schubert song",
+  "Ständchen Schubert"
  ],
- "kroyer-grieg-and-nina": [
-  "Grieg Lyric Pieces",
-  "Grieg",
-  "Peer Gynt Morning"
+ "untermyer-rebecchino-1420": [
+  "MMG7 medeltid",
+  "medieval dance",
+  "MMG7 fidel"
+ ],
+ "nigout-jenzat-hurdy-gurdy": [
+  "vevlira",
+  "MMG7 vevlira",
+  "Drehleier"
+ ],
+ "llibre-vermell-stella-splendens": [
+  "Montserrat",
+  "Cantigas de Santa Maria",
+  "MMG7 medeltida"
  ],
  "holmes-ode-triomphale-autograph": [
-  "Augusta Holmès",
-  "Holmes Ode triomphale"
+  "Holmès",
+  "Chaminade",
+  "Cécile Chaminade"
  ],
- "mozart-jupiter-first-page": [
-  "Jupiter Symphony",
-  "Mozart Symphony No. 41"
+ "vinaccia-mandolin-1781": [
+  "MMG7 mandolin",
+  "mandolino",
+  "Neapolitan song"
+ ],
+ "martin-new-york-guitar-1838": [
+  "Michael Laucke",
+  "MMG7 gitarr",
+  "Sor guitar"
  ],
  "mendelssohn-lied-ohne-worte-duet": [
-  "Lieder ohne Worte",
-  "Song without Words"
+  "Mendelssohn Song without Words",
+  "Mendelssohn Lied",
+  "Mendelssohn piano"
  ],
- "guardi-venetian-gala-concert": [
-  "Vivaldi concerto",
-  "Vivaldi"
+ "peacock-taus-mayuri": [
+  "Hindustani",
+  "raag",
+  "sarod"
  ],
- "vermeer-guitar-player-ransom": [
-  "baroque guitar",
-  "guitar"
+ "kuriyama-suzu-1699": [
+  "gagaku",
+  "Japanese court music",
+  "Japanese folk music"
  ],
- "baudouin-painted-serpent": [
-  "serpent instrument",
-  "serpent"
+ "tibetan-rnga-temple-drum": [
+  "Tibetan monastery",
+  "Tibetan Buddhist",
+  "Tibetan horn"
  ],
  "harris-after-the-ball-cover": [
-  "After the Ball",
-  "Charles K. Harris"
- ],
- "haydn-kaiserlied-draft": [
-  "Emperor Quartet Haydn",
-  "Gott erhalte Franz den Kaiser",
-  "Haydn Op. 76 No. 3"
- ],
- "adolphe-sax-alto-1855": [
-  "saxophone solo",
-  "alto saxophone",
-  "saxophone"
- ],
- "bach-mass-b-minor-kyrie": [
-  "Mass in B minor",
-  "Bach Kyrie",
-  "Bach Mass"
- ],
- "wagner-tristan-final-bars": [
-  "Tristan und Isolde",
-  "Liebestod",
-  "Wagner prelude"
- ],
- "lavinia-fontana-mirror-self-portrait": [
-  "spinet",
-  "virginal",
-  "Renaissance keyboard"
- ],
- "amy-beach-golden-gates-1893": [
-  "Amy Beach",
-  "Beach Mrs H.H.A."
- ],
- "watteau-mezzetin-serenade": [
-  "guitar serenade",
-  "baroque guitar",
-  "guitar"
- ],
- "la-tour-hurdy-gurdy-fly": [
-  "hurdy-gurdy",
-  "vielle à roue"
- ],
- "handel-king-shall-rejoice": [
-  "Handel coronation anthem",
-  "Zadok the Priest",
-  "Handel"
- ],
- "lautrec-bruant-poster": [
-  "Aristide Bruant",
-  "Bruant chanson"
- ],
- "grieg-wedding-day-troldhaugen-autograph": [
-  "Wedding Day at Troldhaugen",
-  "Grieg"
- ],
- "mussorgsky-pictures-bessel-title": [
-  "Pictures at an Exhibition",
-  "Mussorgsky"
+  "After the Ball waltz",
+  "1890s waltz",
+  "Charles Harris"
  ],
  "leyster-serenade-star": [
+  "MMG7 luta",
   "lute",
-  "lute solo"
+  "Laute"
+ ],
+ "adolphe-sax-alto-1855": [
+  "saxophone quartet",
+  "saxophone Air Force",
+  "saxophone"
+ ],
+ "met-serinette": [
+  "bird organ",
+  "barrel organ",
+  "street organ"
+ ],
+ "met-serpent": [
+  "MMG7 serpent",
+  "serpent bass",
+  "Musikverket"
+ ],
+ "watteau-mezzetin-serenade": [
+  "MMG7 gitarr",
+  "baroque guitar",
+  "Robert de Visée"
+ ],
+ "lautrec-bruant-poster": [
+  "Bruant",
+  "chanson française 1900",
+  "Montmartre"
+ ],
+ "richards-welsh-triple-harp": [
+  "telyn",
+  "MMG7 harpa",
+  "Welsh"
  ],
  "strozzi-diporti-di-euterpe": [
-  "Barbara Strozzi",
-  "Strozzi"
+  "Strozzi",
+  "Monteverdi",
+  "Italian baroque song"
+ ],
+ "vermeer-guitar-player-ransom": [
+  "Laucke",
+  "MMG7",
+  "Statens musikverk"
  ]
 }
